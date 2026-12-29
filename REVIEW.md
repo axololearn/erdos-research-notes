@@ -249,3 +249,7 @@ Further AI readings of the written results and checks of correspondence with for
 - [644-intercambio](notes/review-644-intercambio.md)
 - [644-proyeccion](notes/review-644-proyeccion.md)
 - [644-reserva](notes/review-644-reserva.md)
+
+## Order 53 without four-cliques
+
+[Proof review](notes/review-151-cincuenta-tres.md) and [a second test of the census](notes/review-151-censo.md). Both were performed by AI.

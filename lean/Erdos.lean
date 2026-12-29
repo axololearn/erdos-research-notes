@@ -1,3 +1,5 @@
+import Erdos.P151Cap
+import Erdos.P151Wagner
 import Erdos.P153
 import Erdos.P153AllGap
 import Erdos.P153Bits

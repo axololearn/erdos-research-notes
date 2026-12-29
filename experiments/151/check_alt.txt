@@ -1,0 +1,11 @@
+4 0 0 0
+5 1 1 0
+6 1 1 0
+7 8 8 0
+8 37 32 7
+9 277 146 39
+10 2470 324 140
+11 29599 341 170
+Counter({'negative': 345, 'cubic10': 4, 'inadmissible': 3, 'surplus': 2, 'mixed': 1, 'W': 1})
+square maxima checked
+W component and edge colouring checked

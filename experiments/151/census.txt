@@ -1,0 +1,21 @@
+4 [0, 0, 0]
+5 [1, 1, 0]
+6 [1, 1, 0]
+7 [8, 8, 0]
+G?rF`w e 0 degrees 22333344 capacity 0
+GCrb`o e 0 degrees 33333333 capacity 2
+8 [37, 32, 7]
+H?BEFo} e 1 degrees 222333355 capacity 0
+H?q`qjo e 1 degrees 333333334 capacity 0
+H?opuJo e 1 degrees 333333334 capacity 0
+9 [277, 146, 39]
+I??CEB{No e 0 degrees 2222223366 capacity 0
+I?AEAJwN_ e 0 degrees 2222333355 capacity 0
+I?bFB_wF? e 0 degrees 3333333333 capacity 0
+I?`cm`gM? e 0 degrees 3333333333 capacity 0
+ICOfBaKF? e 0 degrees 3333333333 capacity 0
+ICOf@pSb? e 0 degrees 3333333333 capacity 0
+10 [2470, 324, 140]
+11 [29599, 341, 170]
+remaining 8
+colouring (0, 1, 2, 1, 2, 3, 1, 2, 3, 0, 4, 0, 4, 0, 4, 3, 1, 0, 3, 1, 2)
