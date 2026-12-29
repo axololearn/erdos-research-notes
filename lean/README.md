@@ -6,6 +6,8 @@ For [475](../notes/475/lean.md), the reductions for 59 and 67 are conditional on
 
 For [295](../notes/295/lean.md), formal coverage includes the prefix exchange, finite charging inequalities, recurrence bounds and arithmetic of the list-size estimate. The analytic inputs and the application to harmonic sums remain in the written proofs.
 
+For [19](../notes/19/lean.md), Lean checks the two rectangles and simultaneous rematching from Hall's theorem, several counting steps, the numerical reduction to two equality cases and contradictions given the local agreement and witnesses. The passage from a geometric precolouring to all of those hypotheses remains part of the written argument.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

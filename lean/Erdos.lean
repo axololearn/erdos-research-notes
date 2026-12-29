@@ -55,6 +55,10 @@ import Erdos.P195Triple
 import Erdos.P195Twins
 import Erdos.P195Weights
 import Erdos.P195Window
+import Erdos.P19Counts
+import Erdos.P19Equal
+import Erdos.P19Hall
+import Erdos.P19Swap
 import Erdos.P295
 import Erdos.P295Excess
 import Erdos.P295Packing

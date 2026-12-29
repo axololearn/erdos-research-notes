@@ -2,6 +2,16 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 19 and extension across a long line
+
+Let a finite linear space have a line L on k points and m points off L, where $k,m\ge 2$. Suppose all lines except the two-point lines joining L to its exterior have already been properly coloured from a palette of $k+m$ colours. Our [extension theorem](notes/19/extension.md) preserves all the given colours whenever
+$$
+                  k\ge \left\lfloor 3(m-1)/2\right\rfloor .
+$$
+If EFL holds on m points we can also produce the required precolouring. For $m=10$ and $m=21$ this gives thresholds of 13 and 30, compared with 15 and 32 in [Ameztoy’s statement](https://erdosproblemaday.com/submission/c4y1vh). The earlier bound imposed a second, quadratic inequality. We use two overlapping rectangles of forced incidences to count blocked exchanges and analyse saturation. The long-line approach and the initial greedy ordering come from [Varadarajan, Section 3](https://doi.org/10.5281/zenodo.24989186). See the [comparison](notes/19/frontera.md). The [general problem](https://erdosproblemaday.com/problem/19) remains open here.
+
+The proof is in Spanish. There is a [second proof of the rematching step and a map of the formal checks](notes/19/lean.md). Run `python3 experiments/19/review_extension.py` for the small cases.
+
 ## Erdős 295 and the last free unit fraction
 
 Let $h(N)$ be the least number of consecutive unit fractions starting with $1/N$ whose sum reaches one, and let $k(N)$ be the minimum length of a representation of one by distinct unit fractions with denominators at least N. The [full question](https://erdosproblemaday.com/problem/295) asks whether $k(N)-(e-1)N$ tends to infinity. It remains open here.

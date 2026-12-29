@@ -277,3 +277,7 @@ Codex and separate Astra agents checked [the mirrored reduction](notes/review-47
 ## Erdős 295
 
 Separate AI agents checked the written [common cut](notes/review-295-cortes.md), the [recurrence for exceptional starts](notes/review-295-excepciones.md) and [the counting argument for two remaining terms](notes/review-295-multiplicidad.md). A [further reading](notes/review-295-ternario.md) checked the improvement to 0.994 suggested in the previous review. The arithmetic bounds were verified with exact rational intervals. The cited third-party results are inputs to the written arguments. Their full proofs were not independently reverified, and the literature checks provide no guarantee of priority.
+
+## Erdős 19
+
+Two AI agents separately checked the argument. One focused on [simultaneous exchanges and both equality cases](notes/review-19-colores.md). The other [challenged the proof and enumerated the precolourings](notes/review-19-extension.md) for m from 2 through 4 at the claimed minimum, up to renaming rows and colours. All 2,073 cases extended. A [further comparison](notes/review-19-lean.md) covers the scope of the four Lean modules. These readings do not certify priority or constitute human peer review.
