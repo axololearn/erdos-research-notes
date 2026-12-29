@@ -1,0 +1,1 @@
+Window 300 lag 7 / 2 302697 axioms, 26900 chains, 3000611 binary resolutions. Empty clause verified.

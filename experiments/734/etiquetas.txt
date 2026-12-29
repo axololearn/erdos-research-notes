@@ -1,0 +1,2 @@
+r=8 m=5 parejas=10 L=1 completas=6
+r=512 m=257 parejas=32896 L=1 completas=510

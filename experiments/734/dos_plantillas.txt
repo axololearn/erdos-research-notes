@@ -1,0 +1,15 @@
+original p 31 cells 2 groups retained before partial points [31, 31] size range 29 57 loads checked 124
+  Full family, different groups, label differences by multiplicity {1: 1043745, 2: 386753, 0: 386753}
+  Maximum intersection in sampled columns 3
+original p 41 cells 4 groups retained before partial points [41, 41, 20, 20] size range 61 109 loads checked 656
+  Maximum intersection in sampled columns 4
+permuted p 31 cells 2 groups retained before partial points [31, 31] size range 29 57 loads checked 124
+  Full family, different groups, label differences by multiplicity {1: 1035665, 2: 390793, 0: 390793}
+  Maximum intersection in sampled columns 4
+permuted p 41 cells 4 groups retained before partial points [41, 41, 20, 20] size range 61 109 loads checked 656
+  Maximum intersection in sampled columns 4
+swap p 31 cells 2 groups retained before partial points [31, 31] size range 29 57 loads checked 124
+  Full family, different groups, label differences by multiplicity {2: 391986, 1: 1033279, 0: 391986}
+  Maximum intersection in sampled columns 3
+swap p 41 cells 4 groups retained before partial points [41, 41, 20, 20] size range 61 109 loads checked 656
+  Maximum intersection in sampled columns 3

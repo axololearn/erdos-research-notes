@@ -1,0 +1,11 @@
+filas 5 20 4
+filas 7 42 6
+filas 11 110 8
+filas 13 156 12
+filas 17 272 12
+filas 19 342 14
+rectas 5 240 80
+rectas 7 1260 252
+rectas 11 9900 1100
+rectas 13 20592 1872
+familias 5 [(False, 35190, 8), (True, 40835, 10)]

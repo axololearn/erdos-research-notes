@@ -1,0 +1,30 @@
+# Lectura adversarial del levantamiento de dos hojas
+
+29 de diciembre de 2026 UTC. Revisé [doble](864/doble.md) con SHA-256 `ac8218c62f50bab5e739c701db84eba7b3ba1c9adf3ef0c294de91cc96cc3181` como agente de IA independiente. No detecté un error en la cota modular. No es una revisión humana ni formal. Al final propongo un refuerzo que requiere revisión independiente a su vez.
+
+1. **Involución y multiplicidad.** Si $u-v=x-y\ne0$ proviene de parejas ordenadas distintas, las representaciones $u+y=x+v$ no son la misma pareja desordenada, pues eso forzaría parejas originales idénticas o diferencia cero. Por tanto debe tratarse de la suma excepcional. Fijar u,v y esa suma determina x,y. En particular una fibra completa del núcleo de dos elementos agota el cupo de la diferencia no nula en el núcleo. El borrado de a lo sumo un punto para inyectividad es suficiente, incluso cuando hay 2-torsión. Las coincidencias de las ramas se suprimen al coste de otros dos.
+2. **Contar hojas.** Con $cd\ne\kappa$ la suma proyectada determina a y b, pues se conoce su razón no unitaria y su diferencia. Los dos restantes pares desordenados quedan determinados por sus productos y sumas, de modo que la proyección excepcional cuesta a lo sumo cuatro sextuplas. Con las ramas separadas, ni las diagonales ni coincidencias de parámetros entre puestos dan la misma pareja desordenada de T en dos de los tres tipos. La prueba exige unicidad modular y no excluye acarreos en intervalos.
+3. **Fracciones degeneradas.** De las dos ecuaciones se obtiene $(bc-\kappa)d=\kappa(b+c-\sigma)$. La coincidencia de cero y polo exige $c(\sigma-c)=\kappa$. Para esos c excepcionales, la parametrización por c,d cuesta a lo sumo $2m$ por c tras excluir la suma con producto $\kappa$. Con $b,d\ne0$ y $bc\ne\kappa$ la sustitución para a es válida. La transformación $(a,b,c,d,e,f)\mapsto (b,a,e,f,c,d)$ permuta los papeles y cambia la suma proyectada por su reflejo. Si la proyección excepcional no es fija, el error es acotado y no se invoca simetría de T.
+4. **Cancelación.** El numerador cúbico de $P_c$ tiene término constante no nulo, por lo que existe al menos una raíz no nula de multiplicidad impar incluso con raíces múltiples. El argumento en la segunda familia usa un polo de $P_c$ en cero de orden uno. Para $z_0=\sigma-c$ fijo, el producto $c'D_{c'}(z_0)$ no es idénticamente cero en $c'$, y el numerador indicado en el manuscrito vale $-4\kappa^2$ en $c'=0$. Esto sigue siendo válido en $z_0=0$. Hay $O(p)$ pares excepcionales de filas y por cada uno el coste trivial es $O(p)$. En las demás filas la cota cuadrática de Weil se aplica a productos de grado acotado y se quitan $O(1)$ puntos incluso ante cancelación de polos. Cauchy produce $O(p^{7/4})$ de manera uniforme para cualesquiera recortes U,V.
+5. **Bosque y constante.** Los puestos b,c,d tienen tipos Y,X,X y los otros X,Y,Y. Los cuatro términos restados son $XY,X^2,XY,Y^2$. El subgrafo inducido por las posiciones ausentes es un bosque no vacío aunque haya puestos coincidentes. La raíz pequeña de $3S-S^2=1$ con $S=X+Y$ da la afirmación con error $O(p^{-1/4})$. Al recuperar $|T|$ el error es $O(p^{3/4})$. La razón áurea dividida por $\sqrt2$ es estrictamente menor que $2/\sqrt3$.
+
+## Refuerzo propuesto. Una quinta arista da 8/5
+
+La estimación (3) parece valer también para las posiciones a,c y por la simetría para b,e. Basta añadir al bosque la arista a,c si $X\ge Y$, o b,e en caso contrario. La nueva arista une las dos componentes y resta $\max(X^2,Y^2)\ge (X+Y)^2/4$. Se obtiene $1\le3S-5S^2/4+O(p^{-1/4})$, luego $S\ge2/5-O(p^{-1/4})$ y $|T|\le(8/5)m+O(p^{3/4})$.
+
+Para demostrar esa estimación adicional, fijar c y usar d como parámetro. Entonces
+$$
+ a=\phi_c(d)=\frac{cd(c+d-\sigma)}{cd-\kappa},\qquad
+ d^2+(c-\sigma-a)d+\kappa a/c=0.
+$$
+Excluir $c=\sigma$ y $c(\sigma-c)=\kappa$. La función tiene grado dos y su discriminante como ecuación en d es $\Delta_c(a)=(c-\sigma-a)^2-4\kappa a/c$. Sus dos raíces son distintas y no nulas, pues el discriminante como polinomio en a es $16\kappa(c(c-\sigma)+\kappa)/c^2$. Para cada raíz de $\Delta_c$, la misma condición en $c'$ es una cúbica no nula después de multiplicar por $c'$. Así, salvo $O(p)$ parejas de filas, los divisores de ramificación de estas dos cubiertas cuadráticas son disjuntos. Sus clases son independientes módulo cuadrados sobre el cierre algebraico del cuerpo de constantes y su producto fibrado sobre a tiene normalización geométricamente conexa de género acotado. En efecto es una cubierta de grado cuatro ramificada en cuatro puntos simples de las dos cubiertas, de género uno por Riemann–Hurwitz.
+
+Para a distinto de cero cada d racional sobre a contribuye $1+\chi(P_c(d))$ fuera de las excepciones ya discutidas en la prueba. Con las exclusiones sobre c, d no puede ser cero ni polo de $\phi_c$ y $c+d\ne\sigma$ automáticamente. El uno de esa expresión da, al sumar los d, $1+\chi(\Delta_c(a))$. El término con $\chi(\Delta_c)$ se acota ya por Cauchy y Weil en la recta, pues los discriminantes de filas genéricas tienen ceros disjuntos. Queda controlar
+$$
+ L_c(a)=\sum_{d:\phi_c(d)=a}\chi(P_c(d)).
+$$
+Para $c,c'$ genéricos, $\sum_{a\ne0} L_c(a)L_{c'}(a)$ es la suma cuadrática de carácter en la curva anterior con función $P_c(d)P_{c'}(d')$, salvo $O(1)$ fibras que contienen puntos quitados o ramificados. La función no es cuadrado geométrico. En la fibra no ramificada de $a=0$ se toma el punto $d=0$, $d'=\sigma-c'$. El primer factor tiene polo simple y el segundo vale
+$$
+ \sigma^2-4\kappa^2/(c'(\sigma-c')),
+$$
+regular y no nulo tras excluir a lo sumo dos valores adicionales de $c'$. Este punto sirve para el divisor aunque no se incluya en la suma. Los grados de los divisores están acotados por los grados de los mapas. La cota de Weil en curvas o la diferencia de recuentos de puntos entre la curva y su cubierta cuadrática da $O(\sqrt p)$ por correlación genérica. El resto de Cauchy es igual al texto, con $|L_c(a)|\le2$. Cada c descartado cuesta $O(p)$ por parametrización con c,d. No se usa independencia conjunta de tres posiciones.

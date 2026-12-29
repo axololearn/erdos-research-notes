@@ -1,0 +1,44 @@
+# Review history and scope
+
+This record accompanies the dated research notes. The first reports intentionally retain objections to earlier drafts. Links from those reports lead to the corrected manuscripts.
+
+| Note | Issue raised | Resolution in this edition |
+| --- | --- | --- |
+| [153](notes/review-153-1.md) | Incorrect section for the cyclic antecedent. The choice of the upper scale and absorption of the additive constant needed clarification. | [The proof](notes/153/cajas.md) cites §5, equation (6), explains both scale conditions, and keeps the factor $(k/n)^2$ in the quantitative bound. |
+| [734](notes/review-734-1.md) | A two-element fibre described using just one chosen representative need not give the identity at every point. | [The application](notes/734/rigidez.md) requires the exact pair for **each** $h$ and counts coverage with the block indices. [The counterexample and examples](notes/734/testigos.md) record the distinction. The [second report](notes/review-734-2.md) covers the stronger rigidity proof. |
+| [864, finite groups](notes/review-864-1.md) | An empty slope class could be charged more than its entire size. | [The correction](notes/864/fibras.md) confines estimate (2) to $e\le1/2$ and uses the unconditional packing estimate and $S\le n/4$ for larger deficits. The counterexample to the earlier line remains in the note. |
+| [864, integer intervals](notes/review-864-2.md) | The proof required an estimate on curves beyond the projective line. | [The mixing proof](notes/864/acarreos.md) gives the argument for a general smooth curve and cites the relevant cohomological bounds. |
+| [864, sign choices](notes/review-864-3.md) | Membership of all points in the given interval had to be explicit. | [The theorem](notes/864/asimetria.md) requires $T\subseteq J\cap\mathbb Z$ and restates the growth conditions on $n$ and $\ell$. |
+
+The codes are independent finite checks of selected ingredients. No computation certifies a limit theorem. In particular the exponential sums printed for small primes illustrate the normalization only.
+
+## Further arguments
+
+| Problem | Reports | What was checked |
+| --- | --- | --- |
+| 153 | [Sampling](notes/review-153-2.md) · [Partitions](notes/review-153-3.md) · [Two limitations](notes/review-153-4.md) | Dependence of the selected extension on the sample, simultaneous projections, interval obstruction and counting of missing differences. The lower threshold uses a fixed positive exponent margin. |
+| 195 | [One node](notes/review-195-1.md) · [All nodes](notes/review-195-2.md) | The comparison order of the two parity classes, the example, closure and the bounds on the relevant bits. Least means least for fixed preferences. The corrected text includes a counterexample to a uniform minimum when preferences change. |
+| 734 | [Loss bound](notes/review-734-3.md) · [Labels](notes/review-734-4.md) · [Frobenius](notes/review-734-5.md) · [Mixed sizes](notes/review-734-6.md) | Sharpness, the scope of the labels, the exponent losses and the example with two macroscopic sizes. The graph obstruction explicitly requires exact pair coverage. |
+| 864 | [Singer](notes/review-864-4.md) · [Shifts](notes/review-864-5.md) · [Diameter](notes/review-864-6.md) · [Limits](notes/review-864-7.md) | The trace-zero hypothesis, treatment of a possible endpoint, the distinction between the reference scale and actual diameter, and the threshold example. One exceptional shift per set can still matter. |
+
+The files in this edition include formatting corrections to avoid interpreting products of field elements as Markdown links. The review reports sometimes identify an earlier draft by a short digest. Use `SHA256SUMS` to identify the files distributed here.
+
+## Second research block
+
+* For 195, the [threshold review](notes/review-195-3.md) independently reconstructed each set of clauses. The [splicing review](notes/review-195-4.md) reduced the three sufficient base conditions to one by translating the order. The new version includes this simplification.
+* For 734, the review of [arbitrary characteristic](notes/review-734-7.md) concerned the mathematics, with no bibliographical certification. The [low-rank estimate](notes/review-734-8.md) and [transfer inequality](notes/review-734-9.md) have separate reports.
+* For 864, [the residue count](notes/review-864-8.md) led to testing all nonexceptional anchors. The reports on [the joint moments](notes/review-864-9.md) and [the profiles](notes/review-864-10.md) explain the precise hypotheses of those assertions.
+
+## Exact bound and double covers
+
+* For 153 the [review of the first numerical certificate in this series](notes/review-153-7.md) identified three duplicate radii in the 888 terms. Both programs for the [revised bound](notes/review-153-8.md) count each contribution. The revised proof uses a new operator and a new function, so the tests described for 30.584 in the first report refer to historical data. The current vector is for 30.5841.
+* For 864 the [first report on double covers](notes/review-864-11.md) suggested a further correlation inequality. A [second report](notes/review-864-12.md) examines the curves and the combinatorial argument in that extension.
+* The triangle estimate for 734 was checked [globally](notes/review-734-10.md) and [conditionally on one side](notes/review-734-11.md). The latter condition fixes a line, even when many have the same length.
+* The [template review](notes/review-864-13.md) covers the discrete and continuous bounds in the model with three disjoint sum classes.
+
+## Further reviews on 29 December
+
+* For 153 the [fixed-shift relaxation](notes/review-153-6.md) has a finite-cost example. The numerical suggestion at the end of the review is separate. See the reports on [projective lines](notes/review-153-9.md), [coordinate choices](notes/review-153-10.md), [common curvature](notes/review-153-11.md) and [different curvatures](notes/review-153-12.md).
+* For 195, see the [threshold verification](notes/review-195-5.md) and the [one-ray proof audit](notes/review-195-6.md). Only the thresholds and the counting bounds stated in the paper are claimed in this edition.
+* For 734, see [the incidence calculation](notes/review-734-12.md) and [the estimate for fixed tolerance](notes/review-734-13.md). The additional calculation about repeated pairs in the first report refers to the particular labels in that draft.
+* For 864, the reports cover [weights](notes/review-864-14.md), [the third class](notes/review-864-15.md), [ordered pair counts](notes/review-864-16.md), [directions](notes/review-864-17.md) and [a single curve](notes/review-864-18.md).

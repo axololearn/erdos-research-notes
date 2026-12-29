@@ -1,0 +1,10 @@
+# Revisión adversarial de las direcciones de la tercera fibra
+
+29 de diciembre de 2026 UTC. Lectura de IA de [direcciones](864/direcciones.md), SHA-256 `a7ec6f4c9a65`. Sin revisión humana ni formalización.
+
+**Dictamen.** No encontré error en las hipótesis ni en la desigualdad.
+
+* Para dos puntos de X con ambas coordenadas distintas, el cociente $s/r$ fija la razón $y/z$ y la diferencia $t-w$ da y,z no nulos y distintos. Si los dos parámetros están en B, la igualdad cruzada es $u+P(z)=v+P(y)$, de clase 1. Si están en C, se usa $u-P(y)=v-P(z)$, de clase $-1$. Aunque la coordenada de H se anulara, la suma completa no sería cero. Los pares son diferentes en ambos casos porque sus entradas de clase cero lo son.
+* La pendiente entre los opuestos es $(w-t)/(1/s-1/r)=sr(t-w)/(s-r)$. Multiplicar por $1/s$ da z con signo correcto. La pendiente original por s da y. Las dos condiciones de exclusión se refieren al mismo R, aun si B y C no coinciden o tienen igual tamaño. La involución es una biyección de los conjuntos considerados.
+* Una recta con j puntos distintos del ancla consume una dirección y añade $j-1$ al exceso si $j\ge1$. Se cubren las posiciones de la misma horizontal o vertical sólo en el primer plano, conservando la cota por unión incluso si alguna posición se cuenta en ambos planos. Quedan $|X|-1\le2|R|+2+E+E'$. El 3 del enunciado resulta de reponer el ancla. Un tamaño de al menos $(2+\eta)p$ fuerza $X\ne\varnothing$ y $E+E'\ge\eta p-1$ al usar $2\max(|B|,|C|)\ge|B|+|C|$.
+* Para la gráfica indicada, las verticales son inyectivas, el término $C_0$ de la ecuación cuadrática no se anula y la transformación de los parámetros bajo la involución es exactamente $(-C_0,-B_0,-A)$. La simetría especial y la raíz reflejada se obtienen de $As-C_0/(hs)$ reemplazando $C_0=-A$. En una diferencia no nula no cabe el caso $h=1$ por la inyectividad de la primera coordenada. Quitar h puntos conserva la hipótesis sobre sumas y exige reponer a lo sumo h en la cota de tamaño, incluso si desaparece X.

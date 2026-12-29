@@ -1,0 +1,4 @@
+Local inequalities checked for the 12 systems.
+9621 cells per half, 888 positive terms at 885 radii.
+M = 5290024888916228480 / 10000000000000000
+Certified lower bound 30.5841 for the limit inferior.

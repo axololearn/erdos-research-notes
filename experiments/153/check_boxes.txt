@@ -1,0 +1,9 @@
+absent 288
+added_marks 591
+boxes 26779
+carries 132
+intervals 2050
+max_dimension 3
+noninjective_on_full_box 1
+patterns 91
+scales 273

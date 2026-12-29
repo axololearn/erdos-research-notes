@@ -1,0 +1,12 @@
+4 vertical 144 TV longitud 0.1250000 / I longitud 0.0849495 / I identidad 1.1246703
+4 oblicua 144 TV longitud 0.1250000 / I longitud 0.0849495 / I identidad 1.1246703
+4 fragmento 28 TV longitud 0.2448980 / I longitud 0.4101163 / I identidad 1.4488692
+8 vertical 3136 TV longitud 0.0669643 / I longitud 0.0103946 / I identidad 0.9025362
+8 oblicua 3136 TV longitud 0.0669643 / I longitud 0.0103946 / I identidad 0.9025362
+8 fragmento 720 TV longitud 0.0200000 / I longitud 0.0011213 / I identidad 0.9985851
+16 vertical 57600 TV longitud 0.0328125 / I longitud 0.0022272 / I identidad 0.7959496
+16 oblicua 57600 TV longitud 0.0328125 / I longitud 0.0022272 / I identidad 0.7959496
+16 fragmento 13888 TV longitud 0.0058533 / I longitud 0.0000750 / I identidad 0.8331962
+32 vertical 984064 TV longitud 0.0160660 / I longitud 0.0005205 / I identidad 0.7440633
+32 oblicua 984064 TV longitud 0.0160660 / I longitud 0.0005205 / I identidad 0.7440633
+32 fragmento 241920 TV longitud 0.0057398 / I longitud 0.0000674 / I identidad 0.7604456

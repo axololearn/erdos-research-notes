@@ -1,0 +1,33 @@
+Z4: la lectura por un solo representante de cada fibra falla en h=1
+q=8, m=4, s=0, completas=4, pares=120, tamaños={4: 20}
+q=8, m=4, s=1, completas=3, pares=120, tamaños={3: 4, 4: 16, 2: 12}
+q=16, m=8, s=0, completas=8, pares=2016, tamaños={8: 72}
+q=16, m=8, s=1, completas=7, pares=2016, tamaños={7: 8, 8: 64, 2: 56}
+q=16, m=4, s=0, completas=8, pares=496, tamaños={4: 64, 8: 4}
+q=16, m=4, s=1, completas=7, pares=496, tamaños={3: 8, 4: 56, 2: 24, 8: 4}
+q=16, m=4, s=2, completas=6, pares=496, tamaños={3: 16, 4: 48, 2: 48, 8: 4}
+q=32, m=16, s=0, completas=16, pares=32640, tamaños={16: 272}
+q=32, m=16, s=1, completas=15, pares=32640, tamaños={15: 16, 16: 256, 2: 240}
+q=32, m=8, s=0, completas=16, pares=8128, tamaños={8: 256, 16: 8}
+q=32, m=8, s=1, completas=15, pares=8128, tamaños={7: 16, 8: 240, 2: 112, 16: 8}
+q=32, m=8, s=2, completas=14, pares=8128, tamaños={7: 32, 8: 224, 2: 224, 16: 8}
+q=32, m=4, s=0, completas=16, pares=2016, tamaños={4: 256, 16: 4}
+q=32, m=4, s=1, completas=15, pares=2016, tamaños={3: 16, 4: 240, 2: 48, 16: 4}
+q=32, m=4, s=2, completas=14, pares=2016, tamaños={3: 32, 4: 224, 2: 96, 16: 4}
+q=32, m=4, s=3, completas=13, pares=2016, tamaños={3: 48, 4: 208, 2: 144, 16: 4}
+q=32, m=4, s=4, completas=12, pares=2016, tamaños={3: 64, 4: 192, 2: 192, 16: 4}
+q=64, m=32, s=0, completas=32, pares=523776, tamaños={32: 1056}
+q=64, m=32, s=1, completas=31, pares=523776, tamaños={31: 32, 32: 1024, 2: 992}
+q=64, m=16, s=0, completas=32, pares=130816, tamaños={16: 1024, 32: 16}
+q=64, m=16, s=1, completas=31, pares=130816, tamaños={15: 32, 16: 992, 2: 480, 32: 16}
+q=64, m=16, s=2, completas=30, pares=130816, tamaños={15: 64, 16: 960, 2: 960, 32: 16}
+q=64, m=8, s=0, completas=32, pares=32640, tamaños={8: 1024, 32: 8}
+q=64, m=8, s=1, completas=31, pares=32640, tamaños={7: 32, 8: 992, 2: 224, 32: 8}
+q=64, m=8, s=2, completas=30, pares=32640, tamaños={7: 64, 8: 960, 2: 448, 32: 8}
+q=64, m=8, s=3, completas=29, pares=32640, tamaños={7: 96, 8: 928, 2: 672, 32: 8}
+q=64, m=8, s=4, completas=28, pares=32640, tamaños={7: 128, 8: 896, 2: 896, 32: 8}
+q=64, m=4, s=0, completas=32, pares=8128, tamaños={4: 1024, 32: 4}
+q=64, m=4, s=1, completas=31, pares=8128, tamaños={3: 32, 4: 992, 2: 96, 32: 4}
+q=64, m=4, s=2, completas=30, pares=8128, tamaños={3: 64, 4: 960, 2: 192, 32: 4}
+q=64, m=4, s=3, completas=29, pares=8128, tamaños={3: 96, 4: 928, 2: 288, 32: 4}
+q=64, m=4, s=4, completas=28, pares=8128, tamaños={3: 128, 4: 896, 2: 384, 32: 4}

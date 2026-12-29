@@ -1,0 +1,4 @@
+Verified against brute force for all 5040 permutations of [-3,3].
+[1, 3] internal None obstruction ('missing', (0, -1, -2, -3))
+[1, 5, 3] internal None obstruction None
+[1, 9, 5, 13, 3, 11, 7, 15] internal None obstruction ('missing', (0, -3, -6, -9))

@@ -1,0 +1,12 @@
+Sistemas 36 excepciones 102 máximo error/√p 2.137187
+n 3 válidos, igualdades (8, 2)
+n 4 válidos, igualdades (0, 0)
+n 5 válidos, igualdades (60, 0)
+n 6 válidos, igualdades (82, 2)
+n 7 válidos, igualdades (432, 0)
+n 8 válidos, igualdades (432, 0)
+n 9 válidos, igualdades (5894, 2)
+n 10 válidos, igualdades (3328, 0)
+n 11 válidos, igualdades (42176, 0)
+n 12 válidos, igualdades (52190, 2)
+n 13 válidos, igualdades (320160, 0)

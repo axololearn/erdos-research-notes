@@ -1,0 +1,7 @@
+m 9 maximum leaves 33 nodes 65
+m 10 maximum leaves 27 nodes 53
+m 11 maximum leaves 27 nodes 53
+m 12 maximum leaves 15 nodes 29
+m 13 maximum leaves 17 nodes 33
+m 14 maximum leaves 21 nodes 41
+m 8 full leaves 4 nodes 7
