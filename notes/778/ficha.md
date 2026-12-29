@@ -33,18 +33,20 @@ En los tres casos el juego menor tiene todas sus aristas libres y el turno es ro
 
 ## 2. Sentido inverso con una fila y orden par
 
-Para $m\ge6$ par,
+Para $m\ge4$ par,
 $$
                             T_m\ \Longrightarrow\ \neg A_{m+1}.       \tag{2}
 $$
 
 Después de la primera roja $su$ escoger $v\notin\{s,u\}$. En el núcleo sin s, Bob juega como primer jugador de $T_m$ con el color azul, usando $sv$ como ficha y distinguiendo v. Emparejar las $m-2$ aristas restantes de s arbitrariamente. Al hacer Bob la primera jugada del juego menor, atenderá luego las jugadas rojas en él y responderá a cada apertura de pareja con su compañera. Si el menor termina con una roja, el tratamiento de azules adicionales en las parejas es como antes.
 
-Sea y el vector rojo menos azul del juego menor incluyendo la puntuación inicial menos uno y la ficha en v. Se cumple $F(y)\le-2$. En el tablero real cada vértice del núcleo recibe como máximo $y_i+1$, pues en v la ficha ya cuenta y se suprime el menos uno inicial. Así el pago dentro del núcleo es a lo sumo cero. Para comparar también s, su puntuación real es a lo sumo dos y
+Sea y el vector rojo menos azul del juego menor incluyendo la puntuación inicial menos uno y la ficha en v. Se cumple $F(y)\le-2$. En el tablero real cada vértice del núcleo recibe como máximo $y_i+1$, pues en v la ficha ya cuenta y se suprime el menos uno inicial. Así el pago dentro del núcleo es a lo sumo cero. Para comparar también s, su puntuación real es a lo sumo dos y, si $m\ge6$,
 $$
                   \min y\le-3.
 $$
 En efecto las coordenadas de y son impares y si el mínimo fuera menos uno el máximo sería a lo sumo menos uno. Pero en el juego menor azul tiene a lo sumo un turno más, la puntuación inicial total es menos uno y la ficha pesa uno en vez de dos. La suma final es al menos menos cuatro, imposible para $m\ge6$. El mínimo real del núcleo es así a lo sumo menos dos y compensa también s.
+
+Para $m=4$, si el mínimo de y fuese menos uno todas las entradas serían menos uno. La pareja exterior ordinaria contiene al menos una azul y su extremo del núcleo, distinto de u y v, alcanza puntuación real menos dos. Así también se compensa s en este caso. Es la extensión señalada en la [revisión 34](../review-778-34.md). No se puede incluir $m=2$ porque $T_2$ y $A_3$ son victorias de Alice.
 
 Esta transferencia usa el mecanismo de [Malekshahian y Spiro, proposición 9](https://arxiv.org/pdf/2410.18304#page=7) con una condición estricta en un tablero distinto. Para m impar queda una arista de s sin pareja. La suma de fila tres que se permite entonces no queda cubierta por la sola desigualdad $\min y\le-2$. No se deduce de aquí (2) para m impar.
 
@@ -63,3 +65,12 @@ Esta transferencia usa el mecanismo de [Malekshahian y Spiro, proposición 9](ht
 | 6 | 0 | Todas, incluida la ficha |
 
 El ensayo es finito. Para concluir a partir de (1) bastaría demostrar que Bob empata en $T_m$ para todo $m\ge5$, o en $P_m$ para órdenes suficientemente densos de modo que entre $n-2$ y $n-4$ siempre esté alguno cubierto, y decidir los casos omitidos. En el último paso de la tercera implicación el emparejamiento con la ficha sí permite a Alice elegir que a reciba dos. Tratarlo como una nueva ficha jugable en el núcleo regalaría a Bob un turno que ya gastó emparejando.
+
+## 4. Comprobación de los dos pagos hasta ocho
+
+La [segunda implementación](../../experiments/778/margenes.cpp) decide si el pago es positivo. Guarda por separado la máscara pendiente, el jugador al turno y la puntuación en base 17, manteniendo fijo el vértice cero. Los demás vértices se reordenan antes de construir la clave. No se exige que todas las posiciones isomorfas den la misma clave, sólo que la igualdad de claves obligue a isomorfismo. La máscara de hasta 29 bits incluye la ficha y para ocho vértices se tiene $17^8<2^{33}$, así que junto con los bits de turno y respuesta todo cabe en 64 bits. Dos claves distintas con la misma casilla de memoria sólo obligan a repetir cálculos. Una clave de una posición no terminal no es cero porque su máscara incluye algún objeto.
+
+    clang++ -std=c++17 -Wall -Wextra -O3 experiments/778/margenes.cpp -o /tmp/margenes778
+    for m in 2 3 4 5 6 7 8 ; do /tmp/margenes778 "$m" ; done
+
+Se obtuvo victoria roja en P para 2, 3, 4 y 6, y en T para 2, 3 y 4. En ocho hubo 513882786 llamadas en P y 5486814 en T, con reutilización de la memoria. En particular, el sentido inverso de $T_m\Rightarrow P_m$ falla en seis. En (1) la condición necesaria sobre T vuelve a excluir la victoria ordinaria de Alice en siete a diez. Es sólo una comprobación independiente de órdenes ya considerados en los anuncios de [la bitácora](https://erdosproblemaday.com/problem/778).

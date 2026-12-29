@@ -1,0 +1,28 @@
+# Revisión de los recorridos locales y sus rangos
+
+29 de diciembre de 2026 UTC. Examiné [circuitos](711/circuitos.md), el §1 de [Hilbert](711/hilbert.md) y [bolas.py](../experiments/711/bolas.py). Sin objeción invalidante para el enunciado leído. Al final incluyo una mejora de la pérdida en la bola inicial.
+
+1. **Posiciones frente a filas.** Las aristas pueden recorrer cualquier parte de la fila de una vez, con signo. Dos itinerarios desde una posición fijada hasta otra, cada uno con a lo sumo h aristas, dan la misma etiqueta al concatenar el primero con el segundo invertido. Al llegar a la última fila queda un avance para elegir cualquier posición de esa fila y se tiene una expresión afín simultánea. Los pasos de longitud cero pueden omitirse. Para el cociente global, empezar en un ancla distinta por componente tampoco cambia las direcciones.
+2. **Independencia.** El funcional de los pasos está bien definido incluso con signos de pasos distintos. Una dependencia de las evaluaciones en un grado más alto implicaría una al bajar mediante la multiplicación por ese funcional, con coeficientes escalados por los pasos no nulos. Esto permite extender bases sin perder filas previas. En una subfamilia, las filas conservadas de cada base siguen independientes. Escoger formas que realizan el rango de evaluación en cada grado y restringir una supuesta relación al grado superior que interviene da un polinomio univariado de grado menor que L con L ceros, imposible si tiene coeficiente principal no nulo. No hay un coste de dimensión por escoger anclas distintas. Para $L=1$ se obtiene el rango constante uno.
+3. **Pesos.** La última base tiene r filas y todas tienen peso positivo. La familia mínima en razón existe y el complemento de la bola ampliada cubre al menos su peso por esa razón, incluso si es vacío. La unión de la bola anterior no toca ese complemento. La expansión se utiliza sólo hasta radio $h-1$, donde la etiqueta está garantizada. No hay que suponer la etiqueta de la bola final de radio h. El producto de factores y la cota por el peso máximo son válidos también si alguna bola deja de crecer.
+4. **Cálculo.** El recorrido en anchura almacena un primer camino válido de longitud mínima, y los demás se reducen por inducción sobre la longitud, comparando en cada paso la última arista con la etiqueta ya almacenada. En h finito se repite desde todo origen. La partición en dos subcaminos y la inversión de uno recuperan cada recorrido acotado. En el caso global los árboles dan un representante por posición y todas las comparaciones de aristas. Reducir las filas de la base escalonada por pivotes crecientes no vuelve a introducir pivotes previos. La proyección a columnas libres identifica el cociente, y los monomios homogéneos con repetición dan todas las filas de evaluación, incluido el producto vacío. La aritmética de las fracciones es exacta. Reejecuté el programa sin optimizar aserciones, con los mismos cuatro intervalos y recuentos, cero mejoras de h igual a dos sobre el global en esas pruebas y las sumas 19, 19, 10, 10 para las cadenas.
+5. **Separación.** Al dividir por c las coincidencias internas son 12, 18 y 33, 36, 39. Se obtienen 25 posiciones por terna, luego 48 al descontar 0 y $ab$. Los únicos puentes entre ternas son esas dos posiciones. Un circuito que transporte desplazamiento neto no nulo entre ellas necesita ir y volver en ternas distintas, con tres avances por trayecto. Las relaciones de longitud dos ya dejan una dirección por terna y las de longitud seis identifican las normalizadas. En este ejemplo la cota elemental por una sola terna ya supera al lado derecho del criterio. El ejemplo distingue las fórmulas sin pretender optimalidad.
+
+## Posible mejora del criterio
+
+Escribir $S=\sum_{j=0}^{L-1}R_j$ y W para el peso de una familia. La unión de la bola inicial de una sola fila tiene tamaño L independientemente de su peso. Así $W(B_1)\ge L/\rho$ y, tras los restantes $h-1$ pasos, $S\ge W(B_h)\ge L/\rho^h$. Se puede usar $S/L$ en lugar de r en el factor de pérdida.
+
+Además, para $L\ge2$, dos filas retenidas en la última base coinciden en a lo sumo una posición. De coincidir en dos, recorrer de una a otra y volver por la otra fila obligaría a igualar los vectores normalizados de sus pasos, en contra de la independencia homogénea. En la subfamilia mínima A elegir una posición P de máxima multiplicidad d. Por promedio
+$$
+                  d\ge L|A|/(\rho W(A))\ge1/\rho .
+$$
+Tomar como bola inicial **todas** las d filas por P. Las etiquetas desde P siguen requiriendo a lo sumo $i+1$ avances en la bola de radio i. La unión inicial tiene exactamente $1+d(L-1)$ posiciones. Por lo tanto
+$$
+                 S\ge[1+(L-1)/\rho]\rho^{-h},\qquad
+       |U|\ge S\rho\ge S\big((L-1)/S\big)^{1/(h+1)} .
+$$
+Ambas mejoras valen para todo h finito. El caso global ya tiene el factor uno. Lectura de IA, sin formalización.
+
+## Adenda de la banda prima
+
+Reejecuté la versión que incluye §4. El nuevo cálculo de Hilbert parte de la evaluación de la constante uno. El producto cartesiano de una base de evaluaciones en grado j por todas las columnas de coordenadas contiene un sistema generador del grado siguiente, pues todo monomio de grado positivo admite un factor coordenada y la multiplicación por él es lineal al evaluar. Puede interrumpirse al lograr el número de filas. Los cuatro ensayos y las dos cadenas conservan sus salidas. Para la nueva banda los pasos son efectivamente primos entre $73/2$ y 73, los inicios quedan entre cero y el paso excluido y se obtiene $272$ con sumas de rangos $281,245,29,29$. La suma en h igual a dos es $1+\cdots+9+20\cdot10=245$. Se verifican las aserciones para cada grado. Sin objeción.

@@ -2,6 +2,8 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+**Two results with separate questions answered.** In the plane $\mathrm{PG}(2,11)$ we prove that a blocking set meeting every line in at most four points needs [at least 21 points](notes/1159/once.md). At that size [only the Klein configuration occurs](notes/1159/klein.md) up to projective equivalence. The example was known. In the [Waiter–Client maximum degree game](notes/778/constante.md) our proposed solution to [Questions 5.1–5.3 of Krivelevich and Trumer](https://arxiv.org/pdf/1807.11109#page=23) gives the constant $1/2$ at bias one, a [uniform deviation below the transition](notes/778/variable.md) and [the transition constant](notes/778/transicion.md). These questions are distinct from the full Erdős problems. The proofs have had adversarial AI readings and are offered for human review.
+
 For problem 1159, in the projective plane over a finite field of characteristic larger than a fixed degree bound d, at least $((2(d-1)\log 2)^{-1}-o(1))\log q$ [curves of degrees two through d](notes/1159/ciclos.md) are needed for their rational points to block every line. For Kestenband arcs in planes over square fields we find a difference between [odd](notes/1159/mezcla.md) and [even](notes/1159/cuarenta.md) characteristic. For problem 810 we determine [the asymptotic maximum at every fixed height](notes/810/anchas.md) in a rectangular variant.
 
 In the perfect bipartite variant of problem 810, [complementary row and column pairs](notes/810/gemelos.md) are forced at order twice the degree. This determines the minimum side length at degrees [eight](notes/810/ocho.md), [twelve and sixteen](notes/810/firmados.md) and excludes equality at [twenty, twenty-four](notes/810/firmados.md), [twenty-eight, thirty-two](notes/810/ciclos.md) and [thirty-six](notes/810/proyeccion.md). For 711, [a construction using prime powers](notes/711/unidades.md) improves the lower bound for the interval required for distinct multiples.
@@ -54,6 +56,8 @@ With binary labels of length r on the columns and exact row tests by polynomials
 
 These results leave open both superlinearity of $f(d)$ and the existence of a positive density in the original problem.
 
+For the square case we give lower bounds on the error of [interactive protocols](notes/810/comunicacion.md), [variable-length codes](notes/810/entropia.md) and [certificates of bounded rank](notes/810/errores.md). With row VC dimension at most one the maximum at order n and n colours is [$(1.3117549\ldots+o(1))n^{3/2}$](notes/810/laminar.md). With dimension at most r, $1\le r\le\sqrt{\log n}$, the [maximum density](notes/810/geometria.md) is $n^{-\Theta(1/r)}$ with absolute constants.
+
 ## 1159 · Blocking sets and low-degree curves
 
 In the Desarguesian plane of prime order p, suppose S meets each line in one to four points. [The conic estimate](notes/1159/conicas.md) gives $O(p^{1-\kappa})$ points on any conic for an absolute $\kappa>0$. The involutions induced by points outside the conic lead to a mixing bound. See [secant counts](notes/1159/secantes.md) and the [polynomial argument](notes/1159/huecos.md).
@@ -69,6 +73,8 @@ The [stabilizer argument](notes/1159/jordan.md) removes the congruence condition
 For planes over finite fields, [ordered lists of intersections](notes/1159/listas.md) and [a single Frobenius cycle per component](notes/1159/ciclos.md) give the logarithmic obstruction above. The components are geometrically irreducible and defined over the ground field. Under a fixed upper bound on the number of points per line, sufficiently short unions in the stated range leave at least $(1-o(1))q$ points of any blocking set outside.
 
 For $q=r^2$ and r a power of two at least eight, [forty Kestenband arcs](notes/1159/cuarenta.md) with the same tangent lines suffice, using [Singer coordinates](notes/1159/singer.md) and [unitary transvections](notes/1159/transvecciones.md). We also obtain a [necessary and sufficient condition for short families](notes/1159/criterio-binario.md). In odd characteristic, [a separation lemma](notes/1159/triangulos.md) and [mixed counting](notes/1159/mezcla.md) show that the minimum number of arcs is of order $\log q$, even allowing different Singer groups.
+
+For arbitrary projective planes, [compensated clocks](notes/1159/relojes.md) with [two grouping rules](notes/1159/grupos.md) yield [a cap of $e\log q-(e+1/2)\log\log q+O(1)$](notes/1159/techo.md). The [growing-degree estimate](notes/1159/charlier.md) uses Charlier polynomials. For order eleven the [minimum of 21](notes/1159/once.md) and [classification at 21](notes/1159/klein.md) are computer-assisted. Reproduce both enumerations and the independent exclusion search with the flag --1159. The standard checks verify the explicit transformations in [klein.py](experiments/1159/klein.py).
 
 ## 600 · The worst-case cost of lowering the triangle cap
 
@@ -190,6 +196,8 @@ The [common modulus](notes/711/modulo-comun.md) and [label estimate](notes/711/c
 
 The [expected number of actual positions](notes/711/posiciones.md) limits the random tree strategy even for fixed subsets of the steps. For arbitrary starts, we give a [projection estimate](notes/711/etiquetas.md) and an [entropy comparison with random erasures](notes/711/borrados.md). When the steps can be represented while preserving short relations, [local growth](notes/711/bolas.md) and [the rank of homogeneous evaluations](notes/711/hilbert.md) bound the size of the union directly. This leaves the case of general sets of steps.
 
+Using [relations from actual closed walks](notes/711/circuitos.md) can distinguish progressions that are indistinguishable from the steps alone. For prime steps we compare incidences with uniform intervals in [sums and differences](notes/711/fases.md) and [polynomial phase tests](notes/711/weyl.md).
+
 ## 778 · A simultaneous strategy for a set of orders of density one
 
 In game (i) Alice starts. Each player takes one edge on each turn. Bob wins whenever his largest clique is at least as large as Alice's. Our [proof](notes/778/densidad.md) gives Bob a win for all but
@@ -237,6 +245,16 @@ The [values after removing edges](notes/778/intervalos.md) give necessary condit
 On $K_9$, Bob can keep Alice from building any red four-clique. By the end he has 18 edges, so some vertex has at least four blue neighbors. If there is no blue triangle, those neighbors give Alice a red four-clique, a contradiction. Hence Bob can prevent a strictly larger red clique. The [proof](notes/778/nueve.md) explains the certificate of 43,833 exceptions to a default response rule, the potential cutoffs and the treatment of irrelevant moves. The [optional search](experiments/778/maker.cpp) is separate from the [verifier](experiments/778/check9.cpp). Neither a general winning strategy nor priority for the auxiliary Maker–Breaker computation is claimed.
 
 We also give obstructions to switching early to a fixed pairing in the [clique game](notes/778/parejas.md) and the [maximum degree game](notes/778/estrellas.md). They do not exclude adaptive responses.
+
+The [retrospective choice of a core](notes/778/retrospectiva.md) places conditions on [a triangular opening](notes/778/triangular.md). Use --margins to repeat the finite calculations for [two auxiliary games](notes/778/ficha.md).
+
+### A separate game with offers
+
+Waiter offers $q+1$ edges. Client chooses one and Waiter takes the rest. Waiter wants the maximum Client degree as large as possible. The [equal-score construction with barriers](notes/778/ofertas.md) and [upper bound with stopped weights](notes/778/constante.md) give the fixed-bias asymptotic. In the complete graph for $q\log n=o(n)$ the optimal maximum degree D satisfies
+$$
+          (q+1)D=n-1+(1+o(1))\sqrt{qn\log(nq)} .
+$$
+The [uniform proof](notes/778/variable.md) covers regular boards as well. When $q\sim tn/\log n$ for a fixed positive t, we obtain [$D\sim c n/(q+1)$](notes/778/transicion.md) where $c>1$ solves $c\log c-c+1=t$. Under the alternating rules of Erdős 778(iii), Bob can [limit Alice's maximum degree](notes/778/regulares.md) to $(n-1)/2+(1/2+o(1))\sqrt{n\log n}$. This one-sided guarantee leaves the comparison of the two players' maxima unsettled.
 
 ## 153 · A universal bound of 30.672
 

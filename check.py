@@ -83,7 +83,12 @@ def main():
         '810/wide',
         '810/squares',
         '810/binary_rows',
-        '1159/andre'
+        '1159/andre',
+        '711/bolas',
+        '778/cuarta',
+        '778/five',
+        '810/laminar',
+        '1159/klein'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")
@@ -157,6 +162,36 @@ def main():
                     print("  matched",len(trace.splitlines()),"lines",flush=True)
     else:
         print("For the perfect B-colouring computations use --810 or --810-all.")
+
+    if "--1159" in sys.argv:
+        compiler=shutil.which("c++") or shutil.which("clang++") or shutil.which("g++")
+        if compiler is None:raise SystemExit("Install a C++17 compiler for --1159")
+        d=ROOT/"experiments/1159"
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ["once", "all21", "recheck11"]:
+                path=Path(tmp)/name
+                print("Checking 1159 with", name, flush=True)
+                subprocess.run([compiler,"-std=c++17","-O3",str(d/(name+".cpp")),"-o",str(path)],check=True)
+                trace=subprocess.check_output([str(path)],cwd=ROOT,encoding="utf8")
+                if name!="recheck11":
+                    assert trace.splitlines()==(d/(name+".txt")).read_text(encoding="utf8").splitlines()
+                else:
+                    parts=[line.split()[:3] for line in trace.splitlines()[:-1]]
+                    assert parts==[x.split() for x in ("5552 188 5910","5543 188 23284","5444 136 49538","6651 188 16")]
+                    assert trace.strip().endswith("no solution")
+                print("  matched",len(trace.splitlines()),"lines",flush=True)
+    if "--margins" in sys.argv:
+        compiler=shutil.which("c++") or shutil.which("clang++") or shutil.which("g++")
+        if compiler is None:raise SystemExit("Install a C++17 compiler for --margins")
+        d=ROOT/"experiments/778"
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"margenes"
+            subprocess.run([compiler,"-std=c++17","-O3",str(d/"margenes.cpp"),"-o",str(path)],check=True)
+            for m in range(2,9):
+                result=subprocess.check_output([str(path),str(m)],cwd=ROOT,encoding="utf8")
+                records=[line.split()[:3] for line in result.splitlines()]
+                assert records==[[str(m),"P",str(int(m in (2,3,4,6)))],[str(m),"T",str(int(m in (2,3,4)))]]
+                print("  checked both margins for",m,flush=True)
 
 if __name__ == "__main__":
     main()

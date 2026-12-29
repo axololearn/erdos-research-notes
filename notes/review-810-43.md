@@ -1,0 +1,12 @@
+# Revisión de la tolerancia a falsos positivos
+
+29 de diciembre de 2026 UTC. Leí [errores](810/errores.md) y [rango, §2](810/rango.md#2-cota-superior). No hallé objeción matemática en la cota ni en sus cuantificadores. Lectura de IA.
+
+1. En cada color los pares presentes aceptados tienen filas y columnas distintas por propiedad de la coloración de A. Un conjunto independiente evita que B acepte ambas cruzadas de dos miembros, aunque acepte todas las ausentes ajenas a esos pares. Así al hacer el producto de Hadamard con la traspuesta de la submatriz cuadrada se tiene una diagonal de cuadrados no nulos en cualquier cuerpo. La expansión en productos de sumandos de rango uno sigue siendo válida en característica dos.
+2. En el grafo de cada color el conjunto de mínimos estrictos de los vecindarios cerrados es independiente. La suma de probabilidades, acotada inferiormente por Cauchy, es $v^2/(v+2e)$ como mínimo. Se multiplica antes de tratar $v=0$, caso trivial. Los colores vacíos no alteran la estimación ni se necesita que q sea el número exacto.
+3. Si las cruzadas de un enlace fueran ambas presentes, habría repetición de color en un rectángulo lleno de A. Las dos son aceptadas en B, así al menos una pertenece a E. Para una cruzada dada y color fijo, la entrada verdadera en su fila y la entrada verdadera en su columna, ambas aceptadas de ese color, son únicas. Esto da a lo sumo un enlace, pese a que una cruzada pudiera corresponder a muchos colores. El doble cobro de enlaces con dos ausencias es inocuo para la cota superior.
+4. Con $q=n$ la suma de los enlaces está acotada por $n^3 F$ y al dividir por $n^4$ resulta (2). La convexidad usada al promediar actúa en el sentido favorable. No se requiere una ley común de los errores ni independencia. Sí se requiere el rango acotado en cada realización salvo eventos nulos. La factorización por monomios para las pruebas binarias no usa los ceros en ausencias.
+
+## Mejora del término de error
+
+En (2) se puede reemplazar $F$ por $TF/(T+F)$, entendido como cero si $T+F=0$, también al aleatorizar. En efecto, sea $a_x=r_x/n$ y $b_x=|\{y:(x,y)\in E\}|/n$. La suma de los mínimos en (1) se acota por $n^2\sum_x a_xb_x$. Por $a_x+b_x\le1$ se tiene $a_x b_x\le a_x b_x/(a_x+b_x)$. La función de la derecha es cóncava y continua en el cuadrante con la convención anterior. También se ve directamente por Cauchy en $a_x-a_x^2/(a_x+b_x)$. Al promediar sobre filas, y realizaciones si procede, se obtiene la mejora usando sólo las medias T y F.

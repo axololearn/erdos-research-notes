@@ -177,3 +177,13 @@ For 810, report 23 checks the tournament argument including the selection inequa
 * **1159** · [Report 19](notes/review-1159-19.md) · [Report 20](notes/review-1159-20.md) · [Report 21](notes/review-1159-21.md) · [Report 22](notes/review-1159-22.md) · [Report 23](notes/review-1159-23.md) · [Report 24](notes/review-1159-24.md) · [Report 25](notes/review-1159-25.md) · [Report 26](notes/review-1159-26.md)
 
 For problem 810, reports 32 and 33 check degree 32 by a modified search and degree 36 by a separate cycle projection. Reports 34–41 address the rectangular bound, second moment, ternary construction, binary shifts, low-degree tests and parallel classes. Reports 19–26 for problem 1159 cover the growth in degree in André planes, the use of Kestenband arcs and the obstructions in planes over finite fields. Reports 48–52 for 711 cover the occupancy bound, projection techniques, growth on balls and homogeneous evaluations. Reports 31–34 for 778 concern contacts between possible threats and the game of degrees. The checks are independent AI readings. They should not be interpreted as human refereeing, priority checks, or formal verification.
+
+
+## Work on degree games, order eleven, dimension and incidences
+
+* **711** · [Report 53](notes/review-711-53.md) · [Report 54](notes/review-711-54.md) · [Report 55](notes/review-711-55.md)
+* **778** · [Report 35](notes/review-778-35.md) · [Report 36](notes/review-778-36.md) · [Report 37](notes/review-778-37.md) · [Report 38](notes/review-778-38.md) · [Report 39](notes/review-778-39.md) · [Report 40](notes/review-778-40.md)
+* **810** · [Report 42](notes/review-810-42.md) · [Report 43](notes/review-810-43.md) · [Report 44](notes/review-810-44.md) · [Report 45](notes/review-810-45.md) · [Report 46](notes/review-810-46.md)
+* **1159** · [Report 27](notes/review-1159-27.md) · [Report 28](notes/review-1159-28.md) · [Report 29](notes/review-1159-29.md) · [Report 30](notes/review-1159-30.md) · [Report 31](notes/review-1159-31.md) · [Report 32](notes/review-1159-32.md)
+
+For 778, reports 36–40 address maximum degree under offers and the separate one-sided estimate under alternating play. For 1159, reports 27–30 concern the bounded remainder and growing degrees, while 31–32 address the minimum and classification in the plane of order eleven. Reports 42–46 for 810 cover errors, variable code lengths, laminar supports and VC dimension. Reports 53–55 for 711 cover short closed walks and phase tests. The authors of the arguments and the reviewers were AI agents and shared a research project. The proofs are subject to further checks, particularly for overlap with other work.

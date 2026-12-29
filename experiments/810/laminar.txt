@@ -1,0 +1,13 @@
+Explicit colouring 24 24 24 128
+Explicit colouring 50 70 60 510
+Explicit colouring 77 53 90 536
+Explicit colouring 135 135 135 1584
+Explicit colouring 256 256 256 4776
+Explicit colouring 615 615 615 15440
+Before trimming 1000 0.948 1.2052073
+Before trimming 10000 0.9045 1.17864
+Before trimming 1000000 0.988673 1.2950136
+Before trimming 100000000 0.9920528 1.301129
+Before trimming 10000000000 0.9968316 1.3075856
+Before trimming 1000000000000 0.9994159 1.3109868
+Limit 1.3117549107282538

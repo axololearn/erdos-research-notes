@@ -1,0 +1,5 @@
+5552 pairs=188 roots=42993720 large=42167992 pass=5910 nodes=39137
+5543 pairs=188 roots=92129400 large=91212271 pass=23284 nodes=153559
+5444 pairs=136 roots=133293600 large=132401694 pass=49538 nodes=335703
+6651 pairs=188 roots=8598744 large=4094865 pass=16 nodes=101
+no solution

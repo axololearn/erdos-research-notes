@@ -1,0 +1,19 @@
+# Dictamen 46 de 810
+
+29 de diciembre de 2026 UTC. Lectura adversarial de [geometría](810/geometria.md). No encuentro objeción invalidante. Se entienden r entero positivo y logaritmos naturales. La comparación de densidad de las coronas es para la versión propia bipartita.
+
+## Tipos de fila
+
+La cota rectangular que importa es $2qf\ge (e-q)_+v$ si hay u filas y v columnas. Se recupera también contando directamente pares ordenados de entradas que comparten color. En una pareja de celdas del mismo color falta por lo menos una de las dos cruzadas. Para una cruzada ausente $(a,b)$ se pueden cobrar a lo sumo tantas parejas no ordenadas como unos tiene la columna b, por la unicidad de cada color en la fila a. Si la columna tiene $d_b$ unos, hay en total a lo sumo $\sum_b d_b(u-d_b)$ parejas. Por Cauchy esto da $e^2/q-e\le2ue-2e^2/v$ y la desigualdad requerida. Colores que no se usan sólo reducen el número de parámetros y no plantean problema.
+
+En los modelos de filas de §2 los rectángulos aceptados tienen conjuntos de filas disjuntos, aunque sus columnas puedan solaparse. Así $\sum u\le m$, las ausencias internas se cobran una sola vez al presupuesto $\eta mn$ y las presencias fuera están asimismo entre las entradas alteradas. Es válido ignorar modelos vacíos. Para $x=(e-q)_+$ se tiene $xv\ge x^2/u$ y $\sum x\le m\sqrt{2q\eta n}$, también si no hay rectángulos. Al dividir por mn resulta exactamente (2).
+
+[Haussler, teorema 1, página 2](https://www.cs.columbia.edu/~djhsu/coms4995-s20/haussler-packing.pdf#page=2) da para dimensión d positiva y separación $k/n$ la cota $e(d+1)(2en/k)^d$. Tomar $k=\lceil\eta n\rceil$ para la separación estricta usada y absorber $e(d+1)$ en una base absoluta a la potencia d. La dimensión cero permite una sola fila distinta. Con $\eta=\rho^2/32$ el primer par de términos de (2) es a lo sumo $9\rho/32$, menor que $\rho/2$. Sigue $\rho^{2r+1}\le2(32A)^r/n$. La constante tras extraer la raíz es uniforme en r. Esta cota implica simultáneamente la estimación exponencial para todo $r\le\sqrt{\ln n}$ y la necesidad de $r\gg\sqrt{\ln n}$ para las densidades de §1.
+
+## Cota inferior y dimensión
+
+El número de radios cuadrados, incluido cero, es $s(b-1)^2+1\le r b^2$ y el de colores a lo sumo $(2b-1)^s\le n$. En una repetición diagonal del color z, las cruzadas tienen diferencias $z+v,z-v$ y al menos una tiene norma estrictamente mayor. La propiedad de ser propia excluye las repeticiones en una misma fila o columna. La densidad es al menos $b^{2s}/(r b^2 n^2)$, que basta usando la cota inferior para b en el numerador y la superior en el denominador, incluso para $s=1$.
+
+El patrón que omite sólo la columna i obliga a la existencia de una forma que vale cero en todas las demás y no se anula en i. Esto exige al menos dos columnas para descartar una fila aislada, condición que está en el texto. Esas formas implican independencia de los vectores levantados y el patrón lleno da una relación lineal de hiperplano de dimensión $s+1$. Las columnas aisladas no se pueden romper ni por sí solas. Para $r=1$ una diagonal ya da la cota inferior en (1) sin la asintótica más fina de laminar.
+
+En [coronas, §1](810/coronas.md) la exclusión del suceso fallido se hace para la muestra completa y el color pertenece a la clase lateral obligatoria. En la muestra elegida no se filtran arbitrariamente aristas individuales. Por tanto se mantiene la descripción por la franja de distancias y dos semiespacios levantados. La convención de signo débil en cero se trata correctamente en la prueba por dependencia. Para $h=d+2$ y $k=16h$, el [lema 1 en la misma fuente de Haussler](https://www.cs.columbia.edu/~djhsu/coms4995-s20/haussler-packing.pdf#page=2) da a lo sumo $(16e)^{2h}+1<2^{16h}$ patrones incluyendo el vacío añadido. La conclusión de dimensión suficiente usa la familia de coronas sin necesidad de reclamar que la dimensión de una esfera individual sea óptima.
