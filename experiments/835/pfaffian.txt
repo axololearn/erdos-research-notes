@@ -1,0 +1,7 @@
+direct order 4 0
+direct order 6 1
+direct order 8 0
+direct order 10 1
+direct order 12 0
+checked arithmetic for all even k from 4 to 256
+checked color order on random covers: 627

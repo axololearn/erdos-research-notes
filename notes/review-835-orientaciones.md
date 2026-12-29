@@ -1,0 +1,15 @@
+# Revisión de los dos sentidos de un ciclo de tres puntos
+
+29 de diciembre de 2026 UTC. Revisé [orientaciones](835/orientaciones.md). No encontré objeciones invalidantes en los signos, los dominios de los cuantificadores o las simetrías. Esta lectura usa las identidades previas de transposiciones y la congruencia módulo tres en los términos declarados.
+
+Para cada T la suma de los indicadores de extensiones en las tres posiciones es $1-r$. La suma de los dos términos con $a_i d_i$ se cancela al alternar. Si se fija un bloque S de D exterior a las tres posiciones, el único bloque de A en $S+i$ es S si éste es común, y en caso contrario es precisamente $S-u+i$ para un único u de S. Por tanto la suma que incluye $r_D$ cuenta los bloques no comunes de D exteriores a la terna, igual en ambos sentidos. La igualdad de los números totales exteriores usa que para $k\ge4$ hay diseño de orden tres. En la suma sobre l quedan $2k-(k-1)-2=k-1$ posiciones. Complementar da el mismo número de transiciones totales en ambas direcciones.
+
+El bloque en $I(A,\sigma D)$ pertenece a A y su **preimagen** por la permutación pertenece a D. Por ello, con $\sigma(j)=i$, el término de singleton i es $N_{ij,l}$. Siguen $N_{jl,i}$ y $N_{li,j}$. El complemento dobla esos tres sumandos y al restar el sentido contrario las tres permutaciones cíclicas de índices conservan el signo. El factor total es $+6$. En una transposición quedan $2I_{ij}$ de ambos o ninguno. Las transiciones que usan l se corresponden por complemento con las inversas que lo evitan. Esto justifica el cálculo de paridad. Comprobé también $K=570285$ en orden 16.
+
+Los rangos máximos exigen disjunción y k potencia de dos. Para un punto fijo sólo intervienen los dos sistemas dados. Para una terna fija y rango en colores se usa la partición completa, pues ahora se necesita una extensión coloreada por cada conjunción de T y una posición. En ambos casos las filas suman cero en los enteros y la reducción módulo dos de orden impar tiene únicamente el núcleo de constantes. El menor no nulo da el rango inferior racional.
+
+## Consecuencia por potencias
+
+La alternancia impide que la estabilización individual de ambos sistemas disjuntos induzca una transposición sobre una terna estable. El intercambio de sistemas impide inducir una permutación par en tal terna. Estos signos se conservan para las potencias con su correspondiente acción.
+
+En particular si una permutación que preserve ambos tiene orden par m, su potencia $m/2$ es una involución sin fijos. La presencia de un fijo junto con una pareja intercambiada violaría la primera restricción. Así todos los ciclos tienen longitud de la misma valoración dos que m, pues un ciclo de valoración menor tendría longitud divisora de $m/2$. Si la permutación intercambia ambos sistemas y $4\mid m$ se obtiene lo mismo. Si los intercambia y $m\equiv2\bmod4$, la involución también intercambia y tiene como mucho dos fijos por la segunda restricción. Los ciclos impares de la permutación original aportan exactamente esos fijos y su número total de puntos es par. Por tanto no hay ciclos impares o sólo hay dos puntos fijos.

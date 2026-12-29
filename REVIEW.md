@@ -281,3 +281,11 @@ Separate AI agents checked the written [common cut](notes/review-295-cortes.md),
 ## Erdős 19
 
 Two AI agents separately checked the argument. One focused on [simultaneous exchanges and both equality cases](notes/review-19-colores.md). The other [challenged the proof and enumerated the precolourings](notes/review-19-extension.md) for m from 2 through 4 at the claimed minimum, up to renaming rows and colours. All 2,073 cases extended. A [further comparison](notes/review-19-lean.md) covers the scope of the four Lean modules. These readings do not certify priority or constitute human peer review.
+
+## Erdős 761, 835 and the additional palette condition for 19
+
+* On 761 the separate readings cover the [spherical argument](notes/review-761-esfera-coord.md), [parity and forest bounds](notes/review-761-tucker.md), [bounded fibres](notes/review-761-esfera.md), [Kneser stars](notes/review-761-estrellas.md), [comparison of ranges](notes/review-761-rangos.md), [tuple shifts](notes/review-761-tuplas.md) and [percolation](notes/review-761-exacto.md). The incorrect numerical comparison at four colours in the initial shift argument was replaced by an exact count.
+* On 835 see [the cut reduction](notes/review-835-conectividad.md), [numerical certificate](notes/review-835-doce.md), [three-block count](notes/review-835-triples.md) and [congruence](notes/review-835-congruencia.md).
+* On 19 see the readings of the [first branch](notes/review-19-sin-repeticion.md) and [palette extension](notes/review-19-paleta.md).
+
+These are AI checks of written arguments and their scope. The references record where the results rely on prior work. No human review or priority guarantee is claimed.

@@ -1,0 +1,18 @@
+# Lectura del peso racional para cinco doceavos
+
+29 de diciembre de 2026 UTC. Revisé [doce](835/doce.md) usando como premisas las dos desigualdades de [conectividad §2](835/conectividad.md) y la mayoría de su §4. No encontré objeción invalidante.
+
+* El cambio $D=1/6$ en los dos recortes de y da el producto del §1 y el cúbico indicado. Para el primero la convexidad del factor cuadrático permite cotejar los extremos y el factor lineal es cero justo en el extremo derecho. Para el cúbico, en $1337/10000$ da un número entre $-0.000028$ y $-0.000027$, de modo que importa usar la cifra especificada. También $2(1-y)-(1+y+a)(1+y)>0$ al tomar simultáneamente los valores máximos permitidos de y y a.
+* En un núcleo mixto se conserva el **valor absoluto** de z al cambiar j, así que el factor racional sí es común a toda la suma. Cuando $z>0$, el término positivo es $2w(z)(1-y)/(1+z)$ y se resta $(1+\tau)w(z)$. Para $z<0$ queda sólo $-(1+\tau)w(-z)$. El cero da ambas ramas. Como $2-9|z|\ge1/2$, el coste al reemplazar $\tau$ por $1/6$ es a lo sumo $(7/18)(3a/14)=a/12$ por vértice. Si $y<0$ no hay z nulo y el factor restante es mayor que $1-1/5-(6/5)/6>0$.
+* Para $z\le0$ la concavidad se obtiene por $w''=44/(2-9t)^3$ y $L(y)+y=2y(1-y)/(1+y)$ confirma igualdad en $-y$. Para $z\ge0$, tras multiplicar por los denominadores positivos quedan los términos
+$$
+ (10-24y-14z)z(1-y)(2-9y)-7(1+y)^2(z-L(y))(2-9z).
+$$
+Al agrupar en z se obtienen los tres coeficientes del texto. Recalculé $4B_0B_2-B_1^2$ por convolución de enteros y los valores en los extremos por evaluación racional. Se tiene $8.085<P(.01)<8.086$, $.531<P(.1337)<.532$ y $-14191<P''(.134)<-14190$. La estimación inferior de la tercera derivada es positiva. Esto fuerza la concavidad en el intervalo pedido. En $.134$ el valor de P ya es negativo, así que no cabe redondear la condición sobre y hacia arriba.
+* La holgura en la media resulta de $A(y)\ge7/24$ y $\mu-L(y)\ge a$. Cada vértice mixto de un enlace determina un único núcleo y una única elección de j, por lo que la suma de las medias debe ponderarse por sus respectivos tamaños positivos. La contradicción final sólo utiliza los signos de las medias.
+
+## Adenda sobre cinco clases
+
+Revisé [cinco](835/cinco.md). Las dos restricciones son válidas. Para una arista azul xz con x de grado seis, los otros cinco vecinos azules de x han de estar unidos en azul a z por las cinco descomposiciones disjuntas. Aplicado a cada z da la clique completa. Si y es uno de ellos y también tiene grado seis, coincide la clique cerrada. La factorización de los seis vecinos usa cada arista una vez ya que los cinco triángulos que contienen a una arista xz tienen terceros vértices distintos. Al identificar x con y entre las dos factorizaciones, el triángulo xyz asegura que la clase asignada al emparejamiento de yz en la primera lista coincide con la asignada al de xz en la segunda. Así, para el emparejamiento común, las dos aristas no incidentes con la etiqueta especial se repetirían dentro de sendos triángulos de una misma clase, imposible. La cuenta del prisma verifica que dos factores disjuntos tienen una única compleción y que dos factorizaciones siempre comparten al menos un factor.
+
+Con todos los vértices mixtos, la diferencia en la desigualdad de enlace es $3(b-6)(b-12)$. Para $6<b<12$ es estrictamente negativa. Cada vértice debe tener una única marca de grado seis. Cada arista entre tipos se cuenta exactamente una vez al sumar seis por vértice, pues el color del par favorece exactamente a uno de los dos extremos de grado mínimo de ese color. La cuenta exige 114 pares y caben a lo sumo 90. El último enunciado incluye correctamente los enlaces constantes.

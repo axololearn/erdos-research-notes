@@ -8,6 +8,8 @@ For [295](../notes/295/lean.md), formal coverage includes the prefix exchange, f
 
 For [19](../notes/19/lean.md), Lean checks the two rectangles and simultaneous rematching from Hall's theorem, several counting steps, the numerical reduction to two equality cases and contradictions given the local agreement and witnesses. The passage from a geometric precolouring to all of those hypotheses remains part of the written argument.
 
+The [new palette lemma for 19](../notes/19/paleta.md) includes a proof of bipartite edge colouring from Hall's theorem. For [761](../notes/761/lean.md) the verified statements include the discrete adjacency test and an induced forest criterion. For [835](../notes/835/lean.md) they include the numerical contradiction from the normalized local counts and mixed-core assumptions. The individual notes specify the remaining written arguments.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

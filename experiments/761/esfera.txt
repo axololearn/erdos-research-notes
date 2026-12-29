@@ -1,0 +1,1 @@
+55 integer inequalities, 3000 pairs of groups, 243 forest partitions

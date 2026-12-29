@@ -1,0 +1,6 @@
+k, orbit, disjoint from A: 4 30 8
+numbers of odd signs in sampled triangles: [0, 8]
+pairs disjoint from each other and from A: 0
+k, orbit, disjoint from A: 6 5040 144
+numbers of odd signs in sampled triangles: [0, 12]
+pairs disjoint from each other and from A: 0

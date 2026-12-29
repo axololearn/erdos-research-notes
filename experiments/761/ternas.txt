@@ -1,0 +1,6 @@
+q M2 L triples
+1 3 4 4
+2 6 12 220
+3 20 68 50116
+4 168 1076 weights only
+5 7581 96361 weights only

@@ -1,0 +1,5 @@
+m 3 k 2 [('no_extension', 1), ('pure_obstruction', 1), ('small', 9), ('total', 9)]
+m 3 k 3 [('small', 10), ('total', 10)]
+m 4 k 3 [('no_extension', 28), ('no_extension_anchored', 21), ('pure_obstruction', 4), ('small', 263), ('total', 549)]
+m 4 k 4 [('preserve', 273), ('small', 339), ('total', 727)]
+m 4 k 5 [('preserve', 421), ('small', 366), ('total', 787)]

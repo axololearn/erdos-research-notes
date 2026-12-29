@@ -2,6 +2,26 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 761 and orientations of iterated Mycielski graphs
+
+Starting with one edge, perform t generalized Mycielski steps with arbitrary positive heights. Our [lower bound](notes/761/esfera.md) gives an orientation requiring at least
+$$
+ t-2\log_2 t-2\log_2\log_2 t-O(1)
+$$
+vertex colours even to avoid monochromatic directed four-cycles. For the classical construction the vertex arboricity is at most $t-\log_2 t+O(1)$. In particular the gap between the chromatic number and the maximum dichromatic number is of logarithmic order for bounded heights. The argument uses a parity code and an antipodal labelling. The starting comparison is [Davis and Codex on generalized Mycielski graphs](https://itsdavis.com/solved-conjectures/docs/erdos-neumann-lara-research/).
+
+We also give an [exact Kneser formula for growing k](notes/761/estrellas.md), with an explicit comparison to the [fixed-k result](https://erdosproblemaday.com/submission/w82jzb), and investigate [shift graphs of tuples](notes/761/tuplas.md), [critical subgraphs](notes/761/kneser.md), [fixed palettes](notes/761/orientaciones.md) and [cycle excess near the percolation threshold](notes/761/exacto.md). See the [literature comparison](notes/761/frontera.md) and [formal coverage](notes/761/lean.md). The [general question](https://erdosproblemaday.com/problem/761) concerns all graphs.
+
+## Erdős 835 and unions of disjoint Steiner systems
+
+For even $k\ge16$ the graph on the union of $s\ge 5k/12$ disjoint Steiner systems $S(k-1,k,2k)$, joining blocks that differ by a single exchange, is [connected](notes/835/doce.md). The proof builds on [Bernabeu Navarrete's bound of 9k/20](https://erdosproblemaday.com/submission/5kpz2v), whose special result at k equal to 16 is stronger there. The argument uses a [cut and two local counts](notes/835/conectividad.md) followed by a rational weight common to all occurrences of each mixed core.
+
+For [three blocks with the first one fixed](notes/835/triples.md), a [congruence for Cayley's hyperdeterminant](notes/835/congruencia.md) proves integrality for every odd prime $k+1$. The averaged three-block calculation and the use of the hyperdeterminant already appear in [Aleznox's submission](https://erdosproblemaday.com/submission/ztd629). Further notes address [permutation intersections](notes/835/tres-intercambios.md) and [matching signs](notes/835/pfaffiano.md). See [prior work](notes/835/frontera.md) and [the scope of Lean](notes/835/lean.md). These conditional properties do not decide [whether the partition exists](https://erdosproblemaday.com/problem/835).
+
+## Erdős 19 with a bound on the initial palette
+
+For $k\ge m-1$ it is enough that the lines with at least two points outside L admit a proper colouring with at most $k+1$ colours. The [proof](notes/19/paleta.md) assigns some of the crossing pairs before applying König's theorem. It includes the [case of m colours with no repetition at an anchor](notes/19/sin-repeticion.md). At the endpoint, changing a previous colour can be necessary. The seven-point Fano plane shows why the palette hypothesis is restrictive.
+
 ## Erdős 19 and extension across a long line
 
 Let a finite linear space have a line L on k points and m points off L, where $k,m\ge 2$. Suppose all lines except the two-point lines joining L to its exterior have already been properly coloured from a palette of $k+m$ colours. Our [extension theorem](notes/19/extension.md) preserves all the given colours whenever
