@@ -2,6 +2,8 @@
 
 29 de diciembre de 2026 UTC. Resultado finito de IA con certificado informático. No revisado por humanos ni formalizado en un asistente de pruebas.
 
+**Antecedente.** [Juan Camilo Osorio Oviedo](https://erdosproblemaday.com/submission/2guyhh) ya probó el caso de nueve vértices e impidió la clique roja de cuatro. Conservamos esta comprobación independiente sin atribuirle prioridad.
+
 ## Conclusión para el 778 (i)
 
 En $K_9$, jugando Alice primero y luego ambos una arista por turno, Bob tiene una estrategia que impide todo $K_4$ rojo hasta el final. Más abajo se especifica el certificado y se justifica su comprobador. De ello se deduce una victoria de Bob en la parte (i). En efecto, Bob acaba con 18 aristas, de modo que tiene un vértice de grado azul al menos cuatro. Si no hubiera triángulo azul, cuatro de sus vecinos azules formarían un $K_4$ rojo. Por tanto Bob consigue una clique de al menos tres y Alice ninguna de más de tres.

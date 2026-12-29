@@ -1,5 +1,7 @@
 # Estado de la pregunta sobre múltiplos distintos
 
+**Corrección de prioridad.** El [trabajo previo de Montero Canete](frontera.md) ya anuncia una cota más fuerte. La comparación inicial con Chen y Korsky no establece novedad.
+
 29 de diciembre de 2026 UTC. [Erdős 711](https://erdosproblems.ai/problems/711) contiene dos afirmaciones con estados distintos. En esta carpeta F(n) denota el número de enteros consecutivos que garantiza en todo intervalo múltiplos distintos asignados a $1,\ldots,n$. El mínimo entero f para el intervalo abierto $(m,m+f)$ de la pregunta es uno más que la longitud correspondiente en enteros para m entero.
 
 ## Pregunta que queda

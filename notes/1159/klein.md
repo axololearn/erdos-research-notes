@@ -1,5 +1,7 @@
 # La única clase de tamaño mínimo en orden once
 
+**[Corrección de atribución](frontera.md).** El mínimo de 21 fue anunciado previamente por Joaquim Manji-Jung. Aquí se estudia la equivalencia proyectiva de todos los ejemplos de ese tamaño.
+
 29 de diciembre de 2026 UTC. Extensión de [la búsqueda de tamaño mínimo](once.md). El [informe de referencia](https://www.erdosproblemaday.com/day/1159-klein-blocks-pg2-11-and-the-q13-question) ya identifica como configuración de Klein dos soluciones de tamaño 21. Aquí se comprueba la exhaustividad para ese tamaño.
 
 **Teorema.** Todo conjunto de 21 puntos que corta cada recta de $\mathrm{PG}(2,11)$ en uno a cuatro puntos es proyectivamente equivalente al conjunto de todas las permutaciones de coordenadas de los puntos

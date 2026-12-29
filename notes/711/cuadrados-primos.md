@@ -1,5 +1,7 @@
 # Una ganancia de segundo orden con módulos cuadrados de primos
 
+**Corrección de prioridad.** El [trabajo previo de Montero Canete](frontera.md) ya anuncia una cota más fuerte. La comparación inicial con Chen y Korsky no establece novedad.
+
 29 de diciembre de 2026 UTC. Cota inferior para [Erdős 711](fuentes.md) y para la versión con módulos primos de [Erdős 860](https://erdosproblems.ai/wiki/problems/primes/E0860/claims/2026_07_26_korsky). Se modifica el argumento de [Chen y Korsky, §5](https://arxiv.org/pdf/2607.26450v2#page=6) basado en [Green y Ruzsa, §5](https://arxiv.org/pdf/1712.02108). Se mantiene su constante principal. No se afirma haber resuelto ninguna de las dos preguntas asintóticas.
 
 ## Resultado y escala de comparación

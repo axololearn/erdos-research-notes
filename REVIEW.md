@@ -265,3 +265,7 @@ The reported conclusions in editions 23 and 24 were already covered by prior wor
 ## Attribution review of 644, 810 and 600
 
 For the same score model, [Moreno Ruiz](https://erdosproblemaday.com/submission/eykr3f) had the stronger estimate with a reserve of rd blocks. The [correction](notes/644/reserva-lineal.md) applies to the first of the two statements in our submission. We compare [low-degree points](notes/644/proyeccion.md), [three finite cyclic parameters](notes/810/frontera.md) and the [prior bounds for 600](notes/600/frontera.md) separately. This edition changes documentation only.
+
+## Literature check for 1159, 711 and 778
+
+We compared the [earlier claims on 1159](notes/1159/frontera.md), the [choice of primorial in 711](notes/711/frontera.md) and the [case of nine vertices in 778](notes/778/nueve.md). Our earlier checks of computations and written proofs did not establish priority. This edition changes documentation only.

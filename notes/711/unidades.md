@@ -1,5 +1,7 @@
 # Aprovechar los pasos primos desde la raíz del árbol
 
+**Corrección de prioridad.** El [trabajo previo de Montero Canete](frontera.md) ya anuncia una cota más fuerte. La comparación inicial con Chen y Korsky no establece novedad.
+
 29 de diciembre de 2026 UTC. Refuerzo de [árbol de dígitos](arbol-digitos.md). Se conserva su notación $r,x,b_j,\theta_j,B(x),P(n)$ y su optimización del producto ideal. El nuevo factor es no acotado aunque mucho menor que la ganancia de cada nivel fijo de aquel resultado.
 
 ## Resultado

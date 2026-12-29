@@ -1,5 +1,7 @@
 # Veintiún puntos son necesarios para el tope cuatro en orden once
 
+**[Corrección de atribución](frontera.md).** Joaquim Manji-Jung ya anunció el mínimo de 21 en diciembre. Esta búsqueda aporta una vía alternativa.
+
 29 de diciembre de 2026 UTC. Candidata de IA con búsqueda finita. Resultado parcial para [Erdős 1159](fuentes.md).
 
 **Teorema.** En $\mathrm{PG}(2,11)$ el tamaño mínimo de un conjunto de puntos que corta cada recta en uno a cuatro puntos es 21.

@@ -1,5 +1,7 @@
 # Tope universal con resto acotado
 
+**[Corrección de atribución](frontera.md).** Juan Rusakiewicz ya anunció esta forma de cota superior con una constante explícita. Su preprint no había sido verificado por el portal.
+
 29 de diciembre de 2026 UTC. Prueba candidata de IA para [Erdős 1159](fuentes.md). Se usan el [recorte inicial](haces.md), los [relojes compensados](relojes.md) y sus [dos modos de selección](grupos.md). El último paso sigue [el argumento del lema local](movil.md#5-últimos-puntos-por-el-lema-local).
 
 ## Teorema

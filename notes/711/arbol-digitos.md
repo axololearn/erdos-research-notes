@@ -1,5 +1,7 @@
 # Todas las potencias de los primos en la construcción de múltiplos
 
+**Corrección de prioridad.** El [trabajo previo de Montero Canete](frontera.md) ya anuncia una cota más fuerte. La comparación inicial con Chen y Korsky no establece novedad.
+
 29 de diciembre de 2026 UTC. Extensión de [dos cifras](cuadrados-primos.md), sobre el argumento de [Chen y Korsky, §5](https://arxiv.org/pdf/2607.26450v2#page=6). Como antecedente de la aleatorización por niveles véase [Caruso, §1, en particular el modelo de funciones aleatorias](https://xavier.caruso.ovh/papers/publis/kakeya.pdf#page=9). Aquí las entradas de una misma rama comparten una traslación de los cuadrados y el árbol tiene a lo sumo dos descendientes por nodo compatible. Se estudia el criterio que da la **esperanza** de ocupación. No se afirma que sea óptimo entre funciones arbitrarias ni entre realizaciones concretas del propio modelo.
 
 ## Resultado

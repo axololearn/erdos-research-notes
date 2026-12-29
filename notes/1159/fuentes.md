@@ -1,5 +1,7 @@
 # Intersecciones acotadas con todas las rectas de un plano proyectivo finito
 
+**[Corrección de atribución](frontera.md).** Ya se pudieron contrastar las cinco contribuciones individuales. El mínimo de 21 y la forma del tope logarítmico tenían anuncios anteriores.
+
 Revisión de estado del 29 de diciembre de 2026 UTC. [Erdős Problem a Day](https://erdosproblemaday.com/problem/1159), [registro matemático](https://erdosproblems.ai/wiki/problems/set_systems/E1159) y [teorth](https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml). Se pregunta si existe una constante absoluta C tal que en **cada** plano proyectivo finito se pueda elegir un conjunto de puntos S con $1\le|S\cap\ell|\le C$ para **toda** recta $\ell$. Una respuesta positiva debe incluir los planos no desarguesianos. Una negativa puede probarse sólo en una sucesión de planos.
 
 * El [informe del portal](https://www.erdosproblemaday.com/report/1159) usa la convención de máximo incluido. En parte de la bibliografía se usa una cota estricta, una unidad mayor. El recuento de secantes impide C igual a tres desde orden cinco. La cota general de Erdős, Silverman y Stein de 1983 es logarítmica. En característica fija hay familias desarguesianas con cota constante. Ver [el panorama bibliográfico](https://erdosproblems.ai/wiki/problems/set_systems/E1159).
