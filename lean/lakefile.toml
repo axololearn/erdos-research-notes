@@ -1,0 +1,12 @@
+name = "erdos_notes"
+version = "0.1.0"
+defaultTargets = ["Erdos"]
+
+[[lean_lib]]
+name = "Erdos"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"

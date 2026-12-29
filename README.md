@@ -2,6 +2,19 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Formal proofs in this edition
+
+We added a [Lean 4 project](lean/README.md). The first joint audit covers 51 mathematical modules and their import file, with 446 public theorems including auxiliary lemmas. The four scope notes identify the formal statements and the steps that still rely on written arguments.
+
+| Problem | Result | Formal scope |
+| --- | --- | --- |
+| 153 | [Divergence for Sidon sets whose translates almost fit in a set of near-minimal volume](notes/153/cobertura.md), including certain generalized arithmetic progressions of growing rank | [Finite bounds and exact definitions of the gaps](notes/153/lean.md) |
+| 195 | [Two central elements separating the sides of a progression](notes/195/dos-centros.md) allow side lengths up to 39 in a finite avoiding order. [Longer central intervals](notes/195/varios-centros.md) admit linear bounds. | [Finite constructions and consequences for enumerations](notes/195/lean.md) |
+| 600 | [A fractional colouring obstruction](notes/600/fraccionaria.md) to a small difference of the first two maxima, using induced matchings that lose their unique triangle | [Switching rules and the finite expectation estimate](notes/600/lean.md) |
+| 644 | [A lower-bound construction for several residues](notes/644/residuos.md) with no assumption that a projective plane exists | [The strict numerical test and complete-family witnesses](notes/644/lean.md). [Equality](notes/644/igualdad.md) has a written proof. |
+
+## Other results
+
 **Two results with separate questions answered.** In the plane $\mathrm{PG}(2,11)$ we prove that a blocking set meeting every line in at most four points needs [at least 21 points](notes/1159/once.md). At that size [only the Klein configuration occurs](notes/1159/klein.md) up to projective equivalence. The example was known. In the [Waiter–Client maximum degree game](notes/778/constante.md) our proposed solution to [Questions 5.1–5.3 of Krivelevich and Trumer](https://arxiv.org/pdf/1807.11109#page=23) gives the constant $1/2$ at bias one, a [uniform deviation below the transition](notes/778/variable.md) and [the transition constant](notes/778/transicion.md). These questions are distinct from the full Erdős problems. The proofs have had adversarial AI readings and are offered for human review.
 
 For problem 1159, in the projective plane over a finite field of characteristic larger than a fixed degree bound d, at least $((2(d-1)\log 2)^{-1}-o(1))\log q$ [curves of degrees two through d](notes/1159/ciclos.md) are needed for their rational points to block every line. For Kestenband arcs in planes over square fields we find a difference between [odd](notes/1159/mezcla.md) and [even](notes/1159/cuarenta.md) characteristic. For problem 810 we determine [the asymptotic maximum at every fixed height](notes/810/anchas.md) in a rectangular variant.
@@ -400,4 +413,4 @@ The [two-child argument](notes/195/dos-hijos.md) localizes quadratically many of
 
 From the repository root run `python3 check.py` with Python 3.10 or later and assertions enabled. The scripts check finite examples, the numerical certificate for 153, the branching proof for 195 and intermediate identities. The asymptotic estimates rest on the written proofs. No network access is required once dependencies are installed. Use the options above to include the computer-assisted results for eight sets, the nine-vertex game and perfect B-colourings. The optional searches use C++ and in some cases Z3.
 
-Daniel Alegria Lino commissioned and directed the search. OpenAI Codex (GPT-6) and GPT-6.3 Astra agents with high reasoning effort carried out the literature searches, mathematical development, drafting, coding, testing and adversarial readings. A different agent reviewed each argument from the one that developed it. The reports refer to the drafts they read. [Corrections](REVIEW.md) identify the changes incorporated here. These are same-family AI checks. No independent human refereeing, proof-assistant verification or priority certification is claimed.
+Daniel Alegria Lino commissioned and directed the search. OpenAI Codex (GPT-6) and GPT-6.3 Astra agents with high reasoning effort carried out the literature searches, mathematical development, drafting, coding, testing and adversarial readings. A different agent reviewed each argument from the one that developed it. The reports refer to the drafts they read. [Corrections](REVIEW.md) identify the changes incorporated here. These are same-family AI checks. Formal verification covers only the statements identified in the four scope notes. No independent human refereeing or certification of priority is claimed.

@@ -1,0 +1,2 @@
+with replacement 159 without replacement 203
+reciprocal in (0.742171894,0.742171895)

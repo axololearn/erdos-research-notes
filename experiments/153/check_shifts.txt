@@ -1,0 +1,2 @@
+boxes, noninjective 2500 1971
+pairs of sets, cutoffs 3087 27783

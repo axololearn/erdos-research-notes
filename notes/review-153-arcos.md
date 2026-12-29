@@ -1,0 +1,29 @@
+# Lectura independiente del arco de alturas binarias
+
+29 de diciembre de 2026 UTC. Revisión adversarial por IA de [arcos](153/arcos.md) y comparación directa con [Davis con OpenAI Codex, §2, ecuación (4)](https://itsdavis.com/solved-conjectures/results/erdos-153-sidon-gaps/exponential-patterns/). No detecté defecto invalidante. No he comprobado prioridad bibliográfica ni formalizado el resultado.
+
+## Cuantificadores y diferencias
+
+Una diferencia de dígitos bajos de dos marcas originales tiene módulo a lo sumo $2p-1$. Dos de ellas no pueden ocultar un salto de radix R, ni siquiera en $R=4p$. Con los índices distintos, su diferencia en el cuerpo es no nula. La fórmula cuadrática determina entonces su suma y ambos índices. Si $D>\alpha p/16$, se tiene $L/R>\alpha p/16-2$, suficiente para $L\gg_\alpha p^2$ y para sustituir la cota de raíz por la de $L/p$.
+
+En el otro caso se escoge un tramo de las alturas de las marcas de A ajenas al traslado. Las diferencias de las dos coordenadas son de módulo menor que $p/2$ y por ello su reducción es fiel a la igualdad de diferencias. Si hubieran quedado cero marcas comunes tras las omisiones, se tendría $r\ge\alpha p$ y (3) ya sería imposible con $K>1/\alpha$. En caso contrario el traslado entre enteros es entero. La normalización por restar dos mínimos enteros no altera el cálculo de las diferencias. Las etiquetas no ordenadas no se repiten porque se puede orientar la igualdad según el mismo orden de los índices y aplicar la unicidad en P.
+
+## Cuenta de pendientes
+
+El resultado citado usa columnas de diámetro entero $1\le D<(p-1)/2$, multiplicadores distintos para todos los desplazamientos con signo y diferencias verticales no nulas sin repetir entre columnas. Todo esto sobrevive al recorte por una misma paridad de z. Con los multiplicadores del texto hay que sumar $b/(2a)$ al centro del peso, justamente porque la parte afín de (4) lo resta. Se usa un peso triangular de altura uno y radio efectivo $s-1$. Su semianchura más $D/2$ deja margen de sobra respecto de ambas fronteras de I. El desplazamiento par garantiza que la división por dos en el cuerpo coincide aquí con la mitad entera, incluso para el desplazamiento negativo. Así un término de peso positivo corresponde realmente a una arista, sin un acarreo en la primera coordenada.
+
+La estimación de Davis da la cuenta de parejas **ordenadas**. Dividir por dos es correcto. Para fijar constantes explícitas posibles, para p suficientemente grande se tiene $s/p\ge\alpha/9$ y $m^2-m-p\ge k^2/5$ por $m\ge k/2$, $k\ge Kp^{2/3}$. Los dos gastos son a lo sumo $2k^2/K$ y $\sqrt2 k^2/K^2$. Por ejemplo $c_0=\alpha/200$ se puede mantener eligiendo K grande de antemano. El último acarreo de altura admite alguna asignación binaria porque la discrepancia entre la diferencia deseada y la de representantes es un múltiplo de p estrictamente menor que $2p$ en módulo.
+
+## Fibras, matriz y exclusiones adversarias
+
+Para un mismo signo, dos traslaciones distintas del arco sólo pueden compartir un punto. Con m traslaciones grandes y S incidencias la suma de cuadrados de grados es a lo sumo $S+m(m-1)$ y $m^2<S^2/(4k)$ si $m>0$. Se obtiene $S\le4k/3$. Una etiqueta de posición x interviene en a lo sumo $2D$ pares. Una traslación retira así a lo sumo $D|J_t|$ aristas, por suma de grados. Con dos signos la pérdida es a lo sumo $8Dk/3$. Los dos signos son necesarios al fijar una punta de P y una posición de la etiqueta, según se correspondan en la misma orientación o en orientación inversa. Con las fibras restantes esto da grado a lo sumo $4\sqrt k$ para tal posición en el grafo de P.
+
+La contribución normalizada de las parejas de aristas cuyos bits se solapan es $O(s/\sqrt k+D s^2/k^2)$ respecto de $s^2$, usando ahora $s=\lceil B_0\log p\rceil$. Tiende a cero uniformemente. El coste de omitir posiciones, aun calculando con el grafo completo en vez del recortado, es a lo sumo $2Dr(s/k)^2$. Con $32/K^2$ mucho menor que $c_1$ la esperanza de (6) excede el umbral indicado. El orden de elección de constantes funciona porque $c_0$ pudo fijarse antes del ajuste de K.
+
+El punto delicado es que la matriz testigo Y **puede** depender de la muestra. La regla que la procesa reconstruye el grafo sin podas ni omisiones, en función sólo de sus coordenadas normalizadas y los parámetros fijos. Los emparejamientos obtenidos tras la poda dan por supresión de como máximo Z conflictos una cota inferior para el máximo sin poda. El máximo elegido sin información de omisiones toca a lo sumo M de ellas, por lo que la desigualdad $M\le m/16$ sigue valiendo aunque se cambien todas las aristas del emparejamiento. No se usa una unión sobre los conjuntos de omisiones.
+
+Cada matriz considerada por sí sola necesita a lo sumo $s(s-1)$ bits distintos para los m sucesos elegidos, porque sus etiquetas son disjuntas. Es suficiente la independencia indicada en el enunciado, tomando $K_0>(B_0+1)^2$ para logaritmos naturales. La probabilidad de cola $\exp(-m/32)$ paga las $p^{2s}$ matrices y cualquier factor polinómico de parámetros una vez que $c_1 B_0^2/128>2B_0$ con margen. La dependencia entre matrices no importa para la unión. La comparación entre $m/8$ éxitos y $m/16$ afectados deja un éxito útil y éste produce una diferencia repetida entre parejas distintas en A.
+
+## Momento de los huecos
+
+Trasladar el mínimo de A a cero permite acotar todas las sumas inferiores a $2L$ por las parejas de marcas en ese intervalo. El intervalo de escalas contiene un número comparable a $\log(p/(p^{2/3}+r))$ de bandas cuando $r=o(p)$, aunque crezca lentamente. El diámetro mínimo de A proporciona longitud suficiente y al subdividir huecos la suma de cuadrados sólo disminuye. La conclusión de divergencia requiere la relación entre n, p y r del texto. Nada en la muestra sobre parámetros simultáneos permite elegir la palabra de bits arbitrariamente.

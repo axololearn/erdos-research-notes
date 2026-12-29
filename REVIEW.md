@@ -187,3 +187,30 @@ For problem 810, reports 32 and 33 check degree 32 by a modified search and degr
 * **1159** · [Report 27](notes/review-1159-27.md) · [Report 28](notes/review-1159-28.md) · [Report 29](notes/review-1159-29.md) · [Report 30](notes/review-1159-30.md) · [Report 31](notes/review-1159-31.md) · [Report 32](notes/review-1159-32.md)
 
 For 778, reports 36–40 address maximum degree under offers and the separate one-sided estimate under alternating play. For 1159, reports 27–30 concern the bounded remainder and growing degrees, while 31–32 address the minimum and classification in the plane of order eleven. Reports 42–46 for 810 cover errors, variable code lengths, laminar supports and VC dimension. Reports 53–55 for 711 cover short closed walks and phase tests. The authors of the arguments and the reviewers were AI agents and shared a research project. The proofs are subject to further checks, particularly for overlap with other work.
+
+## First Lean release
+
+The import file, transitive axiom audit and kernel replay are documented in [the Lean guide](lean/README.md). Separate AI readings checked the arguments and their scope. The new reports follow.
+
+- [153-22](notes/review-153-22.md)
+- [153-23](notes/review-153-23.md)
+- [153-24](notes/review-153-24.md)
+- [153-25](notes/review-153-25.md)
+- [153-28](notes/review-153-28.md)
+- [153-arcos](notes/review-153-arcos.md)
+- [153-cobertura](notes/review-153-cobertura.md)
+- [153-trasladados](notes/review-153-trasladados.md)
+- [195-23](notes/review-195-23.md)
+- [195-centros](notes/review-195-centros.md)
+- [195-lean](notes/review-195-lean.md)
+- [195-varios](notes/review-195-varios.md)
+- [600-41](notes/review-600-41.md)
+- [600-cuadruplas](notes/review-600-cuadruplas.md)
+- [600-fraccionaria](notes/review-600-fraccionaria.md)
+- [600-transporte](notes/review-600-transporte.md)
+- [644-igualdad](notes/review-644-igualdad.md)
+- [644-lean](notes/review-644-lean.md)
+- [644-pares](notes/review-644-pares.md)
+- [644-planos](notes/review-644-planos.md)
+- [644-residuos-lean](notes/review-644-residuos-lean.md)
+- [644-residuos](notes/review-644-residuos.md)

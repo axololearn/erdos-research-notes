@@ -1,0 +1,18 @@
+# Machine-checked statements
+
+These files prove selected finite statements associated with four open Erdős problems. See the coverage notes for [153](../notes/153/lean.md), [195](../notes/195/lean.md), [600](../notes/600/lean.md) and [644](../notes/644/lean.md). The number of declarations includes short auxiliary lemmas. None of the four full open problems is proved here.
+
+## Reproduce the checks
+
+With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.
+
+```sh
+lake exe cache get
+python3 verify.py
+```
+
+The script checks that every source file under Erdos is explicitly imported, builds the library, runs [Audit.lean](Audit.lean), then replays the project modules with Lean's leanchecker. The audit rejects new axioms and checks the transitive dependencies of **all** project constants, including private helpers. It permits only the standard axioms propext, Classical.choice and Quot.sound. The count printed by the audit only includes public named theorems. For the individual dependencies run `lake env lean Audit.lean` after building.
+
+The development checks used the pinned toolchain and a local copy of the dependencies with their cached build products. The replay checks project declarations against that environment. It does not rebuild the compiler or recheck all of Mathlib. Checking the correspondence with a written argument, deciding historical priority and assessing a conjecture's status require separate work.
+
+Two modules for 195 contain proof terms generated from finite deductions. The generator, input files and comparisons appear in the [reproduction instructions](../notes/195/lean.md#reproducción). No external SAT solver is needed to check the Lean files. To start reading without generated deductions, see [the definitions for orderings](Erdos/P195Listing.lean) and [the existence theorem for transversal witnesses](Erdos/P644Complete.lean).
