@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 982 and pinned distances
+
+In a strictly convex n-gon with $n\ge22$, some vertex sees $\lfloor n/2\rfloor$ distinct distances if a circle misses at most $\lfloor(n+3)/5\rfloor$ vertices. The [uniform bound](notes/982/quintos.md) uses reflections, an automorphism acting through a Chebyshev polynomial, and a [finite grid check](experiments/982/grid.py). At 22 and 23 vertices [six exceptions are also allowed](notes/982/dieciseis.md). The latter proof uses 9,301 ordered gap patterns and rational enclosures. We build on [Ecam70's 17-on-a-circle argument](https://github.com/Ecam70/erdos-982-notes/blob/main/pinned22.tex). See [prior work](notes/982/frontera.md) and the [scope of Lean](notes/982/lean.md). Run the separate programs in §5 of each proof with C++20 and Python. The question for arbitrary strictly convex polygons remains open here.
+
+## Erdős 149 and small cuts
+
+For maximum degree six or seven a minimum-order counterexample to the corresponding strong edge coloring bound has [at least d+1 edges in every nontrivial cut](notes/149/cortes.md). At equality, [one side has two vertices and the other has distinct endpoints](notes/149/estrellas.md). The general coloring question remains open here.
+
 ## Erdős 149 and bipartite supports
 
 In degree six we obtain [45 colours in the absence of triangles and pentagons](notes/149/torneo.md), including all bipartite graphs. The proof also allows pentagons when no two share two consecutive edges and the graph is triangle-free. A tournament reduction bounds both sides of a bipartite strong clique support by eleven. The [finite check](experiments/149/torneo.py) enumerates 96,897 tournament classes, checks coverage independently and evaluates 11,844,349 column multisets with their tournaments. Run §4 separately with a C++17 compiler. The degree-six question on unrestricted graphs stays open here.

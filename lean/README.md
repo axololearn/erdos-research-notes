@@ -16,6 +16,8 @@ For [149](../notes/149/lean.md), the formal checks include a finite sum comparis
 
 For [64](../notes/64/lean.md) the formal checks include graph and packing lemmas and local bounds. For [107](../notes/107/lean.md) they include the tree bound for a five-point cup. For [149](../notes/149/torneo.md) they include the tournament reduction and weight transfer in P149Tournament. The graph conclusions, the geometric and SAT reductions and the C++ enumeration have no complete formal proof here.
 
+For [982](../notes/982/lean.md) P982Grid contains an interpolation bound, the two-to-one counting step, a finite-order automorphism argument and inequalities for the angular grid. For [149](../notes/149/estrellas.md) P149Cut verifies numerical bounds for Hall obstructions, lists and exceptional colors. These are partial checks. The graph constructions, geometry, C++ search and interval programs have no complete Lean verification here.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

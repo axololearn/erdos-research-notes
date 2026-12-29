@@ -4,6 +4,7 @@ import Erdos.P128Edge
 import Erdos.P128Five
 import Erdos.P128Half
 import Erdos.P128Seven
+import Erdos.P149Cut
 import Erdos.P149Three
 import Erdos.P149Tournament
 import Erdos.P149Weight
@@ -138,3 +139,4 @@ import Erdos.P835Shears
 import Erdos.P835Short
 import Erdos.P835Slice
 import Erdos.P835Weights
+import Erdos.P982Grid

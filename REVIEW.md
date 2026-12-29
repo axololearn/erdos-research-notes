@@ -308,3 +308,10 @@ These are adversarial readings by AI agents. Their scope and dependence on prior
 * For 149 see [tournaments and degree losses](notes/review-149-torneo.md), [overlapping pentagons](notes/review-149-pentagonos.md) and [another review of Hall in odd degree](notes/review-149-impar-hall.md).
 
 These are adversarial readings by AI agents. The cited external inputs are identified in the individual notes.
+
+## Additional reviews for 982 and 149
+
+* For 982 see [gap cone enumeration](notes/review-982-gaps.md), [intervals and angular extensions](notes/review-982-chords.md), [rotations and interpolation](notes/review-982-grupo.md) and [small grids](notes/review-982-grid.md).
+* For 149 see [small cuts](notes/review-149-cortes.md), [rectangle checks](notes/review-149-rectangulos.md), [auxiliary stars](notes/review-149-estrellas.md) and [the adjacent-palette correction](notes/review-149-estrellas2.md).
+
+The reviews are by AI agents. They are independent readings of the indicated parts only.
