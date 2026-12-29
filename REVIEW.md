@@ -261,3 +261,7 @@ Adversarial readings by AI. See [minimal red obstruction](notes/review-151-nucle
 ## Correction for 151
 
 The reported conclusions in editions 23 and 24 were already covered by prior work. These internal reviews concern mathematical validity. Our initial comparison missed the [priority notice](https://erdosproblemaday.com/submission/5jroao) and [stronger result through 66](https://erdosproblemaday.com/submission/jnk52w). See [the corrected attribution](notes/151/frontera.md).
+
+## Attribution review of 644, 810 and 600
+
+For the same score model, [Moreno Ruiz](https://erdosproblemaday.com/submission/eykr3f) had the stronger estimate with a reserve of rd blocks. The [correction](notes/644/reserva-lineal.md) applies to the first of the two statements in our submission. We compare [low-degree points](notes/644/proyeccion.md), [three finite cyclic parameters](notes/810/frontera.md) and the [prior bounds for 600](notes/600/frontera.md) separately. This edition changes documentation only.

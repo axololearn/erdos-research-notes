@@ -2,6 +2,10 @@
 
 29 de diciembre de 2026 UTC. Resultado parcial para [Erdős 644](https://erdosproblemaday.com/problem/644). La [cota para un núcleo casi completo](https://erdosproblems.ai/wiki/research/erdos_644/almost_cores) de Plasma permite ignorar puntos de baja frecuencia en la construcción de siete filas con el patrón de Fano. Aquí extraemos **una sola subfamilia** y en ella se pueden eliminar de una vez todos esos puntos. El núcleo puede ser arbitrariamente grande. Se conserva la condición local y se controlan a la vez las transversales tras cada borrado de a lo sumo un múltiplo fijo del rango. En el argumento interviene el [teorema de supresión mediante momentos](https://erdosproblems.ai/wiki/research/erdos_644/incidence_moment_rounding) de Plasma.
 
+## Comparación con el trabajo anterior
+
+El [trabajo de Fernando Moreno Ruiz sobre puntos de grado bajo](https://erdosproblemaday.com/submission/3t79vm) ya utiliza los resultados de Plasma para siete filas y da una cota con $\lceil (35k)^{1/3}\log(kD)\rceil+1$ en un criterio que controla los puntos fuera de una fila y un conjunto auxiliar. La cuestión que tratamos es escoger una misma subfamilia con trazas disjuntas que funcione para **todos** los conjuntos T del enunciado, con $r\ge5$. Para $r=7$ el exponente del logaritmo en nuestra pérdida es $2/3$. Son conclusiones distintas. La comparación no atribuye a esta nota la idea de suprimir puntos de baja frecuencia.
+
 ## Enunciado
 
 Sea H una familia finita de conjuntos no vacíos de tamaño a lo sumo k. Supóngase que toda subfamilia de a lo sumo r miembros admite una transversal de a lo sumo dos puntos, propiedad $P_r$, con $r\ge5$. Escribir $b=\lfloor(r-1)/2\rfloor$, $B=\binom{2b}{b}$. Para un conjunto T, sea $H_T$ la familia de las filas disjuntas de T. Usar $\tau(\varnothing)=0$ para la familia sin filas. Sea $Z$ un conjunto de puntos, cada uno en a lo sumo D filas de H, con $D\ge1$. Fijar un real $a\ge0$.

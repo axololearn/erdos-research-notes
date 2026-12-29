@@ -2,6 +2,12 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Correction for the local-score estimate in Erdős 644
+
+[Fernando Moreno Ruiz, §1, 26 December](https://github.com/f3rnandomoreno/erdos-644-transversal-bounds/blob/0cc39b34cff9faa2c625db486f8ab2245c98e39b/scores/scores.pdf) already proved the stronger bound $\tau\le\lceil c_r k\rceil+B(rd)-1$ for the same hypotheses. Since $\tau$ and $B$ are integers and $B$ is nondecreasing, this implies our bound $\tau<c_r k+B(2rd)$. We missed this [earlier work](https://erdosproblemaday.com/submission/eykr3f) in edition 22 and part 1 of our submission. Our [shifted-product proof](notes/644/reserva-lineal.md) is an alternative argument with a larger error term. We withdraw any suggestion of priority for the linear dependence on the number of scores.
+
+Our [second statement](notes/644/proyeccion.md) concerns a single projection that works for all allowed deletions. See [Moreno Ruiz on low-degree points](https://erdosproblemaday.com/submission/3t79vm) for the related earlier criterion. We also clarify prior constructions for [three entries in the cyclic table for 810](notes/810/frontera.md) and antecedents of the [estimates for 600](notes/600/frontera.md).
+
 ## Erdős 151. Correction of attribution
 
 **The range through 60 and the spanning certificate at order 53 were already known.** We missed earlier work when preparing editions 23 and 24. We withdraw any suggestion that our notes resolve a previously open case.
@@ -31,12 +37,12 @@ Compare with [the first census](experiments/151/census.txt), [second census](exp
 
 The full problems remain open in this work. The [Lean project](lean/README.md) at that stage covered 84 mathematical modules and one import file. We audited the axioms of 725 public theorems including auxiliary lemmas and replayed all 85 modules with the Lean kernel. Each coverage note specifies which parts are proved formally. The other arguments have written proofs and separate AI reviews.
 
-| Problem | New result | Coverage |
+| Problem | Statement | Coverage |
 | --- | --- | --- |
 | 153 | [For every n ≥ 400 a Sidon set of n integers exists whose largest gap between consecutive sums is at most 79,000 times the integer square root of n](notes/153/intercalado.md). The elementary construction has a complete Lean proof. A separate version with the Davis–Codex core has simultaneous distributional estimates. | [Scope](notes/153/lean.md) · [Lean theorem](lean/Erdos/P153AllGap.lean) |
 | 195 | [Nested prefixes](notes/195/pasado.md) of length 2n force at least 3n predecessors of zero, and this exact minimum is attained in the space of avoiding linear orders. [Two anchors](notes/195/dos-anclas.md) force inversions at positive density. | [Scope](notes/195/lean.md) |
 | 600 | [A strict common-neighbour probability bound](notes/600/tercio.md) under the small-jump hypothesis, with the law of a random triangle corner. A [second estimate](notes/600/pareja-uniforme.md) uses uniformly chosen vertices. | [Scope](notes/600/lean.md) |
-| 644 | [A linear reserve for rounding simultaneous local scores](notes/644/reserva-lineal.md), [adaptive queries](notes/644/consultas.md), [an exchange inequality](notes/644/intercambio.md) and [one projection preserving small deletion residuals](notes/644/proyeccion.md). | [Scope](notes/644/lean.md) |
+| 644 | [An alternative proof for local scores with a larger error than Moreno Ruiz’s](notes/644/reserva-lineal.md), [adaptive queries](notes/644/consultas.md), [an exchange inequality](notes/644/intercambio.md) and [one projection preserving small deletion residuals](notes/644/proyeccion.md). | [Scope](notes/644/lean.md) |
 
 ## First Lean release
 

@@ -1,6 +1,12 @@
 # Una reserva lineal para puntuaciones locales y un número arbitrario de filas
 
-29 de diciembre de 2026 UTC. Resultado parcial para [Erdős 644](https://erdosproblemaday.com/problem/644). El modelo y el argumento del precio se deben a [Cinna Davis y OpenAI Codex](https://itsdavis.com/solved-conjectures/results/erdos-local-transversals/fixed-seven/). Para siete filas su cota tiene término de error $B(7d\lceil 7d/4\rceil+1)$. Aquí se obtiene $B(14d)$ en el mismo modelo. Se propone además una versión para todo r fijo. Los dos pasos son una regla de asignación por máscaras independientes y un redondeo con reserva común para dimensiones de escalas arbitrarias.
+29 de diciembre de 2026 UTC. Resultado parcial para [Erdős 644](https://erdosproblemaday.com/problem/644). El modelo y el argumento del precio se deben a [Cinna Davis y OpenAI Codex](https://itsdavis.com/solved-conjectures/results/erdos-local-transversals/fixed-seven/). Para siete filas su cota tiene término de error $B(7d\lceil 7d/4\rceil+1)$. El argumento de esta nota obtiene $B(14d)$ en el mismo modelo y se aplica a todo r fijo. Ver la corrección de atribución antes de comparar estos errores. Los dos pasos son una regla de asignación por máscaras independientes y un redondeo con reserva común para dimensiones de escalas arbitrarias.
+
+## Corrección de atribución
+
+El [trabajo de Fernando Moreno Ruiz del 26 de diciembre](https://github.com/f3rnandomoreno/erdos-644-transversal-bounds/blob/0cc39b34cff9faa2c625db486f8ab2245c98e39b/scores/scores.pdf), §1, ya demuestra en el mismo modelo, para todo $r\ge3$,
+$$\tau\le\lceil c_r k\rceil+B(rd)-1.$$
+El [dictamen actualizado](https://erdosproblemaday.com/submission/eykr3f) incluye tanto esta cota como el cálculo para siete. Por la integralidad de $\tau$ y B, equivale a $\tau<c_r k+B(rd)$. Como $B(rd)\le B(2rd)$, la cota de arriba implica el teorema de esta nota y permite una reserva menor. Omitimos esta referencia en la edición 22 y en el primer apartado del envío s5xhs5. La regla de producto desplazado que sigue da una demostración alternativa con más bloques. No reivindicamos prioridad para el error lineal, para el coeficiente ni para la extensión a r arbitrario.
 
 ## 1. Enunciado
 

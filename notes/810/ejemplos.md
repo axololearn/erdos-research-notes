@@ -40,3 +40,5 @@ El [verificador](../../experiments/810/check_orbits.py) no usa la poda del [gene
 | Binario elemental de orden 16 | 9 | 1152 | 441 |
 
 La energía de estos dos casos sirve para comprobar la convención de conteo. No proporciona una estimación asintótica.
+
+La [revisión de antecedentes](frontera.md) muestra que los parámetros cíclicos 18 con 10, 21 con 12 y 27 con 14 ya se deducen por doble cubierta de circulantes propios conocidos. Se mantienen como ejemplos reproducibles.
