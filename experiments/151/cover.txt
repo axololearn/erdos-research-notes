@@ -1,0 +1,8 @@
+local patterns 33 states 6992
+close 23 3569ac (0, 0, 0, 0) -4
+close 24 33569ac (0, 0, 0, 0) -2
+close 25 33569acc (0, 0, 0, 0) -6
+profiles 112 after activity bound 87
+z 23 profiles 4 max slack -4
+z 24 profiles 19 max slack -2
+z 25 profiles 64 max slack -6

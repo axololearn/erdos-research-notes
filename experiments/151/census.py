@@ -22,6 +22,7 @@ def verify():
                 continue
             tally['rigid']+=1
             assert n>=8
+            assert star(a)>=5  # Also used for beta at most ten.
             e=sum(d)-3*n
             census[n,e]+=1
             r=out(a)

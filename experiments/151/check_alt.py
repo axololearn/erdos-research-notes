@@ -136,6 +136,7 @@ def verify_link(adj,alpha,limits):
     V = frozenset(range(n))
     outgoing = [d[i]-4+alpha(V-{i}-N) for i,N in enumerate(adj)]
     base, slacks = limits
+    assert min(g for _,g in slacks)<=2  # maximum star value >= 5
     # Infinity for vertices in no independent triple, without an assumed cap.
     high = [base[i]+min((g for T,g in slacks if i in T),default=float('inf'))
             for i in V]

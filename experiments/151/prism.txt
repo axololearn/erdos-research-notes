@@ -1,0 +1,3 @@
+profile 0 budget 46 no centre 54 too many active 47 maximum active 7
+profile 1 budget 36 no centre 55 too many active 59 maximum active 2
+profile 2 budget 38 no centre 42 too many active 40 maximum active 5

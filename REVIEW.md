@@ -253,3 +253,7 @@ Further AI readings of the written results and checks of correspondence with for
 ## Order 53 without four-cliques
 
 [Proof review](notes/review-151-cincuenta-tres.md) and [a second test of the census](notes/review-151-censo.md). Both were performed by AI.
+
+## General graphs and the range H(n) ≤ 12
+
+Adversarial readings by AI. See [minimal red obstruction](notes/review-151-nucleo.md), [support prices](notes/review-151-precios.md), [independent support checks and small thresholds](notes/review-151-soportes.md) and [larger orders](notes/review-151-doce.md). The [prism route](notes/review-151-prisma.md) and [red restoration](notes/review-151-roja.md) have separate reports. The primary computation at order 53 does not require the prism classification.

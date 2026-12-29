@@ -1,4 +1,6 @@
 import Erdos.P151Cap
+import Erdos.P151Lift
+import Erdos.P151Price
 import Erdos.P151Wagner
 import Erdos.P153
 import Erdos.P153AllGap
