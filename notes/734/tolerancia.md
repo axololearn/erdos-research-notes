@@ -1,6 +1,6 @@
 # Cada punto tiene multiplicidad uno frente a casi todos los compañeros de cada grupo
 
-29 de diciembre de 2026 UTC. Refuerzo de [dos plantillas](dos-plantillas.md), con lectura adversarial de IA documentada en REVIEW.md. Se conserva la carga exacta frente a las celdas grandes. Todavía hay parejas sin cubrir y parejas dobles.
+29 de diciembre de 2026 UTC. Refuerzo de [dos plantillas](dos-plantillas.md), con [revisión independiente de IA](../review-734-13.md). Se conserva la carga exacta frente a las celdas grandes. Todavía hay parejas sin cubrir y parejas dobles.
 
 ## Enunciado
 

@@ -1,0 +1,5 @@
+Local inequalities checked for the 12 systems.
+Endpoint charges verified.
+9735 cells per half, 38 strips per end.
+M = 5254068855694369928 / 10000000000000000 lambda = 5253982 / 10000
+Certified lower bound 30.672 for the limit inferior.

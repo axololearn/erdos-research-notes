@@ -1,0 +1,1 @@
+permutations 23 pairs 225058 62732

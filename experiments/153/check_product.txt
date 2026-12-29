@@ -1,0 +1,6 @@
+matched pairs at p=257, dilations and direction 970 187
+p, p^2, product classes, supports of three projections: 31 961 946 309 324 481
+p, p^2, product classes, supports of three projections: 61 3721 3592 1117 1169 1877
+p, p^2, product classes, supports of three projections: 127 16129 15309 4520 4743 8215
+p, p^2, product classes, supports of three projections: 257 66049 61927 17669 18488 32482
+p, p^2, product classes, supports of three projections: 509 259081 239852 66671 69901 128803

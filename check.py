@@ -13,7 +13,21 @@ def main():
         "order195","three_parts195","finite_end195","apex_check195","split_exact195",
         "boundary195","195/check_chains",
         "734/dos_opciones","734/etiquetas","734/mixta","734/triangulos","734/dos_plantillas",
-        "864/fibras","864/acarreos","864/singer","864/involuciones","864/momentos","864/doble","864/tercera","864/curvas"
+        "864/fibras","864/acarreos","864/singer","864/involuciones","864/momentos","864/doble","864/tercera","864/curvas",
+        "153/check_wick",
+        "153/extremos/check",
+        "195/paired",
+        "195/second",
+        "734/esquinas",
+        "864/rectas",
+        "864/reflejos",
+        "864/check_tramos",
+        "864/energia",
+        "153/check_digits",
+        "153/check_product",
+        "195/transfer",
+        "195/mass",
+        "864/alturas", "734/binomios", "195/depth", "864/covarianza"
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")

@@ -1,6 +1,6 @@
 # Corrección de las cargas por pendiente recuperada con las mismas dos plantillas
 
-29 de diciembre de 2026 UTC. Ampliación de [dos plantillas](dos-plantillas.md), motivada por la [objeción de la revisión independiente](../review-734-12.md). Esta corrección elimina una desigualdad de conteos de incidencias, sin demostrar unicidad individual. Pendiente de otra revisión.
+29 de diciembre de 2026 UTC. Ampliación de [dos plantillas](dos-plantillas.md), motivada por la [objeción de la revisión independiente](../review-734-12.md). Esta corrección elimina una desigualdad de conteos de incidencias, sin demostrar unicidad individual. La [revisión de IA](../review-734-13.md) aportó la rectificación del final.
 
 ## El defecto de la primera asignación
 
@@ -54,7 +54,7 @@ $$
 $$
 Se obtiene el sistema de [rigidez de dos opciones](rigidez.md) en el grupo diedral $K\rtimes\{\pm1\}$ de orden $2p$. La multiplicación izquierda por $(-v_0,-1)$ lleva $(h,+1)$ a $(-h-v_0,-1)$ e intercambia de vuelta ambas columnas. Para x fijo cada traslación se usa una sola vez al variar $x'\ne x$. Las filas son los p valores de x. La rigidez exigiría $p-O(1)$ columnas completas. Sin embargo cada columna tiene menos de p grupos activos en la celda por (3) de la nota de partida, tanto allí como en la versión de tolerancia fija. Esto excluye la unicidad para las dos plantillas actuales aun después de corregir las cargas por pendiente.
 
-## Variante sin la pendiente compartida
+## Variante con intercambio de coordenadas
 
 Como alternativa para explorar la unicidad, intercambiar y y z en la segunda plantilla después de calcular las fórmulas de las coordenadas, manteniendo la primera igual. Ya no se recupera una pendiente común de ambas. La inyectividad en cada plantilla se conserva por permutación. También la cota de cuatro puntos comunes se mantiene para $p>5$. En efecto las ecuaciones de igualdad tienen, como partes homogéneas de grado dos en i y x, $ix-2x^2$ y $x^2-ix-i^2$. La primera se escribe
 $$
@@ -62,7 +62,7 @@ $$
 $$
 con P de término principal $2x^2$. Sustituir $i=P(x)/(x+c)$ en la otra y multiplicar por $(x+c)^2$ da un polinomio en x de grado cuatro, de coeficiente principal $1-2-4=-5$. Para $x=-c$ sólo puede haber soluciones si $P(-c)=0$. Entonces la cuártica es divisible por $(x+c)^2$ y se obtienen como máximo dos valores adicionales de i en esa fibra por la segunda ecuación. En total hay a lo sumo cuatro soluciones.
 
-Esta variante no ofrece la cuenta de pendiente común, pero conserva las conclusiones originales y la tolerancia por grupo. No se demuestra que el cambio permita obtener unicidad.
+Esta variante conserva las conclusiones originales y la tolerancia por grupo. Una coordenada común oculta impide la unicidad, como se prueba al final.
 
 ## Contraste finito de las tres asignaciones
 

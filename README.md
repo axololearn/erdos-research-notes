@@ -2,22 +2,32 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
-For problem 153 we give a universal numerical bound. Other results cover special cases or give necessary or sufficient conditions. **The general questions remain open in this work.** The proofs, review reports and corrections are in Spanish. The verifiers use Python's standard library. Optional searches use C++17 and, for problem 195, Z3.
+For problem 153 we give a universal numerical bound. Other results cover special cases or give necessary or sufficient conditions. **The general questions remain open in this work.** The proofs, review reports and corrections are in Spanish. The verifiers use Python's standard library. Optional searches use C++17 or C++20 and, for problem 195, Z3.
 
 | Problem | Main argument | Checks |
 | --- | --- | --- |
-| [153. Squared gaps in a Sidon sumset](https://erdosproblemaday.com/problem/153) | [A universal lower bound of 30.5841](notes/153/cota.md) | [Exact certificate](experiments/153/independent/check_30584.py) and [second computation](experiments/153/independent/alternate.py) |
-| [195. Progressions in a permutation of the integers](https://erdosproblemaday.com/problem/195) | [Large inversions on each ray](notes/195/semirrecta.md) | [Resolution certificate checker](experiments/195/check_chains.py) |
+| [153. Squared gaps in a Sidon sumset](https://erdosproblemaday.com/problem/153) | [A universal lower bound of 30.672](notes/153/extremos.md) | [Endpoint certificate](experiments/153/extremos/check.py) and [additional calculation](notes/review-153-18.md) |
+| [195. Progressions in a permutation of the integers](https://erdosproblemaday.com/problem/195) | [Large inversions on each ray](notes/195/semirrecta.md) and [opposite binary orders](notes/195/masa.md) | [Resolution certificate checker](experiments/195/check_chains.py) |
 | [734. Repetition of block sizes](https://erdosproblemaday.com/problem/734) | [Approximate designs for every large order](notes/734/tolerancia.md) | [Incidence counts](experiments/734/dos_plantillas.py) |
 | [864. At most one repeated sum](https://erdosproblemaday.com/problem/864) | [Exponential fibres in integer intervals](notes/864/asimetria.md) | [Finite groups](experiments/864/fibras.py) and [integer lifts](experiments/864/acarreos.py) |
 
-## 153 · A universal bound of 30.5841
+## 153 · A universal bound of 30.672
 
 Let $A$ be a Sidon set of $n$ integers. Write $s_1<\ldots<s_t$ for the sums of unordered pairs from $A$, including doubles, so $t=n(n+1)/2$. For every sequence of such sets with $n\to\infty$,
 
 $$
-\liminf_{n\to\infty}\frac1t\sum_{i<t}(s_{i+1}-s_i)^2 \ \ge\ 30.5841 .
+\liminf_{n\to\infty}\frac1t\sum_{i<t}(s_{i+1}-s_i)^2 \ \ge\ 30.672 .
 $$
+
+The [endpoint argument](notes/153/extremos.md) charges a difference according to where both marks lie. The extra information improves our previous bound of 30.5841. The proof builds on the earlier estimate below. For the stronger bound, run
+
+~~~sh
+python3 -E -s -B experiments/153/extremos/check.py
+~~~
+
+The program checks the integer inequalities on 9,735 cells per half and 38 strips at each end. The [review](notes/review-153-18.md) gives a separate way to integrate each correction. The proof uses fixed data. Neither the optional numerical search nor an assumption about its convergence is needed.
+
+### Base estimate of 30.5841
 
 This gives a small improvement on [the bound of about 30.582098 by mrm-vdb](https://github.com/mrm-vdb/sidon-gap-bounds/blob/main/proof.md). We use that author's six shifts, local inequalities, weights and approximate macroscopic breakpoints. Our certificate controls the integration error of a projected test function using bounds on its primitive. It uses an explicit fine-scale partition and a new vector. The question asks for divergence to infinity, which this bound does not imply.
 
@@ -64,7 +74,7 @@ For fixed $P,T$, if any such completion avoids all four-term progressions, a uni
 
 For the different model in which the free nonnegative ray in $T$ precedes the negative ray in reverse $T$, we prove a [sharp threshold](notes/195/umbral.md). In any binary residue node normalised to the integers with no negative prefix entries, the largest nonnegative prefix value in the second child is at most 8. A prefix in such a node can cover 0 through 8, but cannot cover 0 through 9. The proof uses an unbounded descent argument and [seven finite certificates](experiments/apex_check195.py) with 144 contradiction leaves. Both sharpness examples have [independent finite checks](experiments/split_exact195.py).
 
-The [splicing lemma](notes/195/empalme.md) reduces a sufficient extension property to the single prefix $(0)$. For each fixed $A$, it would suffice to cover $[-B,A]$ for arbitrary $B$ by admissible prefixes starting at 0 with all further nonnegative entries before the negative ones, and a bound on the nonnegative entries independent of $B$. We have not established this base property.
+The [splicing lemma](notes/195/empalme.md) reduces a sufficient extension property to the single prefix $(0)$. For each fixed $A$, it would suffice to cover $[-B,A]$ for arbitrary $B$ by admissible prefixes starting at 0 with all further nonnegative entries before the negative ones, and a bound on the nonnegative entries independent of $B$. The [descent proof](notes/195/descenso.md) rules out that base property. The conditional argument records a failed strategy.
 
 ## 734 · Approximate designs for every large order
 
@@ -115,6 +125,31 @@ For a different model, let $G$ map onto $\mathbb F_p^*\times\mathbb F_p$ with ke
 For templates $A,B$ in the product of an interval of length $L$ with a finite abelian group carrying uniform probability, if $A+A$, $A+B$ and $B+B$ are disjoint, then the [template bound](notes/864/ranuras.md) gives $|A|+|B|\le 2L/3$ in the measurable case. Both sets must be nonempty. There is a sharp boundary correction for discrete intervals.
 
 The [weighted template](notes/864/intensidades.md) allows a weaker restriction on mixed sums. In another modular model with two exponential branches in opposite classes modulo three, we analyze [a third class without opposite pairs](notes/864/tercera.md) and prove a [bound of $4/\sqrt5$ in units of $p$](notes/864/pares-ordenados.md) when this third class has at least $\varepsilon p$ points. The estimates for [directions](notes/864/direcciones.md) and [points on one irreducible curve](notes/864/curvas.md) allow opposite pairs under geometric restrictions. All three classes use the ambient group specified in those notes.
+
+## Further results and limitations
+
+* **153.** There are restrictions on [polynomial](notes/153/polinomios.md) and [exponential](notes/153/exponenciales.md) constructions and on [packing translates of quadratic graphs](notes/153/derivadas.md). The notes on [traces](notes/153/traza.md), [joint moments](notes/153/caos.md) and [phases](notes/153/fases.md) test how much the moment constraints alone can imply.
+* **195.** [Simultaneous inversions](notes/195/simultaneas.md) link the two rays under a sparsity hypothesis. In the [second-ray prefix model](notes/195/segunda.md), covering the first $m$ indices of that ray alone forces radius at least of order $m^2$ and length at least of order $m^{2\log_2\phi}$, where $\phi$ is the golden ratio. The later [descent argument](notes/195/descenso.md) rules out unbounded coverage in this model. The [review](notes/review-195-10.md) excludes even the first 35 indices.
+* **734.** [Exchanging corners of rectangles](notes/734/esquinas.md) gives spectral restrictions on any exact solution. The [weighted](notes/734/pesos.md) and [median](notes/734/medianas.md) arguments explain a [limitation](notes/734/banda.md) of using only the row and column subspace. The [finite example](notes/734/experimento-esquinas.md) checks inertia counts in a separate model.
+* **864.** The [span algorithm](notes/864/tramos.md) addresses finite symmetric examples. The [stability argument](notes/864/estabilidad.md) and [sixth moment](notes/864/energia.md), with a [refinement](notes/864/soporte.md), give necessary conditions near the upper endpoint. They do not exclude that endpoint.
+
+## Quantitative obstruction to opposite binary orders
+
+The [counting argument for 195](notes/195/masa.md) applies to any finite set $S$ containing the integers from $-m$ through $m-1$. For every order $T$ on integer labels defined by independent priorities in the binary residue tree, there are $\gg m^2$ pairs $a<b$ in $S$ with $a<_T b$ for which
+
+$$
+ 3a-2b<2a-b<0\le 2b-a<3b-2a
+$$
+
+and all four displayed continuations are outside $S$. The proof also allows holes and remote labels. The statement is independent of the order in which the labels of $S$ were visited. If $S$ is the set of a prefix of a hypothetical four-free enumeration, this forces at least that many future comparisons to disagree with $T$ on the right or its reverse on the left. An unrestricted continuation can mix the residue classes. See the [finite set proof](notes/195/mixto.md), [review](notes/review-195-13.md), [finite control](experiments/195/mass.py) and [related priority results by Ledesma Márquez](https://erdosproblemaday.com/submission/vgyc36). We do not claim an improvement over his exact coverage thresholds for the additional priority rules studied there.
+
+The [two-child argument](notes/195/dos-hijos.md) localizes quadratically many of these pairs among those **already separated by the first** $\log_2\log_2(R/K)+O(1)$ **bits**, where $R=\max_{v\in S}(1+|v|)$ and $K$ is the scale of the occupied central interval. The [depth examples](notes/195/profundidad.md) show this precision is optimal up to a bounded additive error for unordered sets. The [translation step](notes/195/traslaciones.md) first fixes the source class at the enlarged modulus. See the [finite tests](experiments/195/depth.py).
+
+## Construction attempts and limitations
+
+* **153.** [Digital memory](notes/153/digitos.md), [quadratic control digits](notes/153/tres-cifras.md) and [rounding smooth profiles](notes/153/curvas-suaves.md) restrict three possible ways of building examples. The [ordered group construction](notes/153/lexicografico.md) permits freedom that does not directly transfer to the integers.
+* **734.** The [diagonal obstruction](notes/734/diagonales.md) explains why one cannot impose exact coverage within the indicated class of additive templates. The [sphere construction](notes/734/esfera.md) addresses the margins only.
+* **864.** [Mixing on Singer sets](notes/864/mezcla-singer.md) permits [arbitrary heights](notes/864/alturas.md) under the stated residue hypotheses. Separate notes treat [two mixed branches](notes/864/ramas-mixtas.md) and near-full occupation for [Ruzsa](notes/864/altura-paridad.md) and [Singer](notes/864/paridad-singer.md). A [three-pair inequality](notes/864/tercera-pareja.md) proves the conjectured constant in those two models for profiles with nonnegative integrated covariance. The [profile checks](experiments/864/covarianza.py) illustrate the limitation of the sign hypothesis. The unrestricted upper bound is still open.
 
 ## Reproduction and provenance
 

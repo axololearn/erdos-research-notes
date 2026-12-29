@@ -1,0 +1,4 @@
+depth schedules 4987
+residue layers 9
+both-child induction checks 491
+finite-depth constructions 27

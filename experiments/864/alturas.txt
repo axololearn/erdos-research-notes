@@ -1,0 +1,11 @@
+q 2 filas sin x+y=h 12 con x+y=h 9
+q 3 filas sin x+y=h 36 con x+y=h 16
+q 4 filas sin x+y=h 80 con x+y=h 25
+q 5 filas sin x+y=h 150 con x+y=h 36
+q 7 filas sin x+y=h 392 con x+y=h 64
+q 8 filas sin x+y=h 576 con x+y=h 81
+q 9 filas sin x+y=h 810 con x+y=h 100
+q 11 filas sin x+y=h 1452 con x+y=h 144
+q 13 filas sin x+y=h 2366 con x+y=h 196
+q 16 filas sin x+y=h 4352 con x+y=h 289
+perfiles 72819 admisibles para (4) 14556 igualdades en (6) 5

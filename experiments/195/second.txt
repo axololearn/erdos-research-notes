@@ -1,0 +1,1 @@
+Verified 374 trees. Counts for D=0,...,9: 1 3 8 21 55 144 377 987 2584 6765

@@ -1,0 +1,4 @@
+(3,) perfiles 400 pasan 117 covarianza negativa 0 exceden sin corrección 0
+(3, 1) perfiles 1225 pasan 538 covarianza negativa 244 exceden sin corrección 2
+(3, 3) perfiles 7056 pasan 3312 covarianza negativa 1686 exceden sin corrección 38
+(3, 1, 1) perfiles 3136 pasan 1815 covarianza negativa 1010 exceden sin corrección 0

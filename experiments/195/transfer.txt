@@ -1,0 +1,2 @@
+ordered leaf pairs 5334 charges 288036
+7 integer powers and 10 depths checked with exact fractions

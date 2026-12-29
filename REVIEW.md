@@ -42,3 +42,21 @@ The files in this edition include formatting corrections to avoid interpreting p
 * For 195, see the [threshold verification](notes/review-195-5.md) and the [one-ray proof audit](notes/review-195-6.md). Only the thresholds and the counting bounds stated in the paper are claimed in this edition.
 * For 734, see [the incidence calculation](notes/review-734-12.md) and [the estimate for fixed tolerance](notes/review-734-13.md). The additional calculation about repeated pairs in the first report refers to the particular labels in that draft.
 * For 864, the reports cover [weights](notes/review-864-14.md), [the third class](notes/review-864-15.md), [ordered pair counts](notes/review-864-16.md), [directions](notes/review-864-17.md) and [a single curve](notes/review-864-18.md).
+
+
+## Additional adversarial readings
+
+The reports record independent AI readings of drafts. Editorial updates and additional cross-references can change the hashes quoted in those reports. The release manifest gives the hashes of the actual files included.
+
+* **153** · [Report 13](notes/review-153-13.md) · [Report 14](notes/review-153-14.md) · [Report 15](notes/review-153-15.md) · [Report 16](notes/review-153-16.md) · [Report 17](notes/review-153-17.md) · [Report 18](notes/review-153-18.md) · [Report 19](notes/review-153-19.md) · [Report 20](notes/review-153-20.md) · [Report 21](notes/review-153-21.md)
+* **195** · [Report 7](notes/review-195-7.md) · [Report 8](notes/review-195-8.md) · [Report 9](notes/review-195-9.md) · [Report 10](notes/review-195-10.md) · [Report 11](notes/review-195-11.md) · [Report 12](notes/review-195-12.md) · [Report 13](notes/review-195-13.md)
+* **734** · [Report 14](notes/review-734-14.md) · [Report 15](notes/review-734-15.md) · [Report 16](notes/review-734-16.md) · [Report 17](notes/review-734-17.md) · [Report 18](notes/review-734-18.md) · [Report 19](notes/review-734-19.md) · [Report 20](notes/review-734-20.md) · [Report 21](notes/review-734-21.md)
+* **864** · [Report 19](notes/review-864-19.md) · [Report 20](notes/review-864-20.md) · [Report 21](notes/review-864-21.md) · [Report 22](notes/review-864-22.md) · [Report 23](notes/review-864-23.md) · [Report 24](notes/review-864-24.md) · [Report 25](notes/review-864-25.md) · [Report 26](notes/review-864-26.md) · [Report 27](notes/review-864-27.md)
+
+The 153 endpoint check includes a different exact integration of the discounts. The later 195 arguments rule out a sufficient condition considered in the earlier splicing note. The 734 diagonal count is by indexed blocks if a relabelling makes distinct indices describe the same subset. For 864 the residue, occupancy and diameter conditions in each statement are essential. No argument here resolves a general question.
+
+## Depth and the source of each translation
+
+The [translation review](notes/review-195-14.md) found that a single itinerary need not bring all seeds to one target when the modulus increases. The corrected proof creates more seeds and fixes the finer residue before selecting the itinerary. See also the [depth examples](notes/review-195-15.md) and [induction audit](notes/review-195-16.md). These estimates concern finite label sets and binary orders.
+
+For 864 the [three-pair review](notes/review-864-28.md) identified a necessary qualification about centering the interval. The [revised theorem](notes/864/tercera-pareja.md) explicitly assumes the designated sum is attained for the quantitative estimate. Without this condition the ordinary Sidon bound suffices for that case.

@@ -1,6 +1,6 @@
 # Reducción a una familia de extensiones sobre dos semirrectas
 
-29 de diciembre de 2026 UTC. Propuesta para [Erdős 195](https://erdosproblemaday.com/problem/195), a partir del [criterio de dos colas de Davis](https://github.com/1337isnot1337/solved-conjectures/blob/675654f67f240d08a3d9f348ec715cf3192c9b31/research/erdos-195-signed-monotone-progressions/SPLIT-TAILS.md) y la [recursión de Ho para los no negativos](https://arxiv.org/abs/2609.12780). Es una implicación suficiente. Queda por probar la hipótesis E para el prefijo (0).
+29 de diciembre de 2026 UTC. Propuesta para [Erdős 195](https://erdosproblemaday.com/problem/195), a partir del [criterio de dos colas de Davis](https://github.com/1337isnot1337/solved-conjectures/blob/675654f67f240d08a3d9f348ec715cf3192c9b31/research/erdos-195-signed-monotone-progressions/SPLIT-TAILS.md) y la [recursión de Ho para los no negativos](https://arxiv.org/abs/2609.12780). Es una implicación suficiente. El [descenso posterior](descenso.md) demuestra que la hipótesis E para el prefijo (0) es falsa. Se conserva la reducción para documentar esta vía descartada.
 
 ## Hipótesis y conclusión
 
@@ -53,4 +53,4 @@ La [revisión adversarial](../review-195-4.md) observó que basta la hipótesis 
 
 Si P no es vacía, usar la altura $\max_{x\in P}\max(x,-1-x)$. Para altura positiva la normalización de cada restricción no vacía reduce estrictamente la altura. En altura cero, además de las bases sólo hay palabras de soporte $\{-1,0\}$, y éstas se reducen a las dos bases de un término. Las tres palabras base son admisibles, pues una progresión que empiece en 0 o en −1 tiene los tres términos siguientes del mismo lado del corte. La palabra vacía es admisible por alternancia en una semirrecta y por preferencias opuestas al repartir en dos y dos.
 
-No se ha demostrado E((0)). En particular, poder escoger una solución finita para cada par A,B, sin una cota uniforme en B sobre las entradas nuevas no negativas, no justificaría el paso entre niveles. El [umbral de la primera semirrecta](umbral.md) también impide suponer que las bases con B igual a cero se puedan cubrir sin usar negativos adicionales.
+La [prueba por descenso](descenso.md) descarta E((0)). En particular, poder escoger una solución finita para cada par A,B, sin una cota uniforme en B sobre las entradas nuevas no negativas, no justificaría el paso entre niveles. El [umbral de la primera semirrecta](umbral.md) también impide suponer que las bases con B igual a cero se puedan cubrir sin usar negativos adicionales.

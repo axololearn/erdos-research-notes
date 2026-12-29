@@ -1,0 +1,9 @@
+1024 small supports checked against every relevant binary choice
+96 renewal tests using losses on both siblings
+radius 8 exposed 43 minority 10
+radius 16 exposed 171 minority 57
+radius 32 exposed 683 minority 274
+radius 64 exposed 2731 minority 1209
+radius 128 exposed 10923 minority 5106
+radius 256 exposed 43691 minority 21049
+100 additional supports with holes checked
