@@ -11,6 +11,7 @@ def main():
     if not __debug__ or sys.version_info < (3,10):
         raise SystemExit("Use Python >=3.10 without -O")
     scripts = [
+        '475/check',
         '153/check_mesh','195/anidados','195/nueve','600/check_orbits','600/check_diagonals','644/exchange','644/reserve',
         "153/check_shifts","600/check_groups","600/check_lists",
         "153/independent/check_30584","153/independent/alternate",

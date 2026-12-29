@@ -1,6 +1,21 @@
-# Partial results on eleven Erdős problems
+# Partial results on Erdős problems
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
+
+## Erdős 475 for the primes 59 and 67
+
+Every subset of the nonzero residues modulo **59** or **67** has an ordering whose nonempty partial sums are pairwise distinct. The empty prefix is excluded. These are two finite cases of [Graham’s rearrangement question](https://erdosproblemaday.com/problem/475). The general question remains open in this work.
+
+The [proof for 59](notes/475/espejo.md) and [proof for 67](notes/475/sesenta-siete.md) adapt the zero-sum reduction credited to Atomicium and Cameron Lyons, and the paired-path method of Lyons described by [Juan Beltran for 61](https://erdosproblemaday.com/submission/ycbhu4). For both primes negation exchanges the two quadratic classes. We use one permitted vertex set and reflect the second path. Earlier checks already covered small sets and dense layers, including [sizes 50 to 58 for 59](https://erdosproblemaday.com/submission/qnfr76). See [prior work and the limits of our comparison](notes/475/frontera.md). We make no claim of priority for the general method.
+
+Two implementations per prime check the finite cases. They agree on the number of sets in the two normalized families. Each implementation verifies its own paths. The [Lean reduction](notes/475/lean.md) leaves one explicit premise per prime, the finite coverage checked by C++. The programs use 128-bit unsigned integers for 67. From the repository root, with Python 3.10 or later and a C++17 compiler such as recent GCC or Clang, run
+
+~~~sh
+python3 experiments/475/check.py
+python3 experiments/475/check.py --all --workers 4
+~~~
+
+The first command checks the tables, the counts by dynamic programming and the mask rotations. The second reruns all four path searches. The mathematical notes and [review of the correspondence](notes/review-475-lean.md) are in Spanish.
 
 ## Corrections for Erdős 1159, 711 and the nine-vertex case of 778
 

@@ -1,6 +1,8 @@
 # Machine-checked statements
 
-These files prove selected finite statements associated with five open Erdős problems. See the coverage notes for [151](../notes/151/lean.md), [153](../notes/153/lean.md), [195](../notes/195/lean.md), [600](../notes/600/lean.md) and [644](../notes/644/lean.md). The number of declarations includes short auxiliary lemmas. None of the five full open problems is proved here.
+These files prove selected finite statements associated with open Erdős problems. See the coverage notes for [151](../notes/151/lean.md), [153](../notes/153/lean.md), [195](../notes/195/lean.md), [600](../notes/600/lean.md) and [644](../notes/644/lean.md). The number of declarations includes short auxiliary lemmas. None of the full open problems is proved here.
+
+For [475](../notes/475/lean.md), the reductions for 59 and 67 are conditional on a finite family of ordering claims. The coverage of those families is checked separately in C++.
 
 ## Reproduce the checks
 

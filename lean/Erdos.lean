@@ -55,6 +55,10 @@ import Erdos.P195Triple
 import Erdos.P195Twins
 import Erdos.P195Weights
 import Erdos.P195Window
+import Erdos.P475
+import Erdos.P475Data
+import Erdos.P475Reduction
+import Erdos.P475Split
 import Erdos.P600
 import Erdos.P600Blocks
 import Erdos.P600Clauses

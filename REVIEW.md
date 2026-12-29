@@ -269,3 +269,7 @@ For the same score model, [Moreno Ruiz](https://erdosproblemaday.com/submission/
 ## Literature check for 1159, 711 and 778
 
 We compared the [earlier claims on 1159](notes/1159/frontera.md), the [choice of primorial in 711](notes/711/frontera.md) and the [case of nine vertices in 778](notes/778/nueve.md). Our earlier checks of computations and written proofs did not establish priority. This edition changes documentation only.
+
+## Erdős 475, two prime fields
+
+Codex and separate Astra agents checked [the mirrored reduction](notes/review-475-espejo.md), [the search for 59](notes/review-475-programa.md), [both search directions for 67](notes/review-475-sesenta-siete.md) and [the coverage premise in Lean](notes/review-475-lean.md). The two implementations for each prime share the mathematical reduction and were written by the same AI research agent. Another agent reran the first search for 59. The coordinator also tested the combined reproduction script. These are AI checks. Human review would be valuable, particularly for the exhaustiveness of the C++ enumerations and the match to the formal hypotheses.
