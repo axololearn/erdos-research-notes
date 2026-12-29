@@ -1,0 +1,29 @@
+# Revisión adversarial de la reserva por borrado
+
+29 de diciembre de 2026 UTC. Lectura independiente por otro agente de [reserva lineal](644/reserva-lineal.md), [P644Product](../lean/Erdos/P644Product.lean) y [P644Reserve](../lean/Erdos/P644Reserve.lean). No hallé una objeción que invalide la versión de $2q-1$ listas, su aplicación ni la ampliación de §6. La revisión escrita no sustituye una lectura humana. El alcance de Lean se detalla abajo.
+
+## Por qué basta borrar entre $2q$ elementos
+
+Se maximiza a la vez sobre las listas elegidas y los vectores de cada lista. Si se fijaran previamente las listas de la reserva, borrar uno de sus elementos y dejar el externo ya no tendría por qué ser admisible. En el máximo de §2 sí lo es, pues el nuevo elemento proviene de una lista distinta de todas las reservadas. Borrar el propio elemento nuevo también está permitido.
+
+Cuando $\sum w_j/A_j\ge1$, la no negatividad y $A_j>0$ fuerzan $\prod C_j\ge2\prod A_j$. Si todo borrado dejara a lo sumo la mitad del producto de C, para cada vector y la desigualdad $\prod(1-y_j/C_j)\ge1-\sum y_j/C_j$ exigiría $\sum y_j/C_j\ge1/2$. Se suman exactamente $2q$ vectores de listas distintas, aunque haya coincidencias geométricas. Cada coordenada aporta $(C_j-\epsilon)/C_j<1$ y hay al menos una. Esto contradice el total mínimo q. La positividad de $\epsilon$ es esencial en este paso. El caso $q=1$ también funciona.
+
+En el redondeo posterior, los ceros no se liberan y se conserva la suma de cada lista no fijada. Las coordenadas retiradas pierden a lo sumo uno en unidades normalizadas porque se retiran considerando sólo las contribuciones aún variables y las ya fijadas no cambian. El núcleo tiene dimensión positiva aunque haya ecuaciones dependientes, pues quedan menos de $2p$ ecuaciones para al menos $2p$ incógnitas. La suma cero por lista de la dirección no nula exige valores de ambos signos. Se agota una variable positiva en cada paso. La selección de subsucesiones sigue el orden de cuantificadores correcto. Primero se fijan las listas de la reserva y sus vectores en una subsucesión sin conocer las combinaciones exteriores. Sólo después se permite escoger otra subsucesión que dependa de las combinaciones dadas.
+
+## Precio, máscaras y tamaño de la reserva
+
+La transición entre tuplas minimizantes en §3 es válida porque los mínimos se separan bloque a bloque. Al precio crítico las dos tuplas extremas y todo híbrido entre ellas son minimizantes. Al cruzar a $s\le T$ desde un tamaño mayor que T se pierde a lo sumo M, por lo que $s\ge T+1-M\ge c_r k$. Si ya se está en el lado admisible a precio cero no se necesita esta última desigualdad. La sucesión de conjuntos disjuntos puede prolongarse con vacíos porque, al escoger el primero, la parte disponible no cambia. El cálculo geométrico usa independencia entre términos para una sola fila y después linealidad de la esperanza entre filas. No necesita independencia entre filas.
+
+La reserva de $2rd-1$ bloques y un bloque de tamaño máximo entre los restantes entran juntos en $B(2rd)$. Borrar la reserva completa antes de aplicar la propiedad de transversal deja el margen del bloque adicional. La hipótesis (1) sobre una propia fila permite usar testigos de tamaño conjunto a lo sumo k tras esos borrados. No se deduce de (1) que toda tupla que supere b tenga tamaño a lo sumo k, ni hace falta tal afirmación.
+
+## Más de dos puntos
+
+En §6, para $1\le s<r$, basta que toda subcolección de tamaño entre uno y s tenga intersección. Los complementos de puntos dan un ejemplo con carga menor que uno. Al aumentar máscaras para igualar cargas, cada máscara nueva contiene una anterior, por lo que incluso si una misma máscara original se desdobla en varias el requisito persiste. Una colección de hasta s puntos del suelo tiene una fila ausente en todos ellos. A la inversa, si una selección de r filas de la familia completa no admite tal transversal, toda selección de hasta s de las máscaras de omisión tiene intersección. Su carga uniforme sería $(n-k)/n<\lambda_s$ para $n=\lceil k/(1-\lambda_s)\rceil-1$. Como $n-k+1=\lceil k\lambda_s/(1-\lambda_s)\rceil$, el límite inferior coincide en la clase restringida. Esto incluye $s=1$, con $\lambda_1=1/r$.
+
+## Correspondencia con el núcleo de Lean
+
+Al compilar desde lean con el entorno de la investigación, lake build Erdos.P644Reserve completó 2152 tareas. La consulta de axiomas de leave_half, normal_bound y keep devolvió sólo propext, Classical.choice y Quot.sound.
+
+* En P644Product las dos desigualdades elementales se aplican mediante gain_half y remove_half. leave_half requiere coordenadas finitas no vacías, suma estrictamente inferior al total b en cada coordenada y al menos $2q$ elementos. En la nota b es C y el margen es $\epsilon$. Su conclusión estricta es precisamente el borrado que contradice la maximalidad si hubo ganancia de un factor dos.
+* En P644Reserve, I es el tipo de opciones y g da el identificador de lista. Para listas que comparten vectores se puede usar el par de índice de lista e índice de opción. separate impone identificadores distintos entre todos los escogidos. normal_bound toma como premisa las desigualdades de los borrados; keep las obtiene maximizando sobre un conjunto finito y comprobando que la inserción seguida de cada borrado conserva la separación y el cardinal. La premisa available pide una selección inicial de $2q-1$ listas distintas con una opción por lista, garantizada en el texto por las n listas no vacías con $n\ge2q$.
+* keep verifica para cada $\epsilon>0$ una reserva y el límite estricto de norma para toda opción de lista exterior. Los dos módulos no demuestran la extracción al dejar $\epsilon$ tender a cero, el redondeo lineal, la separación convexa, el argumento de precios, la elección de máscaras ni la desigualdad final de transversal.

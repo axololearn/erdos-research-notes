@@ -1,5 +1,7 @@
-import Erdos.P153
+module
+public import Erdos.P153
 
+@[expose] public section
 /-! A finite, degree-based form of the deterministic assembly of maximo §5.
 The outputs are represented by an explicit list of distinct integers. -/
 namespace Erdos.P153

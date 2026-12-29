@@ -1,0 +1,17 @@
+# Lectura adversarial de tres anclas
+
+29 de diciembre de 2026 UTC. Leí [tres anclas](195/tres-anclas.md) y la cadena de reducción en [dobles](195/dobles.md). No encuentro una objeción invalidante. La revisión es de la prueba escrita. Hay una costura interior de entradas que conviene incluir expresamente entre las excepciones.
+
+## Pesos y flujo
+
+* Para $j=3q+r$ y $0\le r<3$ se usa $e=r$, $y=q+r$. Da $3y-2e=j$ y $2y-e=2q+r=\lceil2j/3\rceil$. En $3N\le j<6N$ sólo hay un número acotado de casos que requieren $y>2N$. Cada y excepcional afecta a lo sumo a tres orígenes C y tres flechas E. La escasez de inversiones en la unión de las tres anclas basta.
+* Recalculé la tabla con fracciones exactas en $b=2/5,3/5$. Para los numeradores multiplicados por $3^k$, las filas pares se obtienen sumando las dos filas predecesoras y multiplicando por dos, y las impares duplican la única predecesora. Verifiqué en cada residuo $L_i+D_i+2^k b=3^k w_k(i,b)$ y $D_i+L_{i+1}+2^k b=3^k$, con L y D aquí en la escala de la tabla. La interpolación es exacta por afinidad. En la escala original todo numerador de flecha usado en E es al menos $8/45$. En C la misma cota vale para $w_k$.
+* Cerca de $s=16/3$ en $J_0$ puede ocurrir que los dos orígenes j y $j+1$ del destino $2j$ estén uno a cada lado de $8N/3$. No se puede entonces aplicar en ese destino la identidad con k constante. Es un único cruce, absorbido por el presupuesto de $O(1/N)$ al igual que las imágenes de otros bordes. Conviene contar **los bordes y sus imágenes** en la frase de excepciones. Los errores restantes son $O(1/N^2)$ por sitio por afinidad, cambio $O(1/N)$ en b y denominadores de orden N. Con $0\le R\le1$ la suma de diferencias ponderadas es $O(1/N)$. Los descensos pesan $o(1)$, así que la suma de valores absolutos es $o(1)$, lo que da (7).
+
+## Parejas vecinas
+
+Para una pareja que no se funde en E, los destinos son $(2j-1,2j)$ si el primero tiene la restricción o $(2j,2j+1)$ si la tiene el segundo. En C se funden exactamente los orígenes menores congruentes con dos módulo tres. Se descartan las proximidades de bordes de ambos tipos, E frente a C y los cambios de k. Para K fijo hay un número finito de ramas afines continuas de pendiente positiva, y el error entero acumulado está acotado en términos de K. Por eso el descarte es $O_K(1)$.
+
+En una clase superviviente de paso inicial $8\cdot3^l$, la fórmula afín de pendiente $2^n/3^l$ da incrementos $8\cdot2^n$. Se fija así el residuo módulo ocho para E y se recorren las tres clases módulo tres al refinar para C. Cada paso C pierde un tercio, salvo una unidad por clase e intervalo, que cuesta $O_K(1)$ para K fijo. Fuera del descarte, E sólo pasa a C, de modo que en K pasos hay al menos $\lfloor K/2\rfloor$ pasos C en cada ruta superviviente. El grado de entrada del grafo de flechas es acotado incluso en bordes. La suma telescópica de errores de las rutas que se funden vale entonces $o_K(N)$. Se toma N grande antes de enviar K a infinito.
+
+El paso a (2) con $e=0$ utiliza la nueva estimación de vecinos para la primera línea y el movimiento C desde $3y$ para la segunda. En el resto de dobles se necesitan justamente esas dos líneas, (3) y la comparación $X\prec2X$ salvo errores. La primera progresión de (5) usa el doble de X como cota superior de su rango y la segunda compara con las dos aproximaciones en $U+X/2$ y U. No hacen falta anclas adicionales en estos pasos ni independencia de cuatro rangos. Los grupos disjuntos de tres dan parejas distintas del prefijo, con distancia mínima $N-2$.

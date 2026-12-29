@@ -1,5 +1,7 @@
-import Erdos.P153Problem
+module
+public import Erdos.P153Problem
 
+@[expose] public section
 /-! Arbitrary translates and the mean square gap. -/
 namespace Erdos.P153
 open Finset

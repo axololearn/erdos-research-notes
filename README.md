@@ -2,9 +2,20 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
-## Formal proofs in this edition
+## Latest results
 
-We added a [Lean 4 project](lean/README.md). The first joint audit covers 51 mathematical modules and their import file, with 446 public theorems including auxiliary lemmas. The four scope notes identify the formal statements and the steps that still rely on written arguments.
+The full problems remain open in this work. The [Lean project](lean/README.md) now covers 84 mathematical modules and one import file. We audited the axioms of 725 public theorems including auxiliary lemmas and replayed all 85 modules with the Lean kernel. Each coverage note specifies which parts are proved formally. The other arguments have written proofs and separate AI reviews.
+
+| Problem | New result | Coverage |
+| --- | --- | --- |
+| 153 | [For every n ≥ 400 a Sidon set of n integers exists whose largest gap between consecutive sums is at most 79,000 times the integer square root of n](notes/153/intercalado.md). The elementary construction has a complete Lean proof. A separate version with the Davis–Codex core has simultaneous distributional estimates. | [Scope](notes/153/lean.md) · [Lean theorem](lean/Erdos/P153AllGap.lean) |
+| 195 | [Nested prefixes](notes/195/pasado.md) of length 2n force at least 3n predecessors of zero, and this exact minimum is attained in the space of avoiding linear orders. [Two anchors](notes/195/dos-anclas.md) force inversions at positive density. | [Scope](notes/195/lean.md) |
+| 600 | [A strict common-neighbour probability bound](notes/600/tercio.md) under the small-jump hypothesis, with the law of a random triangle corner. A [second estimate](notes/600/pareja-uniforme.md) uses uniformly chosen vertices. | [Scope](notes/600/lean.md) |
+| 644 | [A linear reserve for rounding simultaneous local scores](notes/644/reserva-lineal.md), [adaptive queries](notes/644/consultas.md), [an exchange inequality](notes/644/intercambio.md) and [one projection preserving small deletion residuals](notes/644/proyeccion.md). | [Scope](notes/644/lean.md) |
+
+## First Lean release
+
+The first joint audit covered 51 mathematical modules and their import file, with 446 public theorems including auxiliary lemmas. The four scope notes identify the formal statements and the steps that still rely on written arguments.
 
 | Problem | Result | Formal scope |
 | --- | --- | --- |

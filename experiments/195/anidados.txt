@@ -1,0 +1,2 @@
+template: 42 progressions and 3 forced pairs
+residue tests through m=44 at 64 levels

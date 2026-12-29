@@ -1,5 +1,7 @@
-import Std
+module
+public import Std
 
+@[expose] public section
 /-! A deterministic step in the integer construction of notes/153/maximo.md §5,
 used in critico.md and cola.md as well. The variables here are integers and
 not residues. No probabilistic assertion is needed to combine the sets. -/

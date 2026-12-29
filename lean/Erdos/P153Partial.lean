@@ -1,5 +1,7 @@
-import Erdos.P153Short
+module
+public import Erdos.P153Short
 
+@[expose] public section
 /-! A cover may miss a small proportion of all incidences. Choose a
 linear-sized family with uniformly few omissions and repair its cover. -/
 namespace Erdos.P153

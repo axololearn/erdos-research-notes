@@ -1,0 +1,4 @@
+Máscaras de tipo dos y discriminantes correctos.
+Márgenes para 0 a 18 y barrera lineal desde 19 correctos.
+Ahorro en propuestas contadas dos veces >= 32/10935
+Margen mínimo de los pares de incidencias (Fraction(5179, 15746400), 4, 4)

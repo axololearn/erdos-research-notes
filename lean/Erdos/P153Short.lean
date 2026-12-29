@@ -1,5 +1,7 @@
-import Erdos.P153Shift
+module
+public import Erdos.P153Shift
 
+@[expose] public section
 /-! Divergence near the minimum possible diameter. The argument uses
 sliding translates by the first h integers. The extra weight on the left
 part of the support detects an excess of marks in a short interval. -/

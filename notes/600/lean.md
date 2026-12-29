@@ -24,3 +24,19 @@ Los catorce módulos usan Lean 4.37.0. Los últimos cuatro de la cadena también
 * [P600Draw](../../lean/Erdos/P600Draw.lean) y [P600Fractional](../../lean/Erdos/P600Fractional.lean) verifican la asignación truncada en dos y el promedio de propuestas. En gain_fractional se prueba la cota entera de [fraccionaria](fraccionaria.md) y en reward_formula la expresión cerrada del numerador de la contribución esperada por arista antes de restar tres. Se toma L igual a todo el conjunto de centros. La correspondencia de listas de emparejamientos con pesos fraccionarios y el paso al límite son escritos.
 
 Quedan fuera en esta etapa el uso de Hall para obtener una obstrucción, las construcciones algebraicas y los resultados anteriores de las fichas 001 a 027 salvo las partes indicadas. No se han probado las dos preguntas de Erdős. Los controles ejecutables del proyecto son evidencia separada.
+
+## Levantamientos del segundo cambio
+
+[P600Lift](../../lean/Erdos/P600Lift.lean) se compila con la orden adicional
+
+    lake build Erdos.P600Lift
+
+Es una rama desde P600Count. Para todo grupo finito B, una etiqueta permitida d en xy une $(x,i)$ con $(y,id)$ para todo i. La condición LiftLaw controla las soluciones simultáneas $b\in L_{xz}$ y $d^{-1}b\in L_{yz}$ en $(z,b)$. Se prueban ambas direcciones de la equivalencia con Admissible del grafo levantado en LiftLaw.admissible y law_of_admissible, su masa exacta en glift_mass y la cota para el máximo en lift_bound. La ley permite bucles de la base con etiqueta distinta de la identidad, aunque los usos escritos toman todas esas listas vacías. El criterio cubre la correspondencia de signos de [binario](binario.md) y [privado](privado.md). Las elecciones de signos por componentes, el emparejamiento y las construcciones sin invariancia siguen siendo escritas.
+
+## Inserciones y orientaciones del tercer cambio
+
+    lake build Erdos.P600Orient
+
+[P600Wedge](../../lean/Erdos/P600Wedge.lean) verifica en Wedges.valid la inserción simultánea de [tercio](tercio.md) para un grafo simple con cota superior de testigos, limpiando al final las aristas sin testigos. Wedges.gain cuenta las aristas frente al grafo ya limpio. El coste de los borrados iniciales y el muestreo de clases están escritos.
+
+[P600Orient](../../lean/Erdos/P600Orient.lean) prueba turn3_constant y turn3_inverse en el tipo de tres letras, y la desigualdad de orientación parcial orientation_bound de la sección 5 de la nota. La construcción del corte y su relación con la expansión, las cuentas de probabilidades y los pasos asintóticos son escritos. En las tres nuevas ramas hasta aquí se auditaron los axiomas de los resultados principales. Sólo aparecen los habituales propext, Classical.choice y Quot.sound.

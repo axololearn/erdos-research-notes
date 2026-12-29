@@ -1,0 +1,19 @@
+# Revisión de las dos puntas intercaladas del 153
+
+29 de diciembre de 2026 UTC. Lectura independiente por otro agente de [intercalado](153/intercalado.md). Contrasté la hipótesis que se importa con el [teorema y la fórmula (3) de Davis y Codex](https://itsdavis.com/solved-conjectures/results/erdos-153-sidon-gaps/gap-tail/). No encontré un fallo invalidante. Esta revisión toma la cota de cola del núcleo como resultado externo, sin certificar de nuevo su demostración, y no equivale a una revisión humana ni a formalización.
+
+## Elección de escalas y Sidon
+
+Los índices pares terminan en $k-2$ y los impares en $k-1$. Tras restar el primer elemento de cada familia, los dos diámetros son al menos $2p(k-2)-(p-1)$ y menores que $2pk<4k^2$. El primero supera $k^2$ para k grande. Restar mínimos distintos preserva las diferencias en cada familia. Una diferencia positiva común a E y F daría dos parejas distintas de marcas de la parábola original con la misma diferencia. En las sumas bajas, mixtas y altas de $P_0$ los intervalos son respectivamente $[0,2T]$, $[W-T,W+T]$ y $[2W-2T,2W]$. Están disjuntos bajo la hipótesis escrita. La coincidencia entre una marca de E y otra de F después de trasladarlas no interfiere en esa demostración.
+
+La construcción citada da la cola superior para todo tamaño suficientemente grande y el primo del núcleo es comparable a m. La fórmula (3) coloca cada grupo de tres en $[48p'i,48p'(i+1))$ porque el resto bajo de la marca proyectada es menor que $2p'$ y la etiqueta superior vale a lo sumo diez, menor que 24. Puede haber una última fila parcial sin huecos de filas por medio. Esto da la cota local $O(1+|I|/n)$ y distancia entre marcas sucesivas de a lo sumo $96p'=O(n)$ uniformemente para $n/2\le m\le n$. La cota inferior de W también se sigue de las diferencias distintas. Se puede fijar B después de esa constante uniforme y antes de n. Entonces $T/n$ y el grado d son acotados aunque sus cotas dependan de B.
+
+La suma de dos etiquetas no supera $2+6d<P$, por lo que no hay acarreo. La reducción módulo tres se aplica a esa suma de etiquetas ya recuperada, no al entero completo. En la colisión mixta no trivial los colores del núcleo coincidirían y las marcas del núcleo serían adyacentes en el grafo auxiliar. Ésta es la única clase de igualdad que necesita el coloreo.
+
+## Cobertura y colas
+
+Las traslaciones de E y de $W-F$ por H cubren sus respectivos intervalos en el sentido de la malla por la desigualdad estricta del hueco máximo de H frente a ambos diámetros. El argumento del punto medio da $g\le 2(5pP+3P)$ después de etiquetar. Para esta parte basta un núcleo obtenido por la misma fórmula de la parábola con m índices. El teorema externo es necesario en el argumento presentado para el control simultáneo de la cola.
+
+Si un hueco de longitud g se subdivide, la suma de las partes positivas de los nuevos huecos menos h es a lo sumo $(g-h)_+$. Sólo las extensiones externas se suman por separado. En este caso el máximo de la suma del núcleo etiquetado ya es $2D$ y por la izquierda se añaden a lo sumo $2(1+3d)$ unidades. El aporte acotado no afecta la cota $O(n^2/h)$ para $h\lesssim n^2$, y para h mayor que el diámetro de la suma no hay aporte. También se puede acotar aparte por una constante por $1/h$ para $h\ge1$ en esas extensiones.
+
+Para $h\le\rho\sqrt n$, la desigualdad $x/n\ge\sqrt n$ absorbe las k marcas añadidas con una constante independiente de $\rho$. Al recortar a $[0,x]$ el número de huecos recortados de longitud positiva no supera el de sumas hasta x, pues el extremo izquierdo es una suma y cero pertenece al conjunto. Así $h(x/n)^2=\rho x$ permite escoger $\rho$ pequeño. El parámetro $C_*$ se elige después y la última dilatación entera es fija. Los límites en las integrales de sucesos de cola dan los tres regímenes de momentos, incluida la divergencia logarítmica del segundo. Nada de esto prueba una cota uniforme del segundo momento.

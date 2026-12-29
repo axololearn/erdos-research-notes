@@ -1,0 +1,23 @@
+# Correspondencia Lean de consultas adaptativas y pruebas de pesos
+
+29 de diciembre de 2026 UTC. Lectura de [consultas](644/consultas.md), desde la cota entera hasta la demostración directa de pesos, con P644Masks, P644Query, P644Lists y P644Pools. No hallé un fallo en el enunciado finito. Ejecuté `lake build Erdos.P644Pools` y comprobé los axiomas de some_zone, exact_count, list_bound, failed_test y threshold_bound. Sólo se usan propext, Classical.choice y Quot.sound. Los dos cálculos de Fano emplean `decide +kernel`.
+
+## Máscaras y coloraciones
+
+En [P644Masks](../lean/Erdos/P644Masks.lean) se usa Row = Fin 7, y la recta b es $b+\{0,1,3\}$ módulo siete. common_index incluye la posibilidad de que las dos rectas sean iguales. line_degrees da los recuentos 3 y 4 por índice. La hipótesis localAtMost de P644Complete cuantifica sobre cada subfamilia de cardinal a lo sumo siete. Al tomar la imagen de las siete filas que refutarían la existencia de una transversal, no importa que varias sean iguales. El par que corta esa imagen puede repetir un punto, pero el conjunto de corte no puede ser vacío, pues corta la fila de índice cero. Se verifica así el argumento de some_zone en los casos degenerados.
+
+Pedir cobertura de todas las transversales coincide aquí con pedirla sobre las zonas transversales que aparecen en alguna coloración. Para cualquier T y un índice i fijo, basta asignar a los puntos de T una misma recta que contiene i y a los demás una que no lo contiene. Una condición que sí se puede relajar es la propia cota puntual de la prueba de list_bound. Basta pedir un total de al menos h éxitos repartidos entre las siete zonas en cada coloración, sin exigirlos en una zona concreta. El enunciado formal usa cobertura de todas las transversales.
+
+## Árboles, cola y multiplicidades
+
+En [P644Query](../lean/Erdos/P644Query.lean) Test X m tiene dos ramas de profundidad exactamente $m-1$ en una consulta, y fresh se transmite añadiendo el punto a los prohibidos de ambas ramas. No se impone disjunción entre puntos de ramas incompatibles, ni sincronización entre árboles. count recorre sólo la rama determinada por la respuesta y suma uno para sí. El intercambio swapAt de P644Masks da el factor siete al sumar una nueva letra. resample_pass muestra que, en cada rama, esa letra ya no influye. De ahí sale branch_sum con pesos 3 para sí y 4 para no.
+
+La recurrencia de tail coincide con $\sum_{a=t}^m\binom ma 3^a4^{m-a}$ al clasificar por la primera letra, incluidos $m=0$, $t=0$ y $t>m$. Con t nulo, la resta truncada en la rama afirmativa vuelve a cero. exact_count da la igualdad entera antes de dividir por el número de coloraciones. En [P644Lists](../lean/Erdos/P644Lists.lean), la lista se representa por una función de un tipo finito J, sin inyectividad. El número de éxitos incluye multiplicidades. list_bound permite m y t arbitrarios y h nulo, que da una cota trivial. La cancelación es por el cardinal de las coloraciones, positivo incluso si X es vacío.
+
+## Prueba directa para pesos
+
+En [P644Pools](../lean/Erdos/P644Pools.lean), scan construye un árbol de consultas fijas que cuenta exactamente $|S\cap T|$. pools admite cualesquiera conjuntos de tamaño m. max_set usa la no negatividad para extender cualquier conjunto de tamaño menor y maximizar sobre los de tamaño exacto. En failed_test sólo se necesita $\tau(H)\ge t$ para $t>0$, expresado por la negación de tauLE H (t-1). No exige que T sea transversal. Si $D=S\cap T$ fuera pequeño, alguna fila A lo evitaría. Ahora $D\cup A$ cabe en el presupuesto. Disjunción y máxima puntuación implican $w(A)\le w(S\setminus D)\le w(T^c)$, incompatible con aceptar A y rechazar $T^c$. threshold_bound usa la transversalidad precisamente para que el complemento no contenga ninguna fila. La hipótesis de rechazo se aplica a ese complemento, en la dirección necesaria. La hipótesis size representa la ampliación del suelo ya efectuada.
+
+El teorema formal usa pesos y umbrales naturales. En papel también se reduce a este caso una tabla finita de pruebas reales con pesos no negativos. Truncar los umbrales negativos en cero no afecta las respuestas. Elegir un entero M con $M(b-w(U))>|V|$ en todos los rechazos estrictos, posible por finitud. Redondear hacia arriba cada peso y cada umbral después de multiplicar por M. Toda aceptación se mantiene porque la suma de techos domina el techo de la suma, y todo rechazo se mantiene por la elección de M. Si no hay rechazos sirve $M=1$. Esta reducción es adicional y no forma parte de los cuatro módulos.
+
+La identificación algebraica de la recurrencia con la suma binomial, la aplicación a matroides, la concentración, la extensión a r y los pasos asintóticos no están formalizados en esta cadena.

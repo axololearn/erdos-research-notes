@@ -1,5 +1,7 @@
-import Erdos.P153Partial
+module
+public import Erdos.P153Partial
 
+@[expose] public section
 /-! Almost all marks in a generalized arithmetic progression of volume
     near n². Neither the progression nor the shorter box of shifts needs
     to have distinct representations. -/

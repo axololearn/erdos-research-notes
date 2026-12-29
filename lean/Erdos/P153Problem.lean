@@ -1,6 +1,8 @@
-import Erdos.P153Gaps
-import Erdos.P153
+module
+public import Erdos.P153Gaps
+public import Erdos.P153
 
+@[expose] public section
 /-!
 Normalized formulation of Erdős 153 in natural numbers. The minimum mark
 is at zero and the last sum is at twice the maximum mark. Normalization

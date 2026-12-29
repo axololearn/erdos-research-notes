@@ -1,0 +1,29 @@
+# Revisión adversarial de los levantamientos del 600
+
+29 de diciembre de 2026 UTC. Lectura independiente por otro agente de [descenso](600/descenso.md) y [privado](600/privado.md). No hallé fallo invalidante. El primer descenso permite bajar el límite de 120 a 52 sin cambiar el factor, según la cuenta de abajo. No equivale a revisión humana ni a prueba formal.
+
+## Descenso con fibras de colores
+
+* Toda arista de una fibra a otra se proyecta a una antigua y se prohíben las internas. Un triángulo levantado tiene tres proyecciones distintas. Así una arista privada sólo requiere controlar un triángulo original. En tipo dos los pares elegidos se descomponen en estrellas con terceros vértices distintos. Al asignar una posición del tercer vértice a una arista aislada se unen sus dos extremos y nada más. Para tres aristas, las estrellas con centros en una misma parte impiden cualquier testigo no previsto. Las cifras de enlaces en las dos privadas son dos, cuatro o cinco. Con dos aristas disponibles la esperanza conjunta es $4v$ y con tres es $4+(3v-2)=3v+2$. La cifra $D(v)$ es por privada **en promedio en ambas**, suficiente para sumar, sin exigir simetría de centros.
+* La contribución de tipo uno de una privada yw a un par fijo de colores distintos i,j sobre xy usa h como tercer color y a j por la diagonal. El caso de xw cambia el segundo color de referencia pero no la ley. Al condicionar sólo las fibras de x,y, los testigos de un mismo par dependen de terceros vértices y monedas independientes. No hace falta independencia entre diferentes pares. En tipo dos, la probabilidad de elección es v por uniformidad condicionada al tamaño. En los demás tipos que tocan la múltiple el fallo exige que falte h. Por eso la probabilidad de quedar sin testigo es a lo sumo $3^{-d}$. La media inicial sobre las múltiples queda al menos en $(8/3)(1-1/9)=64/27$.
+* Para la versión fraccionaria, exceder el suelo de $pr$ significa superar estrictamente $pr$. El cuarto momento admite la cota indicada sumando los términos de cuarto grado en una variable y los de grados dos y dos, de multiplicidad seis. El coste de cada eliminación es a lo sumo uno más dos veces el número original de testigos del par. Al retirar después aristas sin testigos no se destruyen triángulos adicionales, de modo que no hay cascada. La pérdida esperada es uniforme en n y p.
+* En el salto de un testigo, una diagonal puede cubrir varios pares. Las selecciones de diagonales se unen y la suma de cargos individuales sigue siendo una cota superior. Las diagonales borradas no son testigos de base. Si la base alcanza r y hay un triángulo de tipo dos, borrarlo reduce en uno todos los pares de esa múltiple. Las dos privadas son suyas exclusivamente. Si no hay tipo dos, los pares que se eliminan con base r han quedado sin diagonales y cuestan a lo sumo $1+2r$ cada uno. El caso $d<r$ excluye base r, aunque permita exceso inicial con diagonales.
+* Al tomar $v=1$ la ley centrada de tipo uno tiene masas $1/6,2/3,1/6$ en $-1,0,1$, con varianza $1/3$ y momento exponencial $37/36$ en la base $3/2$. La tangente en 16 da $k/18+25/6$. Para $r=120$, $b_r<5.81\cdot10^{-10}$ y $(32/9)(74/81)^{60}<0.0157$. Los dos términos decrecen.
+
+## Margen que permite empezar en 52
+
+En (1) de descenso todavía se puede sumar $17/r$ a la derecha. La múltiple aporta por sí sola $64/27-(7/3-17/r)=1/27+17/r$. En $r=52$,
+$$
+ b_{52}<0.000564,\qquad
+ (32/9)(74/81)^{26}<0.34,\qquad
+ 1/27+17/52>0.3639.
+$$
+Son desigualdades racionales por multiplicación directa. Además $r b_r$ y $r(74/81)^{r/2}$ decrecen para $r\ge52$. En el primer sumando de $r b_r$ la razón sucesiva es a lo sumo $(53/52)^2(2/3)$, y en los otros dos términos basta $(53/52)\sqrt{74/81}<1$. Así en el caso $k+l<r/2$ el coste se paga con $1/27+17/r$, comparando tras multiplicar por r. Para $k+l\ge r/2$ y $l<r/2$ ya basta $17/4>25/6+0.000564$. Si $l\ge r/2$ queda el argumento original. El factor supera dos exactamente para $r>51$.
+
+## Triángulos con lado privado
+
+El grafo auxiliar no tiene lazos ni aristas repetidas porque dos aristas múltiples distintas que formen parte de un triángulo determinan su tercer lado. Las parejas con tres lados múltiples quedan excluidas por hipótesis. La independencia de U usa sólo maximalidad, pero la desigualdad posterior sobre $\lvert U\rvert$ utiliza que el emparejamiento es máximo. Si en ambos extremos emparejados hay vecinos sin emparejar y se pueden escoger dos distintos, se aumenta sustituyendo la pareja por dos. Si sólo hay un vecino común en U, se reciben dos aristas y $2\le r-1$.
+
+Para la asignación de Hall se descuenta una plaza por emparejamiento y otra si debe sobrevivir alguna arista de J. Cada vecino tiene al menos la mitad de sus incidencias con U en plazas disponibles. Cada W contenido en U envía al menos $(r-1)|W|$ incidencias y por tanto ve al menos $|W|$ plazas incluso en $r=3$. La asignación no puede repetir una incidencia ni retirar una ya emparejada.
+
+Un signo dado sobre una privada entre dos múltiples produce dos testigos para cada arista de esa privada y uno para cada par de cada múltiple. Cuando hay una sola múltiple y dos listas privadas unitarias, el índice del tercer vértice queda determinado por un signo y la compatibilidad por la suma de ambos. Dos elecciones de sumas distintas cubren exactamente una vez cada par de la múltiple. La corrección cuando $u_v\ge2$ deja al menos $u_v-1\ge1$ testigos aun perdiendo las incidencias de J. La cuenta de signos adicionales descuenta exactamente el emparejamiento y las retiradas desde U. Al eliminar h de la cota de $2m$ queda coeficiente $3(r-1)-(r+2)=2r-5$ para $u_N$. Con $u_N\le2|N|+p$ el margen en $|N|$ es $(r-2)^2+2$, positivo. El paso de signos a aristas multiplica por dos. La condición sobre los triángulos de partida es esencial para esta demostración y el cambio de orden impide inferir la comparación al mismo n.
