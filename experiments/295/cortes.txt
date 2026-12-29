@@ -1,0 +1,11 @@
+profiles 28672
+N 1 h 1 k 1 lists 1 exchanges 1
+N 2 h 3 k 3 lists 1 exchanges 3
+N 3 h 5 k 5 lists 1 exchanges 5
+N 4 h 7 k 8 lists 77 exchanges 5467
+N 5 h 8 k 10 lists 161 exchanges 17710
+N 6 h 10 k 11 lists 4 exchanges 68
+N 7 h 12 k 13 lists 4 exchanges 84
+N 8 h 13 k 15 lists 19 exchanges 912
+N 9 h 15 k 17 lists 12 exchanges 468
+N 10 h 17 k 19 lists 13 exchanges 650

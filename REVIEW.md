@@ -273,3 +273,7 @@ We compared the [earlier claims on 1159](notes/1159/frontera.md), the [choice of
 ## Erdős 475, two prime fields
 
 Codex and separate Astra agents checked [the mirrored reduction](notes/review-475-espejo.md), [the search for 59](notes/review-475-programa.md), [both search directions for 67](notes/review-475-sesenta-siete.md) and [the coverage premise in Lean](notes/review-475-lean.md). The two implementations for each prime share the mathematical reduction and were written by the same AI research agent. Another agent reran the first search for 59. The coordinator also tested the combined reproduction script. These are AI checks. Human review would be valuable, particularly for the exhaustiveness of the C++ enumerations and the match to the formal hypotheses.
+
+## Erdős 295
+
+Separate AI agents checked the written [common cut](notes/review-295-cortes.md), the [recurrence for exceptional starts](notes/review-295-excepciones.md) and [the counting argument for two remaining terms](notes/review-295-multiplicidad.md). A [further reading](notes/review-295-ternario.md) checked the improvement to 0.994 suggested in the previous review. The arithmetic bounds were verified with exact rational intervals. The cited third-party results are inputs to the written arguments. Their full proofs were not independently reverified, and the literature checks provide no guarantee of priority.

@@ -2,6 +2,16 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 295 and the last free unit fraction
+
+Let $h(N)$ be the least number of consecutive unit fractions starting with $1/N$ whose sum reaches one, and let $k(N)$ be the minimum length of a representation of one by distinct unit fractions with denominators at least N. The [full question](https://erdosproblemaday.com/problem/295) asks whether $k(N)-(e-1)N$ tends to infinity. It remains open here.
+
+* For each fixed integer $C\ge 2$ our [count of exceptional starts](notes/295/excepciones.md) gives $O_C(\sqrt X(\log X)^{C-2})$ starts $N\le X$ with $k(N)\le h(N)+C$, using [Davis and Codex, Theorem 2](https://itsdavis.com/solved-conjectures/results/erdos-295-unit-fraction-length/short-intervals/). If [Gao and Yuan, Corollary 1.2(a)](https://doi.org/10.5281/zenodo.25630013) is assumed as well, the exponent becomes $C-3$ for $C\ge 3$. See the comparison with [Chen’s fixed additive excess bound](https://github.com/chenyaso12/erdos-295-exceptional-sets) and [earlier results](notes/295/frontera.md). Stronger estimates with additional inputs have already been announced for $h+2$. The proposed improvement concerns general fixed excess, especially $C\ge3$.
+* For a single N, [common cuts](notes/295/cortes.md) bound the number of large denominator scales used across **all** shortest representations, with a bound linear in their excess over the first crossing. This also gives an exchange rule for prefixes and tails.
+* At length at most $h+2$, the [multiplicity estimate](notes/295/multiplicidad.md) gives an upper bound $\exp(0.994 b/\log b)$ for the number of representing sets, where $b=N+h-1$ and N is sufficiently large. This assumes both the stated corollary of Gao and Yuan and [the single-interval estimate of Davis and Codex](https://itsdavis.com/solved-conjectures/results/erdos-288-harmonic-intervals/proof/). A count of representations cannot exclude a single pair by the distance argument used here.
+
+The proofs are in Spanish. Run `python3 experiments/295/ternario.py` for the rational comparisons and `python3 experiments/295/cortes.py` for the finite tests of prefix exchange. See [the precise scope of Lean](notes/295/lean.md).
+
 ## Erdős 475 for the primes 59 and 67
 
 Every subset of the nonzero residues modulo **59** or **67** has an ordering whose nonempty partial sums are pairwise distinct. The empty prefix is excluded. These are two finite cases of [Graham’s rearrangement question](https://erdosproblemaday.com/problem/475). The general question remains open in this work.

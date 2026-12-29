@@ -55,6 +55,9 @@ import Erdos.P195Triple
 import Erdos.P195Twins
 import Erdos.P195Weights
 import Erdos.P195Window
+import Erdos.P295
+import Erdos.P295Excess
+import Erdos.P295Packing
 import Erdos.P475
 import Erdos.P475Data
 import Erdos.P475Reduction
