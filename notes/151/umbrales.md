@@ -1,5 +1,7 @@
 # Verificación de los umbrales pequeños
 
+> **Atribución corregida.** El [trabajo previo sobre 53](https://erdosproblemaday.com/submission/5jroao) y [la extensión hasta 66](https://erdosproblemaday.com/submission/jnk52w) ya cubrían este alcance. Esta nota conserva otra demostración para comparación. Véase la [rectificación](frontera.md).
+
 Esta vía alternativa permite leer [el caso de doce](doce.md) sin asumir la exactitud de las implementaciones de Porto o Palomar. Los casos pequeños del problema ya son conocidos. La reducción por trazas viene del [trabajo de twinkevangelism](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md) y la estrella proviene de [Palomar](https://github.com/SanskarX10/palomar-erdos151). Se usan los [valores clásicos de Ramsey](https://www.ramseygraphs.org/numbers) y los dos censos del [caso sin cuatro-cliques](cincuenta-tres.md).
 
 Sea $\beta(G)\le b$. Para los siguientes parámetros, G tiene un subgrafo generador sin triángulos con una arista en cada clique maximal no trivial. El orden n ha de ser al menos el de la segunda fila.

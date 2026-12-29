@@ -1,5 +1,7 @@
 # El orden 53 sin cliques de cuatro vértices
 
+> **Atribución corregida.** El [trabajo previo sobre 53](https://erdosproblemaday.com/submission/5jroao) y [la extensión hasta 66](https://erdosproblemaday.com/submission/jnk52w) ya cubrían este alcance. Esta nota conserva otra demostración para comparación. Véase la [rectificación](frontera.md).
+
 Propuesta de demostración para revisión, 29 de diciembre de 2026 UTC. Véanse [antecedentes y objetivo](frontera.md).
 
 **Teorema propuesto.** Sea G un grafo simple de orden 53 sin $K_4$. Si $H(53)\ge12$, admite un conjunto de doce vértices que no contiene ninguna clique maximal de G de tamaño al menos dos. En particular, combinado con los casos previos, la excepción 53 del [teorema de Palomar](https://github.com/SanskarX10/palomar-erdos151) se puede quitar. La aportación es el paso $H=12$. Para $H\le11$ basta tomar 52 vértices si $H=11$ y $H(52)=11$, o aplicar los umbrales menores. Se conocen $R(3,11)\le 50$ y $R(3,13)\ge61$, véase la [tabla de Ramsey](https://www.ramseygraphs.org/numbers).

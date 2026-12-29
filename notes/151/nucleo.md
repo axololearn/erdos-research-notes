@@ -1,6 +1,8 @@
 # Un núcleo con cobertura por aristas en el orden 53
 
-Propuesta para el problema 151. Véanse [antecedentes](frontera.md). Estudiamos la imposibilidad de cubrir las cliques maximales por aristas de un grafo sin triángulos en un conjunto **mínimo de vértices**. Así podemos estudiar una sola clique de cuatro, incluyendo información sobre las cuatro vecindades en ese conjunto, y evitar el censo de cliques solapadas de las referencias. La [nota del prisma](prisma.md) da una vía distinta.
+> **Atribución corregida.** El [trabajo previo sobre 53](https://erdosproblemaday.com/submission/5jroao) y [la extensión hasta 66](https://erdosproblemaday.com/submission/jnk52w) ya cubrían este alcance. Esta nota conserva otra demostración para comparación. Véase la [rectificación](frontera.md).
+
+Prueba alternativa para un caso del problema 151. Véanse [antecedentes](frontera.md). Estudiamos la imposibilidad de cubrir las cliques maximales por aristas de un grafo sin triángulos en un conjunto **mínimo de vértices**. Así podemos estudiar una sola clique de cuatro, incluyendo información sobre las cuatro vecindades en ese conjunto, y evitar el censo de cliques solapadas de las referencias. La [nota del prisma](prisma.md) da una vía distinta.
 
 **Teorema propuesto.** Si todo grafo sin triángulos de orden 53 contiene un independiente de doce, todo grafo de ese orden admite un libre de doce. Libre significa que no contiene ninguna clique maximal por inclusión de tamaño al menos dos del grafo completo. Para $H(53)=11$ basta el resultado propuesto [hasta 52](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md), pues $R(3,11)\le50$. La cota inferior de $R(3,13)$ excluye valores mayores que doce.
 

@@ -257,3 +257,7 @@ Further AI readings of the written results and checks of correspondence with for
 ## General graphs and the range H(n) ≤ 12
 
 Adversarial readings by AI. See [minimal red obstruction](notes/review-151-nucleo.md), [support prices](notes/review-151-precios.md), [independent support checks and small thresholds](notes/review-151-soportes.md) and [larger orders](notes/review-151-doce.md). The [prism route](notes/review-151-prisma.md) and [red restoration](notes/review-151-roja.md) have separate reports. The primary computation at order 53 does not require the prism classification.
+
+## Correction for 151
+
+The reported conclusions in editions 23 and 24 were already covered by prior work. These internal reviews concern mathematical validity. Our initial comparison missed the [priority notice](https://erdosproblemaday.com/submission/5jroao) and [stronger result through 66](https://erdosproblemaday.com/submission/jnk52w). See [the corrected attribution](notes/151/frontera.md).

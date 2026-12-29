@@ -1,4 +1,16 @@
-# Frontera comprobada del 151
+# Antecedentes del 151
+
+## Rectificación de prioridad · 29 de diciembre de 2026
+
+**El resultado hasta 60 y el certificado con $n\ge53$, $\beta(G)\le11$ ya se habían anunciado y demostrado en trabajos anteriores.** Las ediciones 23 y 24 de estas notas no localizaron esos antecedentes a tiempo. Retiramos cualquier sugerencia de que el caso 53 siguiera pendiente para la comunidad o de que el alcance de nuestra proposición fuera nuevo. La excepción se refiere al enunciado concreto de Palomar.
+
+1. La [rectificación de prioridad del dictamen 5jroao](https://erdosproblemaday.com/submission/5jroao) señala el manuscrito de 30 de noviembre, revisión 50f9ec5, sección 8 de `proofs/151/PROOF_upto60_simple.md`, [archivo en Zenodo](https://doi.org/10.5281/zenodo.24753679). El dictamen confirma que allí se enuncia el certificado para $\beta\le11$ desde orden 53. También identifica la demostración en Lean de Exten298 y colaboradores para el caso sin cuatro-cliques cuando $H(n)=12$ y $n\ge53$.
+2. El [manuscrito de elcontemplador de 26 de diciembre](https://github.com/elcontemplador/erdos-151-clique-transversals/blob/877f048d8391b319b3247db6256157d9e971e2d9/threshold/THIRTEEN.md) incluye explícitamente nuestra proposición en la prueba del corolario. Además obtiene un certificado para $\beta\le12$ desde orden 61. El [dictamen jnk52w](https://erdosproblemaday.com/submission/jnk52w) respalda la conclusión hasta 66 mediante revisión de IA. El [dictamen posterior](https://erdosproblemaday.com/submission/94iu2c) abarca una propuesta para 70 a 73 con comprobaciones pendientes.
+3. Conservamos la compensación de pesos, la elección de un conjunto mínimo de vértices con cliques del grafo original y los programas para contrastar demostraciones. No establecemos prioridad de esos métodos. No remitimos la conclusión como avance al formulario.
+
+La lectura de los dictámenes individuales y de las actualizaciones de prioridad fue decisiva. La comparación que sigue registra la búsqueda inicial, ya corregida aquí.
+
+## Primera revisión de fuentes
 
 29 de diciembre de 2026. El [enunciado](https://erdosproblemaday.com/problem/151) pide $\beta(G)\ge H(n)$ para todo grafo, donde $\beta$ es el mayor tamaño de un conjunto libre de cliques maximales de al menos dos vértices. Es equivalente por complementación a la cota sobre transversales. $H(n)$ es el mínimo de los números de independencia de grafos sin triángulos de orden n.
 
@@ -18,6 +30,6 @@ Observación en el segundo bloque. La prueba de coste por ceros del antecedente 
 
 Búsqueda de extensión por aristas rojas de un grafo sin triángulos que corta cliques maximales. La [reducción general](https://gist.github.com/econman-aristotle/5ac553b14df92b204a530980b90396a3) da obstrucciones al borrado de aristas y el [caso sin cliques de cuatro](https://gist.github.com/econman-aristotle/fc16ce36d51ad51248990b8bb874bb85) usa extensibilidad de una coloración. Aquí la única exigencia sobre las aristas elegidas es que sean libres de triángulos y corten cada clique maximal no trivial. Añadido un vértice, se pueden ignorar las cliques de su enlace que ya tengan una arista roja. La cuestión concreta es acotar cuántos vecinos han de pertenecer al núcleo de grado dos del enlace para que falle la extensión. Sin coincidencia localizada por el momento.
 
-## Comparación antes de preparar el envío
+## Comparación inicial incompleta, sustituida por la rectificación
 
-La [entrada de MathWorld](https://mathworld.wolfram.com/CliqueTransversalNumber.html), el [enunciado de Palomar](https://github.com/SanskarX10/palomar-erdos151) y la [nota anterior de orden 53](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/MIXED53.md) distinguen expresamente el caso 53. El [trabajo previo hasta 52](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md) y las notas sobre 54 a 60 ya tratan órdenes vecinos. Nuestra aportación propuesta es la compensación entre enlaces en 53 sin cuatro-cliques y la reducción uniforme por un conjunto mínimo de vértices para la cobertura. El resultado sobre H hasta doce combina estas ideas con los antecedentes citados. No localizamos en la búsqueda del 29 de diciembre una prueba para los dos tipos de grafo en 53 o una de la cobertura uniforme. La búsqueda bibliográfica tiene alcance limitado.
+La [entrada de MathWorld](https://mathworld.wolfram.com/CliqueTransversalNumber.html), el [enunciado de Palomar](https://github.com/SanskarX10/palomar-erdos151) y la [nota anterior de orden 53](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/MIXED53.md) distinguen expresamente el caso 53. El [trabajo previo hasta 52](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md) y las notas sobre 54 a 60 ya tratan órdenes vecinos. El método explorado fue la compensación entre enlaces en 53 sin cuatro-cliques y la reducción uniforme por un conjunto mínimo de vértices para la cobertura. El resultado sobre H hasta doce combina estas ideas con los antecedentes citados. Esta búsqueda omitió las actualizaciones de los dictámenes individuales citados en la rectificación.

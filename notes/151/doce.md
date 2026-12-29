@@ -1,6 +1,8 @@
 # La frontera completa de doce
 
-Consecuencia de [la prueba con un núcleo de cobertura](nucleo.md). A los resultados previos de [Palomar](https://github.com/SanskarX10/palomar-erdos151) y [twinkevangelism](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md) se añade la siguiente conclusión por encima del umbral 52.
+> **Atribución corregida.** El [trabajo previo sobre 53](https://erdosproblemaday.com/submission/5jroao) y [la extensión hasta 66](https://erdosproblemaday.com/submission/jnk52w) ya cubrían este alcance. Esta nota conserva otra demostración para comparación. Véase la [rectificación](frontera.md).
+
+Consecuencia de [la prueba con un núcleo de cobertura](nucleo.md). A los resultados previos de [Palomar](https://github.com/SanskarX10/palomar-erdos151) y [twinkevangelism](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md) corresponde la siguiente demostración alternativa de un resultado conocido.
 
 **Proposición.** Para todo grafo G de orden $n\ge53$ con $\beta(G)\le11$ existe un subgrafo generador sin triángulos que contiene una arista de cada clique maximal no trivial de G.
 
@@ -14,7 +16,7 @@ En (2) se puede cambiar z por $z_0$ y cada $r_i$ por $r_i^0$ a la vez. Por cada 
 
 **Corolario.** La desigualdad del problema 151 vale en todos los órdenes con $H(n)\le12$. Para $n\ge53$ un contraejemplo tendría $\beta(G)<H(n)\le12$, luego la proposición daría una cobertura. Su independiente de tamaño $H(n)$ sería libre en G. En $n\le52$ usamos el [resultado previo](https://github.com/twinkevangelism/erdos-research/blob/main/problem151/order50/PROOF.md), que también se deduce de la reducción de trazas expuesta en §1 y de Palomar. En efecto, hasta 46 sirve [Porto](https://github.com/drporto-bit/erdos-problem-151). En los órdenes 47 a 52 se tiene $H(n)\le11$ por [los grafos de Ramsey](https://www.ramseygraphs.org/numbers). Un contraejemplo mínimo en aristas tendría $\beta\le10$, por lo que una clique máxima de tamaño cuatro daría $n\le4+U_7+3\cdot7-6=46$ y una mayor daría aún menos. Sin esas cliques se aplica Palomar.
 
-Por $R(3,13)\ge61$ esto incluye, en particular, cada orden hasta 60. Ya había argumentos para muchos de ellos. La novedad buscada es el paso en 53 y una prueba de cobertura uniforme, incluso si los valores exactos de $R(3,12)$ y $R(3,13)$ cambian dentro de los intervalos conocidos. Queda abierto aquí el régimen $H(n)\ge13$.
+Por $R(3,13)\ge61$ esto incluye, en particular, cada orden hasta 60. Ya había argumentos para muchos de ellos. Se conserva este argumento del paso en 53 y de cobertura uniforme, incluso si los valores exactos de $R(3,12)$ y $R(3,13)$ cambian dentro de los intervalos conocidos. Este argumento se limita a $H(n)\le12$.
 
 Para la verificación de los umbrales hasta once con el censo de esta edición véase [umbrales pequeños](umbrales.md). En la prueba uniforme, para $m>0$ incluso se tiene $W+D-\min d_i\le9-m\le8$, así que alguna ancla está saturada y $z_0\le26-m\le25$. Las tablas de fibras grandes sólo son necesarias cuando $m=0$.
 
