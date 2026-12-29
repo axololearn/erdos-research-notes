@@ -1,0 +1,3 @@
+p 3 lineales interiores False árboles 81 aciertos por t,y 32 densidad 32/81
+p 5 lineales interiores False árboles 15625 aciertos por t,y 6150 densidad 246/625
+p 3 lineales interiores True árboles 729 aciertos por t,y 288 densidad 32/81

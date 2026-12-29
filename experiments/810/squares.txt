@@ -1,0 +1,2 @@
+parity 15 30 [2]
+dimension 4 [(1, 896), (2, 64)] full rectangles 3136

@@ -45,7 +45,7 @@ void extendrow(int i,int j,Mask partial){
     }
     if(j==countL){
         // first-row orthogonality with the rest of its own cycle
-        int k=len[i]; Mask seg=bit(k)-1;
+        int k=len[i];
         for(int x=1;x<k;x++){
             int dist=pop(((partial^H[pos[i]+x])& (bit(pos[i]+k)-1)));
             for(int t=i+1;t<countL;t++){
@@ -82,6 +82,9 @@ void row(int i){
     }
     extendrow(i,i+1,H[pos[i]]&(bit(pos[i+1])-1));
 }
+#ifdef PROJECT_THREES
+#include "project.hpp"
+#endif
 void work(){
     pos[0]=0;
     for(int i=0;i<countL;i++){cout<<len[i]<<" ";pos[i+1]=pos[i]+len[i];}
@@ -103,6 +106,13 @@ void work(){
             }
         }
     }
+    #ifdef PROJECT_THREES
+    if(n==36&&countL==12&&len[0]==3){
+        for(int i=0;i<countL;i++)assert(len[i]==3);
+        projected_search();
+        return;
+    }
+#endif
     fill(steps,steps+N,0);
     leaves=yes=0;hist.clear();row(0);
     cout<<"| "<<leaves<<" candidates, "<<yes<<" solutions |";

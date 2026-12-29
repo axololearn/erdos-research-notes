@@ -1,0 +1,8 @@
+p 3 q 9 tamaño 18 rectas [(1, 50), (2, 9), (3, 16), (4, 16)]
+norma 1 clase sin torsión 8 secantes de más de dos [(4, 0)]
+norma 2 clase sin torsión 0 secantes de más de dos [(4, 2)]
+p 5 q 625 tamaño 1250 rectas [(1, 156314), (2, 195313), (3, 624), (5, 312), (6, 38688)]
+norma 1 clase sin torsión 312 secantes de más de dos [(6, 1612), (26, 0)]
+norma 2 clase sin torsión 0 secantes de más de dos [(6, 1612), (26, 12)]
+norma 3 clase sin torsión 0 secantes de más de dos [(6, 1612), (26, 12)]
+norma 4 clase sin torsión 312 secantes de más de dos [(6, 1612), (26, 0)]

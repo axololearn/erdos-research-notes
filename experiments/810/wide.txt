@@ -1,0 +1,12 @@
+tournaments 1 1 1 0 1
+tournaments 2 4 6 2 3/2
+tournaments 3 24 54 36 9/4
+tournaments 4 24 72 72 3
+tournaments 5 600 2160 2880 18/5
+tournaments 6 2520 10800 18000 30/7
+tournaments 7 2520 12600 25200 5
+ternary 3 3 6 3 2
+ternary 6 9 36 54 4
+ternary 9 27 162 405 6
+ternary 12 81 648 2268 8
+ternary 36 729 17496 201204 24

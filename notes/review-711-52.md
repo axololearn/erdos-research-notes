@@ -1,0 +1,15 @@
+# Revisión del rango de las formas
+
+29 de diciembre de 2026 UTC. Examen de IA de [Hilbert](711/hilbert.md) sin formalización. Sin objeciones invalidantes. Conviene explicitar $M,L\ge1$ enteros.
+
+1. La multiplicación por la potencia de la primera variable multiplica la evaluación por $q^{j-k}$, invertible aunque el paso sea negativo. Permite mantener bases de filas en grados mayores. Los recorridos de radio i usan a lo sumo $i+1$ tramos, y su diferencia a lo sumo $2h$, sin sumar coeficientes de una misma fila. La forma de mayor grado de la dependencia da un coeficiente principal no nulo en alguna fila porque las evaluaciones elegidas son independientes. El argumento de raíces exige $j<L$ y se cumple también en grado cero. La inyectividad de g no se necesita.
+2. El orden graduado lexicográfico respeta multiplicación. Toda restricción dependiente queda en el espacio de las de monomios anteriores, aun si alguno de éstos se descartó. Por ello los exponentes admitidos forman un conjunto descendente. En la cadena aleatoria un exponente de grado $j+1$ tiene probabilidad de llegada $(j+1)/((d+j)\binom{d+j-1}{d-1})$, independiente del exponente. La proporción acumulada es una media ponderada de las proporciones por grado exacto y no aumenta. La suma de los cocientes de dimensiones hasta $k-1$ da $\binom{d+k}{d+1}/\binom{d+k}{d}=k/(d+1)$. Para d cero y para k cero la conclusión sigue directamente.
+3. Las palabras distintas se deducen de los pasos distintos. La primera coordenada constante de v permite homogeneizar en las propias palabras sin dividir por una variable. La hipótesis de separación incluye el generador de esa constante, por tanto se aplica a todos los avances. Los exponentes de una base final son M por interpolación multivariante y están en la caja. La asociación positiva de dos sucesos descendentes en el producto se deduce exactamente por la covarianza condicional indicada. Para pasar a (6) basta $R^{-1/h}\ge M^{-1/h}\ge 1/e$. Los redondeos satisfacen $\lfloor\lfloor L/2\rfloor/s\rfloor+1\ge L/(3s)$ para $L\ge2$. En (7) el coste depende de s y la exclusión por potencias queda con s fijo.
+
+## Ampliación por pesos
+
+Hay una versión simultánea. Sea $R_j$ el rango en grado j y $r=R_{L-1}$. Entonces
+$$
+             |U|\ge r^{-1/h}\sum_{j=0}^{L-1} R_j .
+$$
+Elegir bases de filas anidadas $I_0\subseteq\cdots\subseteq I_{L-1}$, posibles por la multiplicación por la primera coordenada. Dar a cada fila de la última base peso $w_q=\#\{j:q\in I_j\}$ y extender aditivamente. Minimizar $\rho=|W(A)|/w(A)$ en las subfamilias no vacías de la última base y elegir como origen una fila de peso máximo en A. La disjunción de (4) da $|W(B_i)|\le \rho w(B_{i+1})$. En cada grado j el rango local es al menos $|I_j\cap B_i|$, luego la independencia común de las formas elegidas en todos los grados da $|W(B_i)|\ge w(B_i)$ para $i<h$. Iterar y usar $w(B_h)\le r w(B_0)$ da $\rho\ge r^{-1/h}$. La unión total cubre la última base, lo que demuestra el refuerzo. Para los alfabetos de §3, sumar (5) en j da la condición necesaria $\mathbb E[(L-\sum_j T_j)_+]\le e$ bajo los mismos supuestos de separación y longitud de las relaciones.

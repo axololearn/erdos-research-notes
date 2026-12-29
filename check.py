@@ -77,7 +77,13 @@ def main():
         '711/arbol_digitos',
         '810/order16',
         '810/lift',
-        '810/recheck28'
+        '810/recheck28',
+        '711/unidades',
+        '778/token',
+        '810/wide',
+        '810/squares',
+        '810/binary_rows',
+        '1159/andre'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")
@@ -135,7 +141,9 @@ def main():
                 print("  matched",len(trace.splitlines()),"lines",flush=True)
             for name,opts,sizes in [
                 ("signed",[],[20,24]), ("blocks",[],[28]),
-                ("blocks",["-DPREFIX_CHECK"],[32]), ("models",[],[None])
+                ("blocks",["-DPREFIX_CHECK"],[32]),
+                ("blocks",["-DPREFIX_CHECK","-DPROJECT_THREES"],[36]),
+                ("models",[],[None])
             ]:
                 path=Path(tmp)/name
                 subprocess.run([compiler,"-std=c++17","-O3",*opts,str(d/(name+".cpp")),"-o",str(path)],check=True)

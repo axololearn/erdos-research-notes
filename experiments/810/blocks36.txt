@@ -1,0 +1,8 @@
+9 9 9 9 | 0 candidates, 0 solutions | 1 2 36 0 0 |
+9 9 3 3 3 3 3 3 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 |
+7 7 5 5 3 3 3 3 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 |
+6 6 6 6 6 6 | 0 candidates, 0 solutions | 1 8 3456 0 0 0 0 |
+6 6 6 6 2 2 2 2 2 2 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 0 0 |
+6 6 2 2 2 2 2 2 2 2 2 2 2 2 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 |
+5 5 5 5 5 5 3 3 | 0 candidates, 0 solutions | 1 1 100 0 0 0 0 0 0 |
+3 3 3 3 3 3 3 3 3 3 3 3 | projected 1362, candidates 0, solutions 0 | 1 1 14 392 3216 2945 1586 1365 1362 1362 1362 1362 1362 | 1362 1362 53439 680610 1117887 816 0 0 0 0 0 0 0 |
