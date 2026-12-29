@@ -1,0 +1,15 @@
+# Revisión de las coloraciones perfectas en orden 2d−1
+
+29 de diciembre de 2026 UTC. Revisión adversarial por IA de [perfectas](810/perfectas.md). Sin objeción invalidante. El [resumen bibliográfico accesible](https://eurekamag.com/research/102/778/102778796.php) recoge el mismo parámetro, la condición necesaria sobre diseños y las dos cotas por paridad. No presupuse la clasificación de diseños y no he certificado prioridad frente al artículo completo.
+
+1. **Orientación de las matrices.** La fila u de $P_i^t A$ se obtiene de la única fila original con color i en la columna u. Por eso dos unos simétricos fuera de la diagonal dan exactamente las dos cruzadas prohibidas. En la igualdad cada par no ordenado aporta un uno. La suma de las ecuaciones sale $2A^t A=d(I+J)$, lo que por sí solo exige d par. Al expandir $H^tH$ el coeficiente de J es $2d-4d+m=-1$. Permutar todas las filas a la vez respeta las ecuaciones y pone $P_1=I$.
+
+2. **Signos.** Con $H=I+S$ se obtiene $H^tH=I-S^2$. Al normalizar el segundo color, la identidad de Q queda $Q^{-1}S-SQ=2I-Q-Q^{-1}$. En el autoespacio real de valor $-1$, el lado izquierdo entre v transpuesto y v se anula. La transformación de Cayley está definida y satisface exactamente la misma identidad. Restar C en vez de sumarla es la elección correcta.
+
+3. **Multiplicidades.** La matriz R lleva el autoespacio de valor lambda al de su inverso, de modo que anticonmuta con C, incluso en el de valor uno donde C es cero. En un autoespacio de valor diferente de uno, J se anula. El escalar de (5) sólo podría ser cero si $\lambda+\lambda^{-1}=-2+4/(m+1)$, que no es entero en el rango considerado. La excepción m tres sí daría el entero negativo uno. La demostración con los polinomios mónicos es válida.
+
+4. **Transposición.** La forma alternante se obtiene con la transpuesta ordinaria en el espacio complejo. La conjugación se usa sólo para elegir $v=\overline{Rw}$, que pertenece al espacio correcto y da la suma de cuadrados de los módulos de las entradas de $Rw$. Así no hay radical y la dimensión es par. La permutación Q es diagonalizable en característica cero. Al tomar la mayor longitud con frecuencia impar no se descarta que haya longitudes mayores, pero sus frecuencias son pares y no cambian la paridad de la multiplicidad de una raíz primitiva. El caso $d=2$ queda efectivamente fuera.
+
+## Condición para el siguiente orden
+
+Con $m=2d$, cada color deja un emparejamiento perfecto de pares sin ninguna cruzada. En efecto, descontada la diagonal hay $d-1$ salidas y $d-1$ entradas distintas por punto. Si $F_i$ es la matriz del emparejamiento de huecos se tiene $P_i^tH+H^tP_i=2(I-F_i)$. Para $P_1=I$, $P_2=Q$ y $Qv=-v$, al sumar ambas identidades entre v transpuesto y v queda $v^t(2I-F_1-F_2)v=0$. Ambos sumandos de la forma $I-F_i$ son semidefinidos positivos, así que $F_1v=F_2v=v$. Tomar v alternante en un único ciclo par y cero fuera fuerza a los dos emparejamientos de huecos a respetar cada clase de paridad dentro de ese ciclo. En particular cada ciclo par tiene longitud divisible por cuatro. Esto no excluye el orden siguiente, alcanzado según el resumen citado en grado cuatro.

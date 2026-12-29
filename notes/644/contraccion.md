@@ -84,4 +84,3 @@ $$
 Para h fijo, si $T\ge\sqrt k$, poner $z=(5k/T)^{h-1}\ge1$. Entonces $\log k=O_h(z\log(2z))$. Si $z\ge\log k$ ya basta. En caso contrario $\log(2z)\le\log(2\log k)$ y se obtiene también $z\gg_h\log k/\log\log k$. Para $T<\sqrt k$ la conclusión es inmediata. Si $T\ge\epsilon k$ para algún $\epsilon>0$ fijo y $h=o(\log\log k)$, el lado derecho de (4) es $(\log k)^{o(1)}$, incompatible con el izquierdo.
 
 El paso a familias infinitas de rango finito usa el testigo finito para la ausencia de transversal de tamaño dado descrito al final de la [prueba por entropía](entropia.md#3-conclusión). Las dos hipótesis se conservan al tomar subfamilias.
-

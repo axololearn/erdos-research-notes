@@ -1,18 +1,22 @@
-# Partial results on eight Erdős problems
+# Partial results on ten Erdős problems
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+For problem 810 we determine [the degree-six case $f(6)=14$](notes/810/seis.md) of the perfect B-colouring parameter, [exclude $2d-1$ for $d\ge3$](notes/810/perfectas.md) and give a [local density bound](notes/810/mitad.md) for general colourings. For problem 1159 any set that meets each line in one to four points in a plane of prime order has [a power saving on every conic](notes/1159/conicas.md).
+
 For problem 644 a [sublinear upper bound](notes/644/contraccion.md) holds under any fixed Helly bound. We also obtain [necessary conditions for linear examples](notes/644/varios.md) without a Helly hypothesis. The [parity result](notes/644/rango-afin.md) gives the three-quarter coefficient for seven sets in two classes of affine families. We also prove a [bound of $\lfloor 77k/100\rfloor+7$ for eight sets](notes/644/limite77.md). For problem 778(i) our [simultaneous strategy](notes/778/densidad.md) gives Bob a win for a set of board sizes of natural density one. The [sharper estimate](notes/778/cascada.md) leaves $O(N\log\log N/\log N)$ possible exceptions up to $N$. The [ratio theorem](notes/600/dobles.md) gives $F_3(n)\le(23/12) F_2(n)$ for $n\ge3000$. The [triangle extraction theorem](notes/600/extraccion.md) determines the worst-case order of a deletion cost related to problem 600. For 153 we prove a [universal lower bound of 30.672](notes/153/extremos.md). **None of these results settles the full corresponding Erdős problem.**
 
-The proofs and adversarial reports are in Spanish. See [review history](REVIEW.md) and [reproduction and provenance](#reproduction-and-provenance). The default Python checks use only the standard library. The proof for eight sets requires the Python package z3-solver. The nine-vertex game certificate uses a C++17 compiler. To run every check from the repository root with Python 3.10 or newer, use a virtual environment and the following commands.
+The proofs and adversarial reports are in Spanish. See [review history](REVIEW.md) and [reproduction and provenance](#reproduction-and-provenance). The default Python checks use only the standard library. The proof for eight sets requires the Python package z3-solver. The nine-vertex game certificate and the two proofs by computation in 810 use a C++17 compiler such as GCC or Clang. To run the main checks from the repository root with Python 3.10 or newer, use a virtual environment and the following commands.
 
 ~~~sh
 python3 -m pip install z3-solver
-python3 check.py --k9 --p8
+python3 check.py --k9 --p8 --810
 ~~~
 
 | Problem | Main argument | Checks |
 | --- | --- | --- |
+| [810. Rainbow four-cycles](https://erdosproblemaday.com/problem/810) | [Local density](notes/810/mitad.md), [degree six](notes/810/seis.md) and [odd degrees](notes/810/impares.md) | [Enumeration](experiments/810/orders.cpp), [witness](experiments/810/order14.py) and [sieve](experiments/810/odd.cpp) |
+| [1159. Blocking sets](https://erdosproblemaday.com/problem/1159) | [Conics](notes/1159/conicas.md) and [rational points on a cubic](notes/1159/privados.md) | [Mixing argument](notes/review-1159-3.md) and [cover argument](notes/review-1159-4.md) |
 | [600. Triangles per edge](https://erdosproblemaday.com/problem/600) | [A strict improvement on the ratio 2](notes/600/dobles.md) and [sharp order of the edge deletion cost](notes/600/extraccion.md) | [Distance and incidence checks](experiments/600/check_extraction.py) |
 | [644. Local and global transversals](https://erdosproblemaday.com/problem/644) | [Parity layers for seven](notes/644/rango-afin.md), [upper bound for eight sets](notes/644/limite77.md) and [convergence for block families](notes/644/amplificacion.md) | [Verifier](experiments/644/band77.py), [data](experiments/644/band77_masks.json) and [independent check](experiments/644/recheck_band77.py) |
 | [711. Distinct multiples](https://erdosproblemaday.com/problem/711) | [A fixed-pair bound](notes/711/particion.md) and [endpoint pairs near the critical exponent](notes/711/extremos.md) | [Counting](experiments/711/extremos.py) and [factorization](experiments/711/cocientes.py) |
@@ -21,6 +25,22 @@ python3 check.py --k9 --p8
 | [195. Progressions in a permutation of the integers](https://erdosproblemaday.com/problem/195) | [Large inversions on each ray](notes/195/semirrecta.md) and [opposite binary orders](notes/195/masa.md) | [Resolution certificate checker](experiments/195/check_chains.py) |
 | [734. Repetition of block sizes](https://erdosproblemaday.com/problem/734) | [Approximate designs for every large order](notes/734/tolerancia.md) | [Incidence counts](experiments/734/dos_plantillas.py) |
 | [864. At most one repeated sum](https://erdosproblemaday.com/problem/864) | [Exponential fibres in integer intervals](notes/864/asimetria.md) | [Finite groups](experiments/864/fibras.py) and [integer lifts](experiments/864/acarreos.py) |
+
+## 810 · Rainbow four-cycles
+
+A graph on n vertices with n colours and every four-cycle rainbow has [at most $n^2/4+o(n^2)$ edges](notes/810/mitad.md). More generally every rectangle in the bipartite formulation has at most half its area filled, up to a uniform additive $o(n^2)$. We first remove repeated incident colours by triangle removal. Sampling colour supports within groups of rows then gives a density increment in the mean square of the column averages. [A spectral test](notes/810/espectro.md) gives another necessary condition for positive density. The [exact checks](experiments/810/energy.py) illustrate the finite identities.
+
+In the regular variant of [Gyárfás, Sárközy and Wagner](https://doi.org/10.1016/j.disc.2026.115005), $f(d)$ is the least number of vertices per side for a d-regular bipartite example with d colours in a proper colouring. [A Cayley transform](notes/810/perfectas.md) rules out $2d-1$ for every $d\ge3$. For odd d from five to 49,999, [a test on cycle lengths](notes/810/impares.md) excludes $2d+1$. The criterion works in all odd degrees at least five. The numerical range comes from its verification over prime fields.
+
+[For degree six](notes/810/seis.md) we exclude 12 and 13 by exhausting the admissible supports and checking the remaining perfect matchings. The [order-fourteen witness](experiments/810/order14.py) is checked on every pair of rows and columns. The known upper bound 14 is thus attained at the minimum. Use the option **--810-all** in place of **--810** to rerun the longer enumeration without the first-row symmetry reduction as well. Independent programs for [12](experiments/810/independent12.cpp) and [13](experiments/810/check13.cpp) are documented in reports [5](notes/review-810-5.md) and [6](notes/review-810-6.md).
+
+These results leave open both superlinearity of $f(d)$ and the existence of a positive density in the original problem.
+
+## 1159 · Blocking sets and low-degree curves
+
+In the Desarguesian plane of prime order p, suppose S meets each line in one to four points. [The conic estimate](notes/1159/conicas.md) gives $O(p^{1-\kappa})$ points on any conic for an absolute $\kappa>0$. The involutions induced by points outside the conic lead to a mixing bound. See [secant counts](notes/1159/secantes.md) and the [polynomial argument](notes/1159/huecos.md).
+
+If the lines with two or three points of S leave a point of S uncovered and number at most $(31/18-\epsilon)p$, then [all uncovered points lie on one absolutely irreducible cubic](notes/1159/privados.md), and all its smooth rational points belong to S for sufficiently large p. This leaves open whether an absolute upper bound on the line intersections can always be achieved.
 
 ## 600 · The worst-case cost of lowering the triangle cap
 
@@ -55,6 +75,8 @@ For each fixed $r\ge2$ and $\epsilon>0$, the [moving minima theorem](notes/600/m
 If $F_{r+1}(n)-F_r(n)$ stays bounded along a subsequence for a fixed r, then in each neighborhood of any optimum for $F_r(n)$, strictly more than half of the pairs must have at least $r+2$ common neighbors, with a uniform positive margin for all sufficiently large orders along that subsequence. See the [proof](notes/600/mitad.md), the [underlying restrictions](notes/600/testigos.md) and [sunflower argument](notes/600/petalos.md). A separate [second-order cost calculation](notes/600/coste.md) concerns one duplication scheme.
 
 [The five-witness test](notes/600/cinco.md) gives additional constraints for the first gap. The [replacement construction](notes/600/eficiencia.md) raises every degree by an unbounded factor in a family that resists the specified vertex duplication operation. It uses an asymptotically vanishing fraction of deletions at each vertex. These graphs are far from extremal.
+
+The [finite tests](notes/600/ensayos-finales.md) cover replacement operations and the small witness counts. A [strict sublinear estimate](notes/600/eficiencia-estricta.md) bounds the number of insertions per deletion by $o(z)$ under the conditions of that construction.
 
 ## 644 · An upper bound for eight sets
 
@@ -125,6 +147,8 @@ The [entropy profile of a walk](notes/711/paseo.md) describes positions and step
 
 The [multiplicity argument](notes/711/multiplicidad.md) transfers a cardinality bound on a projection to a bound on the underlying set of pairs in terms of the largest output multiplicity. A [functional version](notes/711/pesos.md) gives a weighted estimate for all fibers. In a hypothetical critical configuration with $M=L^{3+o(1)}$ prime steps, a [pair of linked jumps](notes/711/brazos.md) has endpoints that escape any prescribed $L^\lambda$ pairs for fixed $\lambda<5.43453$ with probability tending to one, under the distribution specified there. There is also a common choice of jump ratio that works across transitions, allowed to vary with L. A [finite program](experiments/711/multiplicidad.py) checks smaller examples and the earlier witness at 761.
 
+The [section estimate](notes/711/secciones.md) and [simultaneous closures](notes/711/rectangulos.md) identify what concentration would require. Observing two trajectories [at different times](notes/711/desfase.md) raises the exponent for the common jump ratio to $5.50284691\ldots$ and for the fixed ratio one to $5.26108869\ldots$. The same method rules out positive prediction accuracy below the list-size exponent $0.26108869\ldots$ in the critical regime specified there.
+
 ## 778 · A simultaneous strategy for a set of orders of density one
 
 In game (i) Alice starts. Each player takes one edge on each turn. Bob wins whenever his largest clique is at least as large as Alice's. Our [proof](notes/778/densidad.md) gives Bob a win for all but
@@ -147,9 +171,13 @@ A [necessary condition for a first-player win](notes/778/biparticion.md) uses a 
 
 An [obstruction involving the outer vertices](notes/778/exterior.md) concerns transfers that try to deduce a win solely from strict advantage inside a designated board. It allows play outside that board to depend on the history.
 
+### Forcing moves at specified vertices
+
+The [one-centre estimate](notes/778/centro.md) leads to a [strategy for an entire cut](notes/778/corte.md) in part of the critical range. Under its size and clique-mass hypotheses Bob prevents a red clique of size $s+1$ and obtains a blue clique of size $s-1$. Unless he obtains a blue clique of size s, Alice must spend at least $(ac-o(1))n^2/s^2$ moves on the cut by the end of the first stage, for the parameters a and c of the theorem. The strategy leaves a possible strict win for Alice.
+
 ### Completing a free star
 
-[Removing edges at one vertex](notes/778/radios.md) gives necessary conditions on any counterexample. For [a completely free star over a fixed colored board](notes/778/ultima.md), both colors can have a strict win when moving first. The minimum size of the fixed board is nine by finite enumeration. The [four-clique argument](notes/778/doble-estrella.md) first gives a lower bound of $4k-6$ for equal prior clique numbers k. The last two sections improve this to $4k-5$ and to $4k-3$ if both colors have a common winning opening. The option for the nine-vertex board also runs the [star enumeration](experiments/778/laststar.cpp) and checks the recorded output.
+[Removing edges at one vertex](notes/778/radios.md) gives necessary conditions on any counterexample. For [a completely free star over a fixed colored board](notes/778/ultima.md), both colors can have a strict win when moving first. The minimum size of the fixed board is nine by finite enumeration. The [four-clique argument](notes/778/doble-estrella.md) first gives a lower bound of $4k-6$ for equal prior clique numbers k. The last two sections improve this to $4k-5$ and to $4k-3$ if both colors have a common winning opening. See also [coincident openings](notes/778/coincidencia.md). The option for the nine-vertex board also runs the [star enumeration](experiments/778/laststar.cpp) and checks the recorded output.
 
 ### Degree game
 
@@ -303,6 +331,6 @@ The [two-child argument](notes/195/dos-hijos.md) localizes quadratically many of
 
 ## Reproduction and provenance
 
-From the repository root run `python3 check.py` with Python 3.10 or later and assertions enabled. The scripts check finite examples, the numerical certificate for 153, the branching proof for 195 and intermediate identities. The asymptotic estimates rest on the written proofs. No network access is required once dependencies are installed. Use the options above to include the two computer-assisted results for eight sets and for the nine-vertex game. The optional searches use C++ and in some cases Z3.
+From the repository root run `python3 check.py` with Python 3.10 or later and assertions enabled. The scripts check finite examples, the numerical certificate for 153, the branching proof for 195 and intermediate identities. The asymptotic estimates rest on the written proofs. No network access is required once dependencies are installed. Use the options above to include the computer-assisted results for eight sets, the nine-vertex game and perfect B-colourings. The optional searches use C++ and in some cases Z3.
 
 Daniel Alegria Lino commissioned and directed the search. OpenAI Codex (GPT-6) and GPT-6.3 Astra agents with high reasoning effort carried out the literature searches, mathematical development, drafting, coding, testing and adversarial readings. A different agent reviewed each argument from the one that developed it. The reports refer to the drafts they read. [Corrections](REVIEW.md) identify the changes incorporated here. These are same-family AI checks. No independent human refereeing, proof-assistant verification or priority certification is claimed.

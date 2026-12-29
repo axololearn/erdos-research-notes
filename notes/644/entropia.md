@@ -123,4 +123,3 @@ $$
  =o(\log\log k),
 $$
 contradicción. La versión asintótica para familias infinitas se deduce de la finita. Si no existe transversal de tamaño b, elegir una fila no cortada por los puntos escogidos hasta el momento en cada nodo de un árbol de profundidad b y ramificar por los puntos de esa fila hasta la última profundidad. Incluidas las filas de los nodos finales se obtiene un testigo finito de la inexistencia de la transversal. La propiedad de Helly y la de siete se heredan por subfamilias.
-

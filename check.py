@@ -62,7 +62,11 @@ def main():
         '644/helly',
         '711/particion',
         '644/critical',
-        '711/multiplicidad'
+        '711/multiplicidad',
+        '600/check_witness',
+        '711/rectangulos',
+        '810/order14',
+        '810/energy'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")
@@ -101,6 +105,25 @@ def main():
             print("Last-star enumeration matched",flush=True)
     else:
         print("The K9 proof has a separate C++ verifier. Run python3 check.py --k9 to include it.")
+
+    if "--810" in sys.argv or "--810-all" in sys.argv:
+        compiler=shutil.which("c++") or shutil.which("clang++") or shutil.which("g++")
+        if compiler is None:raise SystemExit("Install a C++17 compiler for --810")
+        d=ROOT/"experiments/810"
+        jobs=[("orders","orders",[]),("odd","odd",[])]
+        if "--810-all" in sys.argv:
+            jobs.append(("orders","orders-all",["-DALL_ROWS"]))
+        with tempfile.TemporaryDirectory() as tmp:
+            for name,expected,opts in jobs:
+                path=Path(tmp)/expected
+                print("Checking 810 with", expected, flush=True)
+                subprocess.run([compiler,"-std=c++17","-O3",*opts,str(d/(name+".cpp")),"-o",str(path)],check=True)
+                trace=subprocess.check_output([str(path)], encoding="utf8")
+                if trace.splitlines()!=(d/(expected+".txt")).read_text(encoding="utf8").splitlines():
+                    raise SystemExit("Mismatch in "+expected)
+                print("  matched",len(trace.splitlines()),"lines",flush=True)
+    else:
+        print("For the perfect B-colouring computations use --810 or --810-all.")
 
 if __name__ == "__main__":
     main()

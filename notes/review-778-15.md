@@ -16,7 +16,7 @@ Al entrar en la fila i de la generación están decididas exactamente las arista
 ## Control independiente
 
 Para cada orden hasta siete formé un representante por órbita, el menor entero entre las máscaras de aristas al permutar todos los vértices. Basta añadir un vértice con todos los posibles conjuntos de vecinos a los representantes del orden anterior. En ocho omití la última reducción por isomorfismo, con $1044\cdot128$ extensiones, lo que conserva la cobertura. En nueve controlé sólo el testigo del programa original. Calculé las máximas por comprobación de las aristas de cada subconjunto y usé programación dinámica ternaria hacia atrás sin poda para ambos colores iniciales. Las cuatro columnas son orden, máscaras examinadas, empates y victorias estrictas posibles por ambos colores al abrir.
-    
+
     2 2 0 0
     3 4 2 0
     4 11 3 0
@@ -44,7 +44,7 @@ struct State{int a,b;vector<int> next;};
 void check(int n,const set<Mask>& M){
   int full=(1LL<<n)-1,W=1;
   vector<Mask> u(full+1);
-  vector<int> sz(full+1); 
+  vector<int> sz(full+1);
   for(int a=0;a<=full;++a){sz[a]=__builtin_popcount(a);for(int i=0;i<n;++i) for(int j=i+1;j<n;++j) if((a>>i&1)&&(a>>j&1))u[a]|=edge(i,j);}
   for(int i=0;i<n;++i)W*=3;
   vector<State> st(W);vector<vector<int>> stage(n+1);

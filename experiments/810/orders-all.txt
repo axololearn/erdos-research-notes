@@ -1,0 +1,11 @@
+2 2 2 2 2 2 | 252 first rows | 33792 5760 1920 0 0 0 | 0 solutions
+13 | 252 first rows | 3880 41 0 0 0 0 | 0 solutions
+10 3 | 252 first rows | 6600 0 0 0 0 0 | 0 solutions
+9 4 | 252 first rows | 864 0 0 0 0 0 | 0 solutions
+8 5 | 252 first rows | 2400 0 0 0 0 0 | 0 solutions
+7 6 | 252 first rows | 6888 12 0 0 0 0 | 0 solutions
+7 3 3 | 252 first rows | 26208 144 0 0 0 0 | 0 solutions
+6 4 3 | 252 first rows | 2304 0 0 0 0 0 | 0 solutions
+5 5 3 | 252 first rows | 10800 48 0 0 0 0 | 0 solutions
+5 4 4 | 252 first rows | 11520 480 0 0 0 0 | 0 solutions
+4 3 3 3 | 252 first rows | 20736 0 0 0 0 0 | 0 solutions

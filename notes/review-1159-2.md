@@ -1,0 +1,36 @@
+# Revisión del producto soportado en los huecos
+
+29 de diciembre de 2026 UTC. Leí [huecos](1159/huecos.md) y [secantes](1159/secantes.md). No hallé objeción invalidante. Separo una extensión propuesta a la cónica al final.
+
+## 1. Cobertura y dualidad de evaluación
+
+* El tope C se entiende entero fijo. Para $p>C$ primo no se cumple $(C-1)\mid p$. El haz en un hueco de S da $s\equiv1\pmod{C-1}$ y un hueco fuera de S exigiría $s\equiv p+1$, incompatibles. Sin la hipótesis explícita del primer hueco, W podría no estar en S o podría ser vacío. La cuenta por un punto de S da $s\le1+(C-1)(p+1)$. No se exige minimalidad.
+* El producto de las ecuaciones no se anula en exactamente los puntos racionales fuera de las t rectas. La suma de sus valores por cualquier forma de grado d está bien definida tras elegir representantes racionales porque los escalares no nulos tienen potencia $2(p-1)$ igual a uno. En una coordenada de exponente cero el sumando constante da p, que se anula en la característica. De no anularse el producto de las tres sumas, cada exponente sería positivo y múltiplo de $p-1$, imposible. El origen no interviene y $p-1$ es invertible. Todo esto funciona para coeficientes de G en la clausura. En particular ningún punto de W tiene separador en grado d. No se necesita la hipótesis de intersección completa usual en otros enunciados de Cayley–Bacharach.
+* El corte $t>2p-2-p/4$ deja una holgura lineal porque el máximo de (1) es al menos $p/3$. La prueba no se extiende directamente al orden $p^a$ usando grado $2(p^a-1)$ sin volver a controlar la congruencia del haz y la característica.
+
+## 2. Separación en el plano
+
+* La fórmula del cociente usa la intersección de los dos ideales principales, que en este anillo factorial es el ideal de fg aun cuando las formas tengan factores repetidos por separado. La fórmula polinómica $D(i)=(i+1)(i+2)/2$ sigue dando cero en $i=-1,-2$, de donde la estabilidad ya en $u+v-2$, incluso si $u=v=1$. Los productos de lineales separan cualquier subconjunto finito distinto en grado alto. Tomar entonces un subconjunto de tamaño $uv+1$ descarta incluso infinitos ceros comunes.
+* La recta evitante se elige sobre la clausura infinita. Las dos restricciones binarias son no nulas y coprimas, ya que toda forma binaria positiva no nula tiene algún cero en la recta proyectiva sobre la clausura. El levantamiento en el lema 1 da que Z no es divisor de cero en el cociente y la dimensión constante da sobreyectividad. Por ello un separador de grado alto puede bajarse sin que aparezca un cero o un valor espurio en el conjunto. No hizo falta que la intersección fuera reducida.
+* En el lema 2 la dimensión de formas frente a la cantidad de puntos permite $n=O_C(\sqrt p)$. Una forma mínima tiene al menos grado uno porque W no es vacío. Si G no es múltiplo de F, no es cero y ambos cocientes del lema tienen grado positivo para p grande. El conjunto exterior a J no es vacío por minimalidad. El separador obtenido tras multiplicar por J tiene grado $d-j$ y se puede elevar sin perder la separación. Por tanto el núcleo de evaluación en m coincide con los múltiplos de F y su codimensión es $n(m+(3-n)/2)$. Como $m\ge p/4-O_C(\sqrt p)$ da la cota uniforme para n. Aplicando la misma codimensión al factor de grado a da exactamente $a(m-n+(a+3)/2)=ad-O_C(1)$. Los puntos de intersección con otras componentes se cubren por $F/f$ y no deben incluirse en la cuenta de exclusivos.
+* El argumento de Frobenius se aplica a la componente irreducible sobre la clausura, normalizando un coeficiente. La componente conjugada distinta no puede compartir tantos puntos. El [corolario 2.5 de Aubry y Perret](https://api.pageplace.de/preview/DT0400.9783110811056_A19979170/preview-9783110811056_A19979170.pdf#page=17) se refiere expresamente también a toda curva plana absolutamente irreducible. La constante del error es uniforme por la cota previa de a. La cónica irreducible no contiene una recta y cada otro punto en ella define una dirección distinta desde P. En esa dirección la hipótesis del hueco fuerza C puntos de S, que es precisamente lo utilizado.
+
+## 3. Posible refuerzo para la cónica cuando C vale cuatro
+
+Se puede excluir que una sucesión con $s=2p+O(\sqrt p)$ tenga $|W\cap Q|=(2/3+o(1))p$ en una cónica absolutamente irreducible Q. Esto no controla el caso cúbico.
+
+Escribir $B=W\cap Q$. En cada P de B, de las $(s-1)/3$ rectas con cuatro puntos de S, exactamente $|B|-1$ poseen otro punto de B. Por tanto en total hay $o(p^2)$ parejas $(P,O)$ con $P\in B$, $O\in S\setminus Q$ para las que la involución desde O lleva P fuera de B. Al menos $p-O(\sqrt p)$ centros están fuera de Q. Se pueden conservar $\gg p$ centros con error uniforme $o(p)$ y la misma clase cuadrática del determinante de la involución. Una cónica lisa con punto racional se normaliza por coordenadas proyectivas a $[t^2:t:1]$ con el punto del infinito añadido. El centro $[A:B':C']$ determina la matriz de traza cero
+$$
+ X=\begin{pmatrix}B'&-A\\ C'&-B'\end{pmatrix}.
+$$
+La fórmula se obtiene de la cuerda entre los parámetros t,u. La matriz es invertible fuera de Q y $X^2$ es escalar.
+
+Los productos XY de los centros buenos están en $\operatorname{PSL}_2(\mathbb F_p)$ y son $\gg p^2$ distintos. Para todo producto g no escalar la primera matriz X cumple $\operatorname{tr}(Xg)=0$, una recta propia en los centros puesto que p es impar. Hay a lo sumo cuatro elecciones y X fija Y. Los productos no comparten punto fijo racional t, pues en ese caso todos los X llevarían t a un mismo punto, otra condición lineal propia.
+
+Sea H el subgrupo generado. Si p divide su orden, un elemento de orden p y un conjugado en H con punto fijo distinto dan dos subgrupos de unipotentes completos, ya que p es primo. Haciendo los puntos cero e infinito se obtienen los grupos elementales superior e inferior, que generan todo el grupo proyectivo especial por eliminación. Si p no divide el orden, cada transformación no trivial tiene exactamente dos puntos fijos sobre la clausura. En cada órbita con estabilizador no trivial de tamaño $m_i$ se tiene $m_i\le p+1$. En efecto la derivada en el punto inyecta el estabilizador en el grupo multiplicativo de la clausura pues el núcleo sería unipotente. Ese grupo finito de derivadas es cíclico y cada generador viene de un cociente de autovalores de orden divisor de $p-1$ o $p+1$. Contar los pares transformación no trivial y punto fijo da
+$$
+ \sum_i (1-1/m_i)=2-2/|H|.
+$$
+Para H grande sólo caben dos o tres órbitas. Con dos, ambas tienen estabilizador H. Con tres, ordenando los tamaños, $\sum 1/m_i>1$ deja únicamente $(2,2,m)$ o $(2,3,j)$ con $3\le j\le5$. Se obtiene $|H|\le\max(60,2p+2)$, imposible.
+
+Aplicar la [proposición clave (b) de Helfgott](https://arxiv.org/pdf/math/0509024#page=2) al levantamiento completo de los productos en $\operatorname{SL}_2(\mathbb F_p)$. Genera el grupo porque contiene el núcleo y su imagen genera. Con exponente fijo uno, toda transformación proyectiva especial queda escrita como palabra de longitud acotada en los productos y sus inversos. Por desigualdad triangular todas deberían conservar B salvo $o(p)$ puntos uniformemente. Sin embargo la media de $|gB\setminus B|$ por transitividad vale $|B|(1-|B|/(p+1))\sim2p/9$. Contradicción.

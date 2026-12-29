@@ -1,0 +1,11 @@
+through 9999: 118702498 pairs
+through 19999: 224954998 pairs
+through 29999: 318707498 pairs
+through 39999: 399959998 pairs
+through 49999: 468712498 pairs
+through 59999: 524964998 pairs
+through 69999: 568717498 pairs
+through 79999: 599969998 pairs
+through 89999: 618722498 pairs
+through 99999: 624974998 pairs
+tested 624974998 pairs; largest prime 8704699; most primes per length 10

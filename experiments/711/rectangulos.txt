@@ -1,0 +1,4 @@
+steps, union 16 1576
+multiplicity histogram [(1, 256), (2, 12), (4, 2)]
+ordered rectangles 48
+most frequent (s, D) [((3, -4), 4), ((3, 4), 4)]

@@ -87,4 +87,3 @@ $$
 En el último paso se usa $k/T\ge1/2$ y se absorbe el logaritmo de $\log(2k/T)+\log C_h/(h-1)$. Esto prueba (1).
 
 Para familias de menos de $2h+1$ miembros bajo la convención de tamaño exacto basta la cota $2h$. El paso a familias infinitas de rango k y miembros no vacíos usa un testigo finito de la imposibilidad de una transversal de cada tamaño entero dado. Si no hay transversal de tamaño b, elegir una fila no cortada en cada nodo de un árbol de altura b y ramificar por los puntos de la fila. Las filas de todos los nodos, incluidos los de profundidad b, impiden una transversal de tamaño b.
-

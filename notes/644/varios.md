@@ -86,4 +86,3 @@ en el rango indicado para q. El lado derecho de (2) es $o(\log k)$ y el izquierd
 Si inicialmente $T\ge\epsilon k$, tomar $h=\lceil c\log\log k\rceil$. Retirar subfamilias críticas de tamaño mayor que $hq$ una tras otra. Tras j retiradas, la transversal restante tiene tamaño al menos $\epsilon k-j(q+1)$ por subaditividad. Mientras sea al menos $\epsilon k/2$, se puede aplicar de nuevo la contradicción. Esto prueba el recuento.
 
 La propiedad local por sí sola da que una subfamilia crítica para dos tiene al menos ocho miembros cuando $|H|\ge7$. El aumento de ese umbral para muchos testigos bajo la hipótesis de transversal lineal no permite aún decidir el coeficiente de la pregunta original.
-

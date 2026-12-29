@@ -136,3 +136,14 @@ For 644, the reviewers of the first argument proposed entropy and later checked 
 * **778** · [Report 17](notes/review-778-17.md)
 
 Report 31 on 644 gives the improved constant four for extracting traces. Its consequence for witness sizes is spelled out in the corresponding note. The two-point criticality example and the weighted list update have a separate review. In 711 the last note builds on two refinements proposed in report 30. Report 17 for 778 covers the improved lower bounds for the final star, under the precise assumptions there.
+
+
+## Rainbow four-cycles, blocking sets and further bounds
+
+* **600** · [Report 33](notes/review-600-33.md) · [Report 34](notes/review-600-34.md)
+* **711** · [Report 33](notes/review-711-33.md) · [Report 34](notes/review-711-34.md) · [Report 35](notes/review-711-35.md)
+* **778** · [Report 18](notes/review-778-18.md) · [Report 19](notes/review-778-19.md) · [Report 20](notes/review-778-20.md)
+* **810** · [Report 1](notes/review-810-1.md) · [Report 2](notes/review-810-2.md) · [Report 3](notes/review-810-3.md) · [Report 4](notes/review-810-4.md) · [Report 5](notes/review-810-5.md) · [Report 6](notes/review-810-6.md) · [Report 7](notes/review-810-7.md) · [Report 8](notes/review-810-8.md) · [Report 9](notes/review-810-9.md) · [Report 10](notes/review-810-10.md)
+* **1159** · [Report 1](notes/review-1159-1.md) · [Report 2](notes/review-1159-2.md) · [Report 3](notes/review-1159-3.md) · [Report 4](notes/review-1159-4.md)
+
+The local density and Cayley arguments each had two independent readings. For 810, reports 5 and 6 include separate implementations for the two lower-bound cases of the degree-six theorem. Report 7 checks both the complete tables and the example of order 14. A check for disabled Python assertions has since been added to the example. Reports 8 and 9 concern the obstruction in odd degree. Report 10 concerns the operator on cells. For 1159, the conic estimate and the private-point argument appear in reports 3 and 4. All these reports are AI reviews. Human verification is still needed.

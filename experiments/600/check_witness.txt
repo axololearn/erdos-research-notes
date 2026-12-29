@@ -1,0 +1,11 @@
+deletions in sharpness families 61440
+K3^m 5 witness counts {1: 16, 2: 80, 4: 160, 8: 160, 16: 80} erased 288 inserted 160 gain -128
+K3^m 7 witness counts {1: 64, 2: 448, 4: 1344, 8: 2240, 16: 2240, 32: 1344, 64: 448} erased 1536 inserted 1344 gain -192
+K3^m 9 witness counts {1: 256, 2: 2304, 4: 9216, 8: 21504, 16: 32256, 32: 32256, 64: 21504, 128: 9216, 256: 2304} erased 7680 inserted 9216 gain 1536
+block15 old edges {1: 270} absent {6: 225, 2: 135, 3: 360}
+block15 new edges {2: 240, 1: 60} absent {5: 135, 7: 60, 3: 90, 6: 90, 4: 315}
+block15 changes 152 182
+even block 15 lower ratio integer part 4803839602528527
+even block 16 lower ratio integer part 281474976710655
+even block 17 lower ratio integer part 33909456017847986
+even block 18 lower ratio integer part 1024819115206034419

@@ -87,4 +87,3 @@ $$
 $$
 
 Finalmente, de existir una transversal de a lo sumo q puntos de las filas del árbol, se podría bajar en cada paso por el bloque que contiene un punto de esa transversal presente en la fila actual. Todos los puntos utilizados serían distintos, pues los bloques elegidos se evitan de ahí en adelante. Tras q pasos la fila de la hoja no admitiría ningún punto de la transversal. Esto prueba (2), también después de eliminar filas repetidas. Usar sólo bloques dentro de B no habría excluido transversales con puntos exteriores a B.
-
