@@ -1,0 +1,17 @@
+base 32 millionths 100891
+base 64 millionths 5351
+base 128 millionths 10
+base 256 millionths 1
+pivot 0 upper millionths 137507 142867
+pivot 33 upper millionths 81893 93943
+pivot 34 upper millionths 79206 96409
+pivot 35 upper millionths 68977 93406
+pivot 36 upper millionths 53238 88797
+pivot 37 upper millionths 48741 94055
+pivot 38 upper millionths 42103 99437
+pivot 39 upper millionths 40056 107926
+pivot 40 upper millionths 34934 115785
+pivot 41 upper millionths 34934 127164
+pivot 42 upper millionths 29812 136062
+terminal upper millionths 788964
+other upper millionths 2144257

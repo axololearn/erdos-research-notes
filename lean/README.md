@@ -14,6 +14,8 @@ For [pairs and triples on fifteen points](../notes/19/lean.md), Lean proves the 
 
 For [149](../notes/149/lean.md), the formal checks include a finite sum comparison for the colour budgets, the two-triangle contradiction given the local counts and estimates for the Hall argument. For [128](../notes/128/lean.md), they include bounds for the two layers, selection of a good edge from the counting inequalities, and estimates about the remaining vertices. The overall colouring, geometric and graph reductions and the rational interval programs are outside Lean.
 
+For [64](../notes/64/lean.md) the formal checks include graph and packing lemmas and local bounds. For [107](../notes/107/lean.md) they include the tree bound for a five-point cup. For [149](../notes/149/torneo.md) they include the tournament reduction and weight transfer in P149Tournament. The graph conclusions, the geometric and SAT reductions and the C++ enumeration have no complete formal proof here.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

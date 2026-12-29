@@ -1,9 +1,11 @@
+import Erdos.P107Cuts
 import Erdos.P128Double
 import Erdos.P128Edge
 import Erdos.P128Five
 import Erdos.P128Half
 import Erdos.P128Seven
 import Erdos.P149Three
+import Erdos.P149Tournament
 import Erdos.P149Weight
 import Erdos.P151Cap
 import Erdos.P151Lift
@@ -94,6 +96,7 @@ import Erdos.P600Sources
 import Erdos.P600Switch
 import Erdos.P600Transport
 import Erdos.P600Wedge
+import Erdos.P64
 import Erdos.P644
 import Erdos.P644Complete
 import Erdos.P644Hard
@@ -108,6 +111,14 @@ import Erdos.P644Query
 import Erdos.P644Reserve
 import Erdos.P644Residues
 import Erdos.P644Six
+import Erdos.P64Bridge
+import Erdos.P64Defects
+import Erdos.P64Packing
+import Erdos.P64Paths
+import Erdos.P64Peeling
+import Erdos.P64Rings
+import Erdos.P64Scales
+import Erdos.P64Terminals
 import Erdos.P761
 import Erdos.P761Alphabet
 import Erdos.P761Even

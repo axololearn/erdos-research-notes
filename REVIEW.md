@@ -300,3 +300,11 @@ The readings of the [triple argument](notes/review-19-ternas.md) and [matching t
 * For 128 see the [two-layer argument](notes/review-128-doble.md), [second reading](notes/review-128-doble-coord.md), [rational certificates](notes/review-128-certificado.md), [adjacent vertices and final improvement](notes/review-128-arista-grafos.md), [numerical margins and their interpretation](notes/review-128-arista.md), [characteristic five](notes/review-128-cinco.md), [characteristic seven](notes/review-128-siete.md) and [two-sided costs](notes/review-128-censo.md).
 
 These are adversarial readings by AI agents. Their scope and dependence on prior theorems are stated separately.
+
+## Additional reviews for 64, 107 and 149
+
+* For 64 the reviews cover [edge replacements](notes/review-64-enlaces.md), [hitting sets](notes/review-64-transversales.md), [intervals](notes/review-64-intervalos.md), [dependencies](notes/review-64-dependencias.md), [scales](notes/review-64-escalas.md), [the upper example](notes/review-64-triconexo.md), [terminals](notes/review-64-terminales.md), [bands](notes/review-64-bandas.md), [the corrected path estimate](notes/review-64-contactos.md), [pentagons](notes/review-64-pentagonos.md), [nine-cycles](notes/review-64-nueve.md) and [the first Lean files](notes/review-64-lean.md).
+* For 107 the [guide](notes/107/balance.md) links the separate readings, also see [the two-ear bound](notes/review-107-lado.md). The exponential searches require their own certificate checks.
+* For 149 see [tournaments and degree losses](notes/review-149-torneo.md), [overlapping pentagons](notes/review-149-pentagonos.md) and [another review of Hall in odd degree](notes/review-149-impar-hall.md).
+
+These are adversarial readings by AI agents. The cited external inputs are identified in the individual notes.

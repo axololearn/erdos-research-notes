@@ -1,0 +1,11 @@
+m 5 v 2 [4]
+m 5 v 3 [9, 9]
+m 5 v 4 [9, 14, 14]
+m 5 v 5 [4, 9, 14, 14]
+points 32 max convex 6 maximum coordinate digits 35
+m 6 v 2 [5]
+m 6 v 3 [14, 14]
+m 6 v 4 [19, 28, 28]
+m 6 v 5 [14, 28, 42, 42]
+m 6 v 6 [5, 14, 28, 42, 42]
+points 64 max convex 7 maximum coordinate digits 43

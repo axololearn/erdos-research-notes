@@ -2,6 +2,20 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 149 and bipartite supports
+
+In degree six we obtain [45 colours in the absence of triangles and pentagons](notes/149/torneo.md), including all bipartite graphs. The proof also allows pentagons when no two share two consecutive edges and the graph is triangle-free. A tournament reduction bounds both sides of a bipartite strong clique support by eleven. The [finite check](experiments/149/torneo.py) enumerates 96,897 tournament classes, checks coverage independently and evaluates 11,844,349 column multisets with their tournaments. Run §4 separately with a C++17 compiler. The degree-six question on unrestricted graphs stays open here.
+
+## Erdős 107 and convex polygons
+
+In the [weighted triangle problem](notes/107/triangulo.md) with corners of weight two and interior points of weight one, the maximum number of interior points avoiding a convex subset of weight at least seven is fourteen. The interior points can be in arbitrary general position. We use [the weighted obstruction model of Davis and Codex](https://itsdavis.com/solved-conjectures/results/erdos-szekeres-ordered-cluster-profiles/weighted-obstructions/). See also [bounds for extensions of cups](notes/107/perfil.md) and [necessary patterns for a counterexample](notes/107/lado.md). For all results, scope, proof checks and dependencies, see the [guide](notes/107/balance.md). Run [the SAT certificates](experiments/107/certificates.py) separately with CaDiCaL 3.0.1 and C++17. The [classical 32-point lower bound](notes/107/triangulo.md#4-catorce-interiores-y-ampliación-a-32-puntos) is an application. No counterexample to the Erdős–Szekeres conjecture is asserted.
+
+## Erdős 64 and cycle lengths
+
+* In a graph of order N with sufficiently large girth and $\sum_v(3-d(v))_+\le 2^{-211}N$, [edge-disjoint cycles of a common power-of-two length](notes/64/escalas.md) cover $\Omega(N/\log^* N)$ edges, with length $O((\log N)^4)$. This argument uses [Fangtang's high-girth work](https://hexagonmath.org/pdf/2612.07229v1). The order of coverage is [sharp even on 3-connected cubic graphs](notes/64/triconexo.md) for any fixed girth requirement and even for unrestricted common lengths.
+* Suppose a graph has no power-of-two cycle. Let X consist of the vertices outside triangles whose three vertices have degree three. Delete X and contract these triangles. Then [the size of X plus the maximum number of vertex-disjoint decagons in the contraction](notes/64/nueve.md) is at least a positive absolute fraction of the original order. This uses [a transfer via terminals](notes/64/terminales.md), [contact estimates](notes/64/contactos.md), [pentagons](notes/64/pentagonos.md) and the ring metric of [Martínez](https://erdosproblemaday.com/submission/8ggnwf). The decagon case remains an obstacle.
+* See [prior work](notes/64/frontera.md) and [formal scope](notes/64/lean.md). These partial results do not settle the minimum-degree-three question.
+
 ## Erdős 149 and strong edge colourings
 
 Write $k=\lfloor5d^2/4\rfloor$ for the version in the [catalogue](https://erdosproblemaday.com/problem/149), with d the maximum degree. We prove the following partial results.
