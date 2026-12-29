@@ -1,0 +1,3 @@
+Coeficientes de las dos ramas tras centrar: 19013/49500000 593/750000
+Aristas de las cuatro piezas: [12, 16, 24, 24]
+Grafos=150, pesos=172836, máxima pérdida final=2/3

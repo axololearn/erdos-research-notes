@@ -56,7 +56,11 @@ def main():
         '600/check_positions',
         '644/affine',
         '711/prueba_ternaria',
-        '711/saltos'
+        '711/saltos',
+        '600/check_growth',
+        '600/check_overload',
+        '644/helly',
+        '711/particion'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")
@@ -69,7 +73,7 @@ def main():
         print("  matched",len(out.splitlines()),"lines")
     print("All standard-library checks passed.",flush=True)
     if "--p8" in sys.argv:
-        for name in ("band77", "recheck_band77", "permutations77", "affine_bounds"):
+        for name in ("band77", "recheck_band77", "permutations77", "affine_bounds", "groups"):
             print("Checking 644 with", name, flush=True)
             subprocess.run([sys.executable, "-B", str(ROOT/"experiments"/"644"/(name+".py"))],
                            cwd=ROOT, check=True)
@@ -87,6 +91,12 @@ def main():
             path=Path(tmp)/"check9"
             subprocess.run([compiler,"-std=c++17","-O3",str(d/"check9.cpp"),"-o",str(path)],check=True)
             subprocess.run([str(path),str(cert)],check=True)
+            star=Path(tmp)/"laststar"
+            subprocess.run([compiler,"-std=c++17","-O3",str(d/"laststar.cpp"),"-o",str(star)],check=True)
+            trace=subprocess.check_output([str(star)], encoding="utf8")
+            if trace.splitlines()!=(d/"laststar.txt").read_text(encoding="utf8").splitlines():
+                raise SystemExit("Mismatch in the last-star enumeration")
+            print("Last-star enumeration matched",flush=True)
     else:
         print("The K9 proof has a separate C++ verifier. Run python3 check.py --k9 to include it.")
 

@@ -1,0 +1,7 @@
+duplicadas=0, aristas=6, borrados óptimos=1
+duplicadas=1, aristas=9, borrados óptimos=1
+duplicadas=2, aristas=12, borrados óptimos=9
+duplicadas=3, aristas=16, borrados óptimos=39
+duplicadas=4, aristas=21, borrados óptimos=32
+Polinomio del coste por bloque: [0, 0, 6, -4, 1]
+Dos duplicaciones y reparación por emparejamiento: t=2 a 100

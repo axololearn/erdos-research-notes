@@ -1,0 +1,4 @@
+4 [('P7', 15327), ('families', 32767), ('shrink', 31826)]
+5 [('P7', 6140), ('P7,b>=3,h=4', 11), ('families', 7579), ('shrink', 6893)]
+T=7, second branch with an empty pair, 169911 surviving rows
+12 [('P7', 1), ('P7,b>=3,h=2', 1), ('families', 1), ('shrink', 1)]

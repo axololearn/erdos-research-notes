@@ -113,3 +113,15 @@ Usando $D=(E/N)n^{-6\varepsilon}$ resulta (1) con pérdida adicional a lo sumo $
 ## Límite de la deducción
 
 El control de un encuentro aislado es fuerte cuando los primos son grandes respecto de los saltos. La familia del problema de Erdős podría repartir sus encuentros entre muchas parejas de posiciones. No se ha demostrado aquí que deban concentrarse en una de ellas.
+
+## Control finito posterior a la revisión
+
+El [ensayo](../../experiments/711/particion.py) comprueba los cambios de orientación, la congruencia que recupera una arista, el límite de una carga por copia y las identidades de los productos en recorridos de hasta tres aristas. Para provocar divisiones en grafos pequeños se usan el divisor mínimo cuatro y la fracción mínima un medio. El ensayo no verifica los umbrales asintóticos ni ejecuta la poda por grados. Con saltos positivos y máximo común divisor uno se obtuvieron las siguientes cantidades.
+
+| n | L | z | Aristas | Operaciones de partición | Cargas | Recorridos de tres aristas |
+|---|---|---|---|---|---|---|
+| 151 | 35 | 13 | 60 | 72 | 31 | 214 |
+| 401 | 99 | 17 | 329 | 80 | 30 | 17688 |
+| 1009 | 240 | 97 | 1524 | 24 | 9 | 452599 |
+
+    python3 -B experiments/711/particion.py

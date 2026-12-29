@@ -1,0 +1,8 @@
+2 graphs=2 ties=0 both=0
+3 graphs=4 ties=2 both=0
+4 graphs=16 ties=8 both=0
+5 graphs=84 ties=20 both=0
+6 graphs=936 ties=352 both=0
+7 graphs=16758 ties=9174 both=0
+8 graphs=602544 ties=273690 both=0
+witness k=3 rows 30 121 121 391 391 70 38 280 152

@@ -1,0 +1,8 @@
+# Revisión de la conservación del orden
+
+29 dic 2026 UTC. Lectura adversarial de [orden](711/orden.md) a partir del resultado del [paseo](711/paseo.md). No hallé fallo en el enunciado.
+
+1. El núcleo de dos pasos entre primos tiene entrada $P(p,q)=L^{-1}\sum_{x\in P_p\cap P_q}1/D(x)$, donde $P_p$ denota su progresión. Es simétrico y estocástico, incluida la posibilidad de retorno. La ley de q es uniforme y las de p y r condicionadas a q son independientes con esa misma fila de P. Para $z_q=\sum_{p:(p,q)\in C}P(q,p)$ la desigualdad es $({\mathbb E}z_q)^2\le{\mathbb E}z_q^2$ por simetría de C.
+2. Para $A=\{0,4\}$ el exponente del paseo es seis. La masa en $C^2$ dentro del evento bueno es a lo sumo $M^2 L^{-\eta}L^{-6+o(1)}=o(1)$. Fuera de él sólo se añade $o(1)$. La cota es uniforme sobre la relación fija, pero esto no permite elegir la relación después de ver el paseo.
+3. Una composición de dos tramos cambia h a lo sumo en $4L^\theta$. Hay a lo sumo $8L^\theta+1$ valores enteros y dos puntos por valor en cada fibra, incluso si la fibra es impar. El rango de $\eta$ absorbe las constantes de la cota. Si las fibras coinciden y los recortes son distintos sigue valiendo la variación desde ambos extremos. Invertir el orden intercambia esos extremos y no cambia el mínimo.
+4. Para la aplicación final, una correspondencia que preserve todas las razones se determina fijando dos puntos e imponiendo la razón relativa a esos dos en cada tercer punto. Se obtiene una restricción afín de pendiente no nula. Las listas retienen al menos $L^\delta-L^\theta$ puntos, por lo que eventualmente hay ternas. La uniformidad en R significa que se puede fijar una sucesión arbitraria de módulos antes del paseo. No se obtiene simultaneidad al escoger R según los cinco vértices.

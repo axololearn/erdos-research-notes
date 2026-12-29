@@ -15,3 +15,9 @@ Al jugar primero con una arista arbitraria se simula el segundo jugador con una 
 ## Objeción al último párrafo
 
 La frase «No basta que un resultado concreto admita ambas biparticiones para garantizar estrategias de los dos colores» seguida del ejemplo del ciclo de cinco no queda demostrada por él. Ese resultado concreto no admite ninguna de las biparticiones. Sí se prueba que el empate ordinario no garantiza los testigos, pues el complemento del ciclo vuelve a ser un ciclo impar. Recomiendo limitar la conclusión final a esto o indicar que no se ha demostrado la recíproca estratégica. La objeción no afecta al teorema.
+
+## Añadido sobre el rango de desempate
+
+La objeción al ciclo de cinco se ha atendido. Revisé el nuevo apartado para $m\le3k$. No encuentro fallo. Si el emparejamiento cubre S, el complemento tiene al menos k y a lo sumo k vértices, así que el emparejamiento es perfecto. En el otro caso, al sustituir $P\cap N(T)$ por $T\setminus P$ se conserva la independencia, ya que todo vecino de T está fuera de S. Si faltara al menos un punto de T, la cuenta de los vecinos de $P\cap T$ usaría un subconjunto propio de T y daría la contradicción indicada. El conjunto J puede ser vacío si el exterior tiene independencia menor que k. La restricción $k\ge3$ asegura que una unión de dos cliques rojas basta.
+
+El argumento se extiende a $m\le5k-6$. Mientras queden más de $2k$ vértices fuera de R, retirar una arista roja entera para agregarla a la primera clase. Existe porque el número de independencia del grafo rojo es k. Son a lo sumo $k-3$ retiradas, y se termina aplicando la construcción de J a los a lo sumo $2k$ vértices restantes. La primera clase es unión de a lo sumo $1+(k-3)+1=k-1$ cliques rojas. El complemento no contiene una azul de tamaño k. La misma prueba funciona intercambiando colores.

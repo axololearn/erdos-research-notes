@@ -106,3 +106,23 @@ The proof for 600 distinguishes optimizing inside a given graph from optimizing 
 * **778** · [Report 11](notes/review-778-11.md) · [Report 12](notes/review-778-12.md)
 
 For 600 the rounding and spectral estimates were strengthened after the first report. The argument for proportional intervals uses the version in the note on signs. For 644, reports 18 and 19 include a check of the stronger constants after revision. The parity proof and its corollary are written out without a solver assumption. The finite tests for 711 do not imply an asymptotic bound. For 778 the bipartition test is only necessary and the example on an odd cycle illustrates a limitation of ordinary ties.
+
+
+## Extensions to additional classes
+
+* **600** · [Report 22](notes/review-600-22.md) · [Report 23](notes/review-600-23.md) · [Report 24](notes/review-600-24.md) · [Report 25](notes/review-600-25.md) · [Report 26](notes/review-600-26.md)
+* **644** · [Report 20](notes/review-644-20.md) · [Report 21](notes/review-644-21.md) · [Report 22](notes/review-644-22.md) · [Report 23](notes/review-644-23.md)
+* **711** · [Report 22](notes/review-711-22.md)
+* **778** · [Report 13](notes/review-778-13.md)
+
+The alternative in 600 is stated quantitatively. Additional suggestions in review reports are separate unless proved in the corresponding notes. In 644 the proof of the exact bound now gives the fractional matching argument needed for the residue-one case, using the suggestion from report 23. The improvements concerning 711 and 778 leave the general starting positions and exceptional board orders unresolved.
+
+
+## Adaptive selection, stability and local games
+
+* **600** · [Report 27](notes/review-600-27.md) · [Report 28](notes/review-600-28.md) · [Report 29](notes/review-600-29.md) · [Report 30](notes/review-600-30.md)
+* **644** · [Report 24](notes/review-644-24.md) · [Report 25](notes/review-644-25.md) · [Report 26](notes/review-644-26.md) · [Report 27](notes/review-644-27.md) · [Report 28](notes/review-644-28.md) · [Report 29](notes/review-644-29.md)
+* **711** · [Report 23](notes/review-711-23.md) · [Report 24](notes/review-711-24.md) · [Report 25](notes/review-711-25.md) · [Report 26](notes/review-711-26.md) · [Report 27](notes/review-711-27.md) · [Report 28](notes/review-711-28.md) · [Report 29](notes/review-711-29.md)
+* **778** · [Report 14](notes/review-778-14.md) · [Report 15](notes/review-778-15.md) · [Report 16](notes/review-778-16.md)
+
+For 644, the reviewers of the first argument proposed entropy and later checked the calculation. A separate agent reviewed the improved selection argument with its dependencies in report 28. The numerical checks in report 29 have a narrower scope. For 711 the integer hypothesis in the projection step and the common window in the energy argument are explicit. For 778 report 15 checks the search independently. None of these internal AI reviews replaces outside verification.

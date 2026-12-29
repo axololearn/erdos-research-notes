@@ -46,6 +46,14 @@ The [regular examples](notes/600/doble-regularidad.md) show that having the same
 
 For each fixed ratio $1<R<2$, there are infinitely many intervals of orders with endpoint ratio R on which $F_3(j)-F_2(j)\ge c_R F_2(j)/\log j$ holds throughout. In the [precise statement](notes/600/intervalos.md), the sum of the reciprocals of their integer centers up to N grows at least as a positive constant times $\log\log N$. The argument combines a [spectral estimate](notes/600/espectro.md) with [rounding by signs](notes/600/signos.md). The [endpoint result](notes/600/frontera.md) reaches $[x,2x]$ with a smaller gain, for example $F_2(j)/(\log j)^{1+\epsilon}$ with any fixed $\epsilon>0$. The proof leaves open whether the difference tends to infinity along all orders. For the earlier window result see [Alcántara](https://erdosproblemaday.com/submission/grz42y).
 
+### Higher triangle counts
+
+For each fixed $r\ge2$ and $\epsilon>0$, the [moving minima theorem](notes/600/moviles.md) gives a set of centers whose reciprocals have divergent sum. On the whole window of radius $n/(\log n)^{1+\epsilon}$ about each such center n, the gap at order j is at least $F_r(j)/(\log j)^{2+\epsilon}$. For at least one index in each block $[r,2r-2]$, the [block estimate](notes/600/bloques.md) reaches exponent one for the radius and the relative gain, with constants depending on the block. See also [how two families of centers are linked](notes/600/alternativa.md). The [examples for duplication](notes/600/sobrecarga.md) explain a quadratic loss in that method. The [numerical profiles](notes/600/perfiles.md) show a limitation of the comparisons alone. Their entries are abstract functions and do not assert existence of extremal graphs.
+
+### Witnesses and stability
+
+If $F_{r+1}(n)-F_r(n)$ stays bounded along a subsequence for a fixed r, then in each neighborhood of any optimum for $F_r(n)$, strictly more than half of the pairs must have at least $r+2$ common neighbors, with a uniform positive margin for all sufficiently large orders along that subsequence. See the [proof](notes/600/mitad.md), the [underlying restrictions](notes/600/testigos.md) and [sunflower argument](notes/600/petalos.md). A separate [second-order cost calculation](notes/600/coste.md) concerns one duplication scheme.
+
 ## 644 · An upper bound for eight sets
 
 Suppose every eight distinct sets in a family of $k$-sets admit a transversal of at most two points. We show that the whole family has a transversal of at most
@@ -75,6 +83,20 @@ Let $x_v$ be arbitrary binary vectors attached to n points. Include every k-subs
 
 We construct all seven witnesses together. The proof uses a [lemma on independent pair differences](notes/644/paridad.md), a packing of three disjoint bases and a choice of representatives of prescribed weight modulo four. Earlier [work by Plasma](https://erdosproblems.ai/wiki/research/erdos_644/coding_refinement) ruled out one sufficient distance condition for counterexamples. The new theorem uses the entire affine layer. It does not cover arbitrary subfamilies. See [finite tests](experiments/644/affine.py) and [additional arithmetic checks](experiments/644/affine_bounds.py), the latter run with the optional Z3 tests.
 
+### Arbitrary predicates and dense sections
+
+The [predicate theorem](notes/644/predicados.md) permits any set of allowed binary sums when $3k\ge20r+22$, with r as defined above. It also gives the three-quarter bound with the same rounding when $n\le177k/100$ and there are at most $2^{k/500}$ permitted sums.
+
+For a separate class the [exact result](notes/644/exacto.md) gives the maximum for every $k\ge9$. Distinguish up to $\lfloor3k/4\rfloor$ points. For each realized intersection with those points, assume more than six sevenths of all completions to size k are present. Writing $k=4u+s$ for $0\le s\le3$, the maximum is respectively $3u,3u+2,3u+2,3u+3$. A complete family attains the maximum. The proof uses [three selected traces](notes/644/trazas.md). The [optional arithmetic checks](experiments/644/groups.py) cover inequalities in both arguments.
+
+### Seven sets and the Helly number
+
+If every empty intersection has a witness of size at most h, then for fixed $h\ge2$ the [adaptive selection argument](notes/644/contraccion.md) gives
+$$
+ \tau=O_h\left(k\left(\frac{\log\log k}{\log k}\right)^{1/(h-1)}\right)
+$$
+with the original local requirement on seven sets. It still gives $o(k)$ whenever $h=o(\log\log k)$. The proof uses [an entropy increment and a reduction to large traces](notes/644/entropia.md). This answers a subsidiary question about $h=3$ in the [Plasma notes](https://erdosproblems.ai/wiki/research/erdos_644/helly_and_chromatic_reduction). A [weaker proof using Euclidean norm](notes/644/helly.md) and a [finite check](experiments/644/helly.py) are included. The example of all k-subsets on a suitable ground has Helly number at least $k+1$. The bound therefore does not decide either question in the unrestricted problem.
+
 ## 711 · A restriction on short unions of progressions
 
 The [exact hypotheses](notes/711/extremos.md) involve M prime steps of comparable size, progressions of length L in one short interval and a union of cardinality at most M. When $M=n^{1+o(1)}$ and $L=n^{1/3+o(1)}$, certain three-edge paths in the incidence graph must then have at least $M^{2-o(1)}$ distinct endpoint pairs. This is the largest possible exponent, conditional on the assumed configurations. A [weighted statement](notes/711/distribucion.md) rules out concentrating positive probability on a set smaller by any fixed power of n under the specified sampling rule. The arguments use a [joint moment over multiplicative characters](notes/711/cocientes.md). See the [first counting estimate](notes/711/colas.md), [intermediate divisors](notes/711/divisores.md) and [background](notes/711/fuentes.md). This does not lower the known exponent for arbitrary intervals.
@@ -84,6 +106,12 @@ For [quadratic starts in a dense band](notes/711/cuadraticos.md) we prove the up
 Other restrictions concern [sparse steps](notes/711/dispersion.md), [starts of bounded oscillation](notes/711/oscilacion.md) and [reversing binary digits](notes/711/invertidas.md). A [construction for geometrically spaced layers](notes/711/simbolos.md) explains why that subcollection alone can be too small for Hall's condition. With [recoverable coordinate observations](notes/711/coordenadas.md), bounded multiplicity r and disjoint layers, the upper bound is $(\log L)^2\le(\log r+o(1))\log M$. The note gives examples approaching the leading constant for $r=2$.
 
 For two distinct positions, a [bound using paths of length d](notes/711/particion.md) counts equations $tp-uq=z$ for comparable distinct prime steps and nonzero integer coefficients of absolute value at most L. The [common neighbor bound](notes/711/vecinos.md) deals with length two. The [digit chain](notes/711/bloques.md), [residue entropy](notes/711/prefijos.md) and [transition](notes/711/transiciones.md) arguments require extra structure on the starting terms. A [finite example](notes/711/ternaria.md) gives $F(761)\ge1596$. The [independent check](experiments/711/prueba_ternaria.py) finds 46 primes but only 45 eligible positions in an interval of 1595 integers.
+
+The [entropy profile of a walk](notes/711/paseo.md) describes positions and steps sampled along a bounded walk in a hypothetical near-critical configuration. It also treats independent prime moduli. The walk need not return to its start.
+
+### Repeated residues and mixed energy
+
+[Mixed energy](notes/711/mixta.md) bounds the number of triples satisfying a fixed integer linear equation with all three coefficients nonzero. One position has degree at least D and the other two may be arbitrary. When the last two coefficients are units modulo every step, the bound is $2M^2/D$, where M is the number of prime steps and also bounds the union size. This strengthens the [earlier energy argument](notes/711/energia.md). See also [the order of visits](notes/711/orden.md), [projections with three coordinates](notes/711/tres-dimensiones.md), [synchronization](notes/711/sincronia.md) and [list prediction](notes/711/listas.md). These results do not handle all starting residues at the scale needed in the question.
 
 ## 778 · A simultaneous strategy for a set of orders of density one
 
@@ -104,6 +132,12 @@ For sufficiently large n with the distance from $f(n)$ to the nearest integer at
 The [refined strategy](notes/778/cascada.md) reduces the upper bound on the number of exceptional orders up to N to $O(N\log\log N/\log N)$. It organizes the sets of endangered red cliques by their overlapping edges, [building on a first refinement](notes/778/bosque.md). With a fixed positive margin in the lower threshold, Bob can also ensure that any set of edges meeting all his final blue k-cliques has size $\Omega(n^2/(\log n)^2)$. The [robustness proof](notes/778/transversal.md) allows that set to be chosen after the game. An earlier [restricted-list estimate](notes/778/listas.md) selects the list in advance.
 
 A [necessary condition for a first-player win](notes/778/biparticion.md) uses a bipartition of the remaining board. The [obstruction to paired transfers](notes/778/transferencias.md) concerns a particular strategy class.
+
+An [obstruction involving the outer vertices](notes/778/exterior.md) concerns transfers that try to deduce a win solely from strict advantage inside a designated board. It allows play outside that board to depend on the history.
+
+### Completing a free star
+
+[Removing edges at one vertex](notes/778/radios.md) gives necessary conditions on any counterexample. For [a completely free star over a fixed colored board](notes/778/ultima.md), both colors can have a strict win when moving first. The minimum size of the fixed board is nine by finite enumeration. The [four-clique argument](notes/778/doble-estrella.md) gives a lower bound of $4k-6$ for equal prior clique numbers k and a classification at equality in the count of maximum cliques. The option for the nine-vertex board also runs the [star enumeration](experiments/778/laststar.cpp) and checks the recorded output.
 
 ### Degree game
 
