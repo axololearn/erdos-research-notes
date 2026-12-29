@@ -23,3 +23,7 @@ El [módulo P19Hall](../../lean/Erdos/P19Hall.lean) demuestra esta versión con 
 * [P19Equal](../../lean/Erdos/P19Equal.lean) prueba que, bajo los supuestos de acuerdo en cada grupo de más de la mitad y recubrimiento, los conjuntos de colores o de filas son idénticos, y formaliza las contradicciones con un color adicional.
 
 Quedan en el texto las identificaciones de los datos geométricos con las hipótesis de los lemas, la realización de los cambios de color fuera de q, la doble cuenta que reparte los grupos entre columnas y la deducción del acuerdo local y los testigos de contradicción en los dos casos extremos. Los ensayos de precoloraciones finitas de la [revisión](../review-19-extension.md) son independientes de Lean.
+
+## Parejas y ternas
+
+[P19Triples](../../lean/Erdos/P19Triples.lean) verifica el paso de los presupuestos de emparejamientos y clases solas o dobles a los quince colores, el cálculo del caso con 31 ternas y las cotas numéricas de listas y estrellas. [P19Polynomial](../../lean/Erdos/P19Polynomial.lean) demuestra que el producto de determinantes de Vandermonde de un sistema de incidencias arbitrario es homogéneo. De un solo coeficiente no nulo con exponentes inferiores a los tamaños de las listas deduce una asignación en las listas, inyectiva en cada vértice. Las listas se codifican por enteros. Esta prueba formal usa el Nullstellensatz combinatorio de Mathlib. Las enumeraciones, la expansión por signos, los certificados de coeficientes y las reducciones de grafos siguen fuera de Lean.

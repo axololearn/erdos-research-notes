@@ -1,0 +1,5 @@
+6 64 1576
+13 13226 searches without extension
+9 137 14212
+17 2552 searches without extension
+all 36 sizes at most 15

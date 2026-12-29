@@ -10,6 +10,8 @@ For [19](../notes/19/lean.md), Lean checks the two rectangles and simultaneous r
 
 The [new palette lemma for 19](../notes/19/paleta.md) includes a proof of bipartite edge colouring from Hall's theorem. For [761](../notes/761/lean.md) the verified statements include the discrete adjacency test and an induced forest criterion. For [835](../notes/835/lean.md) they include the numerical contradiction from the normalized local counts and mixed-core assumptions. The individual notes specify the remaining written arguments.
 
+For [pairs and triples on fifteen points](../notes/19/lean.md), Lean proves the implication from a nonzero coefficient of an incidence polynomial to a proper list colouring, and verifies several inequalities behind the colour budgets. The finite enumerations, the combinatorial reductions and the overall EFL statements have not been formally verified.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

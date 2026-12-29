@@ -289,3 +289,7 @@ Two AI agents separately checked the argument. One focused on [simultaneous exch
 * On 19 see the readings of the [first branch](notes/review-19-sin-repeticion.md) and [palette extension](notes/review-19-paleta.md).
 
 These are AI checks of written arguments and their scope. The references record where the results rely on prior work. No human review or priority guarantee is claimed.
+
+## Erdős 19 on fifteen points
+
+The readings of the [triple argument](notes/review-19-ternas.md) and [matching table](notes/review-19-emparejamiento.md) cover the reductions used by the Python enumeration. The checks of the [list argument](notes/review-19-pares.md) and [coefficients](notes/review-19-pares-coef.md) include separate counts and small independent expansions. Two readings cover the [dense case](notes/review-19-densa.md) and [its colour requests](notes/review-19-treinta.md). These checks were done by AI agents. The finite graph generators and coefficient computations run separately from Lean.

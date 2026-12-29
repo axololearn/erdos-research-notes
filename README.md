@@ -2,6 +2,17 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 19 on fifteen points with pairs and triples
+
+Consider a finite linear space on fifteen points, all of whose lines have size two or three. We prove that its lines can be properly coloured using fifteen colours under **either** of the following assumptions.
+
+* There are [at least thirty triples](notes/19/treinta.md).
+* Each point belongs to [at least five triples](notes/19/pares.md).
+
+Both results use a [colouring lemma for partial triple systems](notes/19/ternas.md). In the second case **every** proper colouring of the triples from the palette extends. In the first case we may have to choose some colours in advance to enlarge particular lists for pairs. The proofs use finite computations with nauty 2.8.9 and signed integer coefficients. The reproduction commands and expected counts are in the linked notes.
+
+The [comparison with previous work](notes/19/frontera.md) includes [Iglesias García on fifteen points](https://hexagonmath.org/2612.06249v2) and [Varadarajan on smaller orders and long lines](https://doi.org/10.5281/zenodo.24989186). We also give a [table and proof for the maximum number of triples with matching number two](notes/19/emparejamiento.md), comparing the small orders and the known large-order formula. These are partial results. Other cases on fifteen points and the [full question](https://erdosproblemaday.com/problem/19) remain outside the proof.
+
 ## Erdős 761 and orientations of iterated Mycielski graphs
 
 Starting with one edge, perform t generalized Mycielski steps with arbitrary positive heights. Our [lower bound](notes/761/esfera.md) gives an orientation requiring at least

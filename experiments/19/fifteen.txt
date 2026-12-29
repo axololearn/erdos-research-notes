@@ -1,0 +1,28 @@
+arms 14
+relative supports 79
+no 16 triples with maximum degree 6 and no three disjoint
+witness 6 2
+0 1 1
+2 0 searches without extension
+witness 7 5
+1 1 1
+5 1 searches without extension
+witness 8 8
+2 2 2
+8 2 searches without extension
+witness 9 9
+3 6 16
+9 10 searches without extension
+witness 10 11
+4 35 142
+11 270 searches without extension
+witness 11 13
+5 47 566
+13 2660 searches without extension
+witness 12 13
+6 64 1576
+13 13226 searches without extension
+witness 13 14
+7 84 3592
+14 36998 searches without extension
+witness 14 15

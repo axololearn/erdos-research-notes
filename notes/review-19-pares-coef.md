@@ -1,0 +1,21 @@
+# Lectura adversarial del verificador de coeficientes
+
+29 de diciembre de 2026 UTC. Revisé [pares](19/pares.md), en especial §§2–3, y [pairs.cpp](../experiments/19/pairs.cpp). No hallé una aceptación inválida en el cálculo de coeficientes. Esta revisión no reproduce el censo total de nauty ni el teorema externo de semiaristas.
+
+## Orden de incidencia y polinomio
+
+Tomé en cada vértice las aristas en el orden de sus ranuras j y el factor $\prod_{j<l}(x_l-x_j)$. Su expansión por determinante asigna a cada ranura un rango en la permutación de 0 a $d-1$ y el signo por inversiones. prepare produce esas cantidades con next_permutation. ranks es la máscara exacta de cada rango y upto la unión de las máscaras de rangos menores o iguales al índice. Hay como máximo 24 opciones. join crea dos registros opuestos con índices de ranura calculados antes de incrementar ambos tamaños, y un identificador de arista común. La simplicidad de G incluso si D y H comparten pareja es esencial para que un vecino pendiente reciba una sola restricción desde el vértice elegido. La subdivisión la garantiza.
+
+El grado cuatro en H y los vértices subdivisores de grado dos dan las cotas 4 y 3 sobre exponentes. La suma de los exponentes elegidos equivale automáticamente al grado del producto. En interpolación el coeficiente se extrae aunque haya otros monomios que excedan los grados en algunas variables, pues en al menos una se quedan por debajo del valor objetivo. Las etiquetas enteras se pueden asignar inyectivamente después de restringir a listas finitas.
+
+## Recorrido
+
+Al entrar en collect, las máscaras de los vértices pendientes contienen las permutaciones compatibles con todos sus vecinos ya procesados. Los vecinos se actualizan mediante intersección de la máscara guardada al comienzo y la de rango permitido o exigido. Cada opción del vértice i se prueba con el mismo dominio previo de sus vecinos. Al terminar la exploración completa se restaura todo. Si la generación acepta un testigo, used contiene una selección completa y la siguiente fase reinicia todas las máscaras. Si se agota el presupuesto, propagar el cero sin restaurar las máscaras no permite certificar nada, porque step queda mayor que 20000 y antes del siguiente intento se reinicia opts. El cálculo de expo usa exactamente un extremo por arista y comprueba los límites. El modo de verificación recorre sin azar todas las opciones compatibles y suma con signo módulo $2^{64}$. El residuo no nulo implica coeficiente entero no nulo, aunque el inverso no sería automático. Ninguna ruta usa un índice de desplazamiento mayor que 23 para opciones ni mayor que 14 para vértices. Las 30 entradas de expo bastan pues el grado máximo es cuatro sobre quince vértices.
+
+En factor, que se use done para vértices ya retirados no afecta los vecinos porque sólo se interroga dentro de R. Un éxito efectivamente corresponde a dos incidencias por vértice. En complete se eligen los vecinos posteriores en orden creciente, sin saltarse un vértice mientras tenga demanda. Si ésta no se puede completar no hay llamada a process. El descarte por ciclo en un bosque parcial es hereditario. El tratamiento de aristas repetidas entre los dos grafos no pierde las posibilidades paralelas permitidas antes de subdividir D.
+
+## Método alternativo para cinco vértices de grado cuatro
+
+Añadí [check-coeff.py](../experiments/19/check-coeff.py). Se ejecuta desde la raíz con `python3 experiments/19/check-coeff.py work/nauty2_8_9/geng`. Instrumenta una copia temporal del C++ para imprimir los órdenes locales, exponentes y residuos de los once casos aceptados con $a=5$. El control recompila con detector de comportamiento indefinido. Para cada caso revisa la doble incidencia y los límites de las listas, y **multiplica directamente los factores lineales** de los Vandermonde con un diccionario de monomios y enteros exactos de Python. Se omiten únicamente exponentes por encima de la meta, que ya no pueden volver a disminuir. No usa las tablas de permutaciones ni la recursión del C++ para el cálculo alternativo.
+
+Obtuve, en orden, $-1,-1,1,1,1,1,1,-1,-1,2,2$. Los once coinciden al reducir los enteros módulo $2^{64}$. Este control comprueba la evaluación en ese tamaño, sin certificar por sí solo la generación de todos los grafos ni los tamaños restantes.

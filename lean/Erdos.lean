@@ -60,7 +60,9 @@ import Erdos.P19Equal
 import Erdos.P19Hall
 import Erdos.P19Konig
 import Erdos.P19Palette
+import Erdos.P19Polynomial
 import Erdos.P19Swap
+import Erdos.P19Triples
 import Erdos.P295
 import Erdos.P295Excess
 import Erdos.P295Packing
