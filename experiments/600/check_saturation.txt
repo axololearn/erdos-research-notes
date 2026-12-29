@@ -1,0 +1,2 @@
+n, edges, uncovered without common neighbor, independent sets: 585 4800 104300 858
+lift n, edges, degree, min and max over nonedges: 729 36450 [100] 5 50

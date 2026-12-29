@@ -1,15 +1,119 @@
-# Partial results on four Erdős problems
+# Partial results on eight Erdős problems
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
-For problem 153 we give a universal numerical bound. Other results cover special cases or give necessary or sufficient conditions. **The general questions remain open in this work.** The proofs, review reports and corrections are in Spanish. The verifiers use Python's standard library. Optional searches use C++17 or C++20 and, for problem 195, Z3.
+For problem 644 the [parity result](notes/644/rango-afin.md) gives the three-quarter coefficient for seven sets in two classes of affine families. We also prove a [bound of $\lfloor 77k/100\rfloor+7$ for eight sets](notes/644/limite77.md). For problem 778(i) our [simultaneous strategy](notes/778/densidad.md) gives Bob a win for a set of board sizes of natural density one. The [sharper estimate](notes/778/cascada.md) leaves $O(N\log\log N/\log N)$ possible exceptions up to $N$. The [ratio theorem](notes/600/dobles.md) gives $F_3(n)\le(23/12) F_2(n)$ for $n\ge3000$. The [triangle extraction theorem](notes/600/extraccion.md) determines the worst-case order of a deletion cost related to problem 600. For 153 we prove a [universal lower bound of 30.672](notes/153/extremos.md). **None of these results settles the full corresponding Erdős problem.**
+
+The proofs and adversarial reports are in Spanish. See [review history](REVIEW.md) and [reproduction and provenance](#reproduction-and-provenance). The default Python checks use only the standard library. The proof for eight sets requires the Python package z3-solver. The nine-vertex game certificate uses a C++17 compiler. To run every check from the repository root with Python 3.10 or newer, use a virtual environment and the following commands.
+
+~~~sh
+python3 -m pip install z3-solver
+python3 check.py --k9 --p8
+~~~
 
 | Problem | Main argument | Checks |
 | --- | --- | --- |
+| [600. Triangles per edge](https://erdosproblemaday.com/problem/600) | [A strict improvement on the ratio 2](notes/600/dobles.md) and [sharp order of the edge deletion cost](notes/600/extraccion.md) | [Distance and incidence checks](experiments/600/check_extraction.py) |
+| [644. Local and global transversals](https://erdosproblemaday.com/problem/644) | [Parity layers for seven](notes/644/rango-afin.md), [upper bound for eight sets](notes/644/limite77.md) and [convergence for block families](notes/644/amplificacion.md) | [Verifier](experiments/644/band77.py), [data](experiments/644/band77_masks.json) and [independent check](experiments/644/recheck_band77.py) |
+| [711. Distinct multiples](https://erdosproblemaday.com/problem/711) | [A fixed-pair bound](notes/711/particion.md) and [endpoint pairs near the critical exponent](notes/711/extremos.md) | [Counting](experiments/711/extremos.py) and [factorization](experiments/711/cocientes.py) |
+| [778. Clique game](https://erdosproblemaday.com/problem/778) | [Density one](notes/778/densidad.md) and [nine vertices](notes/778/nueve.md) | [Potential identities](experiments/778/potential.py), [C++ verifier](experiments/778/check9.cpp) and [certificate](experiments/778/certificate9.txt) |
 | [153. Squared gaps in a Sidon sumset](https://erdosproblemaday.com/problem/153) | [A universal lower bound of 30.672](notes/153/extremos.md) | [Endpoint certificate](experiments/153/extremos/check.py) and [additional calculation](notes/review-153-18.md) |
 | [195. Progressions in a permutation of the integers](https://erdosproblemaday.com/problem/195) | [Large inversions on each ray](notes/195/semirrecta.md) and [opposite binary orders](notes/195/masa.md) | [Resolution certificate checker](experiments/195/check_chains.py) |
 | [734. Repetition of block sizes](https://erdosproblemaday.com/problem/734) | [Approximate designs for every large order](notes/734/tolerancia.md) | [Incidence counts](experiments/734/dos_plantillas.py) |
 | [864. At most one repeated sum](https://erdosproblemaday.com/problem/864) | [Exponential fibres in integer intervals](notes/864/asimetria.md) | [Finite groups](experiments/864/fibras.py) and [integer lifts](experiments/864/acarreos.py) |
+
+## 600 · The worst-case cost of lowering the triangle cap
+
+Suppose that every edge of a graph lies in at least one and at most $r$ triangles. For $1\le j<r$ consider the smallest fraction of edges that must be deleted to leave a subgraph with between one and $r-j$ triangles on every remaining edge. Maximizing this loss over graphs gives order
+$$
+                  \Theta\!\left(\frac{j+\log r}{r}\right)
+$$
+with absolute constants. For every $r\ge2$, one example on $6r$ vertices with at least $3r^2$ edges witnesses the lower bound simultaneously for all j, even if the lower triangle requirement is dropped from the output. The [proof](notes/600/extraccion.md) uses a prescribed distance between binary words and a construction with shared witnesses. The one-step upper bound and a previous claim of a lower bound are due to [Juanfran Alcántara](https://erdosproblemaday.com/submission/grz42y). Our lower bound is proved independently of that claim. See the [first review](notes/review-600-3.md) and the [compact examples](notes/review-600-4.md).
+
+The original question compares two maxima at fixed r. Nothing requires the smaller maximum to be attained inside an example for the larger cap. A second line of work gives [saturated dense graphs](notes/600/saturacion.md) and [a larger common-neighbor requirement](notes/600/plantilla.md) that obstruct another approach based on adding edges.
+
+For $\log r=o(j)$ and $j=o(r)$ a [second construction](notes/600/conectores.md) gives the leading constant $3/2$ multiplying $j/r$. If the output graph may have edges outside all triangles, the leading constant drops to $1/2$. In that variant, the [book size reduction](notes/600/libros.md) relates the full range of proportional changes to an extremal density.
+
+For the original question of a divergent gap at fixed triangle bound, we obtain a [sufficient condition on the number of edges in a single triangle](notes/600/vecindades.md). Some [nearly regular graphs](notes/600/esfera.md) resist adding an edge or copying a neighborhood. We show how to [replace a neighborhood without copying one](notes/600/sustitucion.md) to improve these examples. The unrestricted gap is still unknown.
+
+### Comparing different extremal graphs
+
+Let $F_j(n)$ be the maximum number of edges on n vertices when each edge lies in one to $j-1$ triangles. An [extraction from a fixed graph](notes/600/cociente.md) always retains at least half the edges when moving from $j=3$ to $j=2$. This fraction is sharp. By changing the vertex multiplicities while keeping the same order, the [refinement](notes/600/dobles.md) proves $F_3(n)/F_2(n)\le23/12$ for $n\ge3000$. The question of convergence to one is open. See the [finite checks](experiments/600/check_ratio.py).
+
+The [regular examples](notes/600/doble-regularidad.md) show that having the same degree at every vertex and the same number of triangles on every edge still allows substantial losses under deletion. In the one-triangle case, our [regularization](notes/600/regularizacion.md) and [degree theorem](notes/600/grados.md) produce every regular degree $2D$ with $1\le D\le cF_2(n)/n$ and $3\mid nD$ for all sufficiently large n, with an absolute constant $c>0$.
+
+### Uniform gains over entire intervals
+
+For each fixed ratio $1<R<2$, there are infinitely many intervals of orders with endpoint ratio R on which $F_3(j)-F_2(j)\ge c_R F_2(j)/\log j$ holds throughout. In the [precise statement](notes/600/intervalos.md), the sum of the reciprocals of their integer centers up to N grows at least as a positive constant times $\log\log N$. The argument combines a [spectral estimate](notes/600/espectro.md) with [rounding by signs](notes/600/signos.md). The [endpoint result](notes/600/frontera.md) reaches $[x,2x]$ with a smaller gain, for example $F_2(j)/(\log j)^{1+\epsilon}$ with any fixed $\epsilon>0$. The proof leaves open whether the difference tends to infinity along all orders. For the earlier window result see [Alcántara](https://erdosproblemaday.com/submission/grz42y).
+
+## 644 · An upper bound for eight sets
+
+Suppose every eight distinct sets in a family of $k$-sets admit a transversal of at most two points. We show that the whole family has a transversal of at most
+$$
+               \left\lfloor\frac{77k}{100}\right\rfloor+7
+$$
+points. The improvement over the coefficient $7/9$ in [López Sanz's note](https://erdosproblemaday.com/submission/sbvvhc) is $7/900$. We do not claim a solution for seven or prove that the normalized maximum converges for eight.
+
+The [proof](notes/644/limite77.md) eliminates six intervals of pair intersection sizes. In one interval we select a third set by spending different amounts of the available budget on the two sides of a pair. Some tests choose a fourth set before allocating the remaining exclusions. The [certificate](experiments/644/band77_masks.json) consists of 26 fixed regions and 24 uses of adaptive tests. The [main program](experiments/644/band77.py) checks fractional assignments at 291 vertices counted with multiplicity and tests all 101 relevant directions in the four remaining coordinates. The [second program](experiments/644/recheck_band77.py) and the [permutation test](experiments/644/permutations77.py) use different encodings. All three rely on Z3 for exact linear arithmetic. They are not proof-assistant formalizations.
+
+### Restricted asymptotic statements
+
+Partition the ground set into blocks. A full profile family contains every set realizing one of the allowed vectors of block counts. For fixed r, if every group of at most r members has a two-point transversal, our [amplification argument](notes/644/amplificacion.md) separates two sufficient conditions for convergence of the restricted maximum divided by k. One limits the number of blocks touched by each set. The other requires many unused points in each block it touches. The mixed theorem permits arbitrarily many blocks. The proof uses two different rounding rules and builds on [Plasma's analysis of profile convergence](https://erdosproblems.ai/wiki/research/erdos_644/block_profile_convergence).
+
+For $r=7$ the [four-query argument](notes/644/cuatro.md) gives a three-quarter bound with an error depending on the largest block, the block count and any excess above four-fifths occupancy. The [refinement](notes/644/dimension.md) removes the restriction on the number of blocks in a range of sizes. The [alternative using five profiles](notes/644/cinco.md) recovers the coefficient $3/4$ when the largest block is $o(k)$, the smallest tends to infinity and each demand in a block of size n is at most $65(n-1)/81$. Its [rational certificate](experiments/644/five.py) checks a piecewise affine inequality on a polyhedral subdivision. Arbitrary families need not enjoy the required symmetries.
+
+### Permitted bases, costs and substitutions
+
+The [ordered argument](notes/644/secuencias.md) bounds the transversal number by $\lfloor(3k+9)/4\rfloor$ for rank-k matroid bases with the seven-set property. Earlier work of [Plasma AI](https://erdosproblems.ai/wiki/research/erdos_644/matroid_base_families) already obtained the coefficient in this special case. The [exchange argument](notes/644/preferencias.md) also applies when a cost constraint discards some bases. It gives the same limiting coefficient as for complete families for each fixed local sample size r. The [weighted proof](notes/644/sustituciones.md) allows arbitrary local families substituted for the elements of the matroid when their maximum rank is sublinear in the total rank budget. Some [correlated choices](notes/644/acoplamiento.md) are allowed under a common distribution condition at each stage. See the [counterexamples to relaxing that condition](notes/review-644-15.md) and the [finite checks](experiments/644/ordered.py). The choice of a suitable auxiliary matroid for all families remains open.
+
+### Every solution of a fixed weight to parity equations
+
+Let $x_v$ be arbitrary binary vectors attached to n points. Include every k-subset for which their sum is a prescribed vector. Set $r=\dim\operatorname{span}\{x_u+x_v\}$. If the family satisfies the local seven-set condition, the [affine theorem](notes/644/rango-afin.md) gives $\tau\le\lceil(3k+3)/4\rceil$ under either hypothesis
+
+* $k\ge4r+13$, with no bound on n
+* $n\le93k/52$, with no restriction on r.
+
+We construct all seven witnesses together. The proof uses a [lemma on independent pair differences](notes/644/paridad.md), a packing of three disjoint bases and a choice of representatives of prescribed weight modulo four. Earlier [work by Plasma](https://erdosproblems.ai/wiki/research/erdos_644/coding_refinement) ruled out one sufficient distance condition for counterexamples. The new theorem uses the entire affine layer. It does not cover arbitrary subfamilies. See [finite tests](experiments/644/affine.py) and [additional arithmetic checks](experiments/644/affine_bounds.py), the latter run with the optional Z3 tests.
+
+## 711 · A restriction on short unions of progressions
+
+The [exact hypotheses](notes/711/extremos.md) involve M prime steps of comparable size, progressions of length L in one short interval and a union of cardinality at most M. When $M=n^{1+o(1)}$ and $L=n^{1/3+o(1)}$, certain three-edge paths in the incidence graph must then have at least $M^{2-o(1)}$ distinct endpoint pairs. This is the largest possible exponent, conditional on the assumed configurations. A [weighted statement](notes/711/distribucion.md) rules out concentrating positive probability on a set smaller by any fixed power of n under the specified sampling rule. The arguments use a [joint moment over multiplicative characters](notes/711/cocientes.md). See the [first counting estimate](notes/711/colas.md), [intermediate divisors](notes/711/divisores.md) and [background](notes/711/fuentes.md). This does not lower the known exponent for arbitrary intervals.
+
+For [quadratic starts in a dense band](notes/711/cuadraticos.md) we prove the upper constant $(\log 2)/2$ in the exponent on the scale $\log n/\log\log n$. The construction of [Chen and Korsky](https://arxiv.org/pdf/2607.26450v2#page=7) attains constants arbitrarily close to this value. A [conditional entropy bound](notes/711/levantamientos.md) also treats functions specified independently on prime components of a smooth squarefree modulus.
+
+Other restrictions concern [sparse steps](notes/711/dispersion.md), [starts of bounded oscillation](notes/711/oscilacion.md) and [reversing binary digits](notes/711/invertidas.md). A [construction for geometrically spaced layers](notes/711/simbolos.md) explains why that subcollection alone can be too small for Hall's condition. With [recoverable coordinate observations](notes/711/coordenadas.md), bounded multiplicity r and disjoint layers, the upper bound is $(\log L)^2\le(\log r+o(1))\log M$. The note gives examples approaching the leading constant for $r=2$.
+
+For two distinct positions, a [bound using paths of length d](notes/711/particion.md) counts equations $tp-uq=z$ for comparable distinct prime steps and nonzero integer coefficients of absolute value at most L. The [common neighbor bound](notes/711/vecinos.md) deals with length two. The [digit chain](notes/711/bloques.md), [residue entropy](notes/711/prefijos.md) and [transition](notes/711/transiciones.md) arguments require extra structure on the starting terms. A [finite example](notes/711/ternaria.md) gives $F(761)\ge1596$. The [independent check](experiments/711/prueba_ternaria.py) finds 46 primes but only 45 eligible positions in an interval of 1595 integers.
+
+## 778 · A simultaneous strategy for a set of orders of density one
+
+In game (i) Alice starts. Each player takes one edge on each turn. Bob wins whenever his largest clique is at least as large as Alice's. Our [proof](notes/778/densidad.md) gives Bob a win for all but
+$$
+           O\left(N\sqrt{\frac{\log\log N}{\log N}}\right)
+$$
+orders up to N, using the [uniform estimates](notes/778/ventanas.md). The previous lower density of $3/4$ is due to [Malekshahian and Spiro](https://arxiv.org/abs/2410.18304). We adapt Beck's methods for clique games so that the same moves build a blue clique and prevent a larger red one. The strategy keeps pairs of edges in reserve for red threats. It uses a single expression combining the two colors to decide where Bob should play outside those reserves.
+
+Write
+$$
+ f(n)=2\log_2 n-2\log_2\log_2 n+2\log_2\mathrm e-3,\qquad k=\lfloor f(n)\rfloor .
+$$
+For sufficiently large n with the distance from $f(n)$ to the nearest integer at least $C\sqrt{\log\log n/\log n}$, the strategy achieves a blue clique of size k and forbids any red clique of size $k+1$. Here C is a sufficiently large absolute constant. There could still be infinitely many exceptional orders. See the [adversarial reading](notes/review-778-4.md) and [uniformity review](notes/review-778-5.md). The [identity check](experiments/778/potential.py) exhausts the five-vertex states. Only the symbolic proof addresses the asymptotic theorem.
+
+### Sharper estimate and simultaneous robustness
+
+The [refined strategy](notes/778/cascada.md) reduces the upper bound on the number of exceptional orders up to N to $O(N\log\log N/\log N)$. It organizes the sets of endangered red cliques by their overlapping edges, [building on a first refinement](notes/778/bosque.md). With a fixed positive margin in the lower threshold, Bob can also ensure that any set of edges meeting all his final blue k-cliques has size $\Omega(n^2/(\log n)^2)$. The [robustness proof](notes/778/transversal.md) allows that set to be chosen after the game. An earlier [restricted-list estimate](notes/778/listas.md) selects the list in advance.
+
+A [necessary condition for a first-player win](notes/778/biparticion.md) uses a bipartition of the remaining board. The [obstruction to paired transfers](notes/778/transferencias.md) concerns a particular strategy class.
+
+### Degree game
+
+The [values after removing edges](notes/778/intervalos.md) give necessary conditions for a first-player win in version (iii). A [small minimax calculation](experiments/778/degree.py) tests positions with initial scores. The clique strategy for version (i) does not decide this version.
+
+### The nine-vertex board and constraints on fixed replies
+
+On $K_9$, Bob can keep Alice from building any red four-clique. By the end he has 18 edges, so some vertex has at least four blue neighbors. If there is no blue triangle, those neighbors give Alice a red four-clique, a contradiction. Hence Bob can prevent a strictly larger red clique. The [proof](notes/778/nueve.md) explains the certificate of 43,833 exceptions to a default response rule, the potential cutoffs and the treatment of irrelevant moves. The [optional search](experiments/778/maker.cpp) is separate from the [verifier](experiments/778/check9.cpp). Neither a general winning strategy nor priority for the auxiliary Maker–Breaker computation is claimed.
+
+We also give obstructions to switching early to a fixed pairing in the [clique game](notes/778/parejas.md) and the [maximum degree game](notes/778/estrellas.md). They do not exclude adaptive responses.
 
 ## 153 · A universal bound of 30.672
 
@@ -153,6 +257,6 @@ The [two-child argument](notes/195/dos-hijos.md) localizes quadratically many of
 
 ## Reproduction and provenance
 
-From the repository root run `python3 check.py` with Python 3.10 or later and assertions enabled. The scripts check finite examples, the numerical certificate for 153, the branching proof for 195 and intermediate identities. The asymptotic estimates rest on the written proofs. No external package or network access is required.
+From the repository root run `python3 check.py` with Python 3.10 or later and assertions enabled. The scripts check finite examples, the numerical certificate for 153, the branching proof for 195 and intermediate identities. The asymptotic estimates rest on the written proofs. No network access is required once dependencies are installed. Use the options above to include the two computer-assisted results for eight sets and for the nine-vertex game. The optional searches use C++ and in some cases Z3.
 
 Daniel Alegria Lino commissioned and directed the search. OpenAI Codex (GPT-6) and GPT-6.3 Astra agents with high reasoning effort carried out the literature searches, mathematical development, drafting, coding, testing and adversarial readings. A different agent reviewed each argument from the one that developed it. The reports refer to the drafts they read. [Corrections](REVIEW.md) identify the changes incorporated here. These are same-family AI checks. No independent human refereeing, proof-assistant verification or priority certification is claimed.

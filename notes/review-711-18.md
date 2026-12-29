@@ -1,0 +1,11 @@
+# Revisión de las transiciones por una incidencia común
+
+29 de diciembre de 2026 UTC. Revisé [transiciones](711/transiciones.md) y su uso de [prefijos](711/prefijos.md). No encontré objeción invalidante.
+
+1. **Copias independientes dado X.** La segunda copia tiene la ley marginal de la primera al integrar sobre X. No se está imponiendo que el paso r sea diferente del paso q. Dado q e I ya se conoce X y la ley de J entonces es la condicionada a X. Esto justifica la identidad $H(I,J\mid q)=\log K+H(J\mid X)$. No es preciso que I y J sean independientes sin condicionar.
+
+2. **Normas mínimas y módulos compuestos.** La cota de colinealidad se aplica a cada c por separado, y su máximo $N_q(b)$ no depende de c. Los coeficientes u,v están acotados por T y son no nulos en la cuenta hasta K. Fijados ellos hay a lo sumo $\gcd(v,R)$ elecciones de b, incluso si v no es invertible. Cada grupo diádico hasta K contribuye $O(K^2\tau(R))$ a la suma de cuadrados al aplicar el recuento hasta el menor entre K y el extremo superior del grupo. Los restantes términos aportan a lo sumo $4R$. Esto incluye el caso de la propia clase de q y las repeticiones de un primo en el módulo. La estimación es uniforme en q.
+
+3. **Revelación de B,C e índices.** Al fijar q, la aplicación de Jensen sólo usa la masa condicional positiva de B. Para dar C después de B y q se gasta a lo sumo $H(C\mid B)=F$. Después se necesitan como máximo $\log N_q(b)$ para los dos índices, aunque la ley de esos índices no sea uniforme, porque su soporte está incluido en la congruencia. El último coste de r está acotado por $H(r\mid X,J)=E$, ya que q e I determinan X. La ley conjunta de las copias se conserva al intercambiarlas, lo que justifica la simetría declarada. Para el cálculo adicional de $H(q\mid A,B)$ con $A=q\bmod R$, se tiene $H(B\mid q)\le H(B\mid A)\le\log R$, de modo que ambos términos son $2\log K+o(\log n)$ en el régimen de prefijos.
+
+4. **Margen opcional.** Con $\delta=\log M-H(X)$ se tiene $0\le\delta\le E$ y exactamente $H(J\mid X)=\log K+\delta-E$. Conservarlo en el argumento da $w\le E+F-\delta+o(\log n)$ y $h\ge2\log K-2E-2F+2\delta-o(\log n)$. El coste final se acota entonces por $2E+2F-\delta+o(\log n)$. No cambia la conclusión para prefijos de la cadena. La observación sobre listas de recuperación sólo cubre probabilidad tendente a uno y no implica unicidad.

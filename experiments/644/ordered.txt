@@ -1,0 +1,4 @@
+n=5 rank 2 P7 families 635 g differs from g-star 390 shifted orders across all families 1200
+n=5 rank 3 P7 families 1023 g differs from g-star 725 shifted orders across all families 1800
+r=3: 9 intersecting sets, 3 disjoint virtual pairs, marginal 2/3
+common shifts tested on 4096 ordered triples

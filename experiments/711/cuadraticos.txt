@@ -1,0 +1,2 @@
+suma de energías para Q de 1 a 120 1247804
+{'casos': 2160, 'misma': 166431, 'distintas': 201885}

@@ -1,0 +1,19 @@
+# Revisión de los levantamientos de varios índices
+
+29 de diciembre de 2026 UTC. Lectura adversarial independiente de IA de [levantamientos](711/levantamientos.md) y del [lema de cifras](711/cortes.md). No hallé objeciones invalidantes. Sin revisión humana ni formalización.
+
+## Recuento
+
+Con $K\ge8T$ y $a_1=0$ necesariamente $K|a_j|\le2T<K$, de modo que todas las coordenadas se anulan. Para $s=|a_1|\ge1$, los intervalos dan $i_j|a_j|\ge Ks-K/4$ y $i_j|a_j|<2Ks+K/4$. El signo coincide, $3s/8\le|a_j|\le9s/4$, lo que valida incluso con margen los extremos de la nota. Cada uno de los a lo sumo $3s$ valores enteros posibles deja un intervalo de longitud $4T/|a_j|$ para el índice, con a lo sumo $17T/s$ enteros porque $s\le T$. Se pagan $2KT$ fijaciones iniciales con $a_1\ne0$. No se han impuesto índices distintos.
+
+La lista de referencia requiere sólo que los enteros coincidan dentro de cada lista. Restando primero entre posiciones de la misma lista se elimina el entero común, y restando luego ambas listas los residuos de los pasos desaparecen. Esta segunda resta consume $2n$ y no n. La nota sí lo paga. No se necesita que el inicio se conozca por el residuo del paso. Una vez fijado el vector de diferencias de pasos, los pasos quedan determinados componente a componente, aun si algún índice se repite.
+
+## Entropías
+
+La ley con r copias mantiene en cada coordenada la ley original de la pareja y determina X a partir de cualquiera. En la descomposición superior, $A_1,I_1$ ya determinan Z antes de desvelar los restantes pares de residuos. El condicionamiento $Z,I_j$ es entonces más débil que toda la información previa. El paso de Jensen conserva la entropía conjunta de los índices hasta el último momento. Separar allí los índices como si fueran independientes habría sido incorrecto, pero no se hace. Restar los $r\log K$ de ambas cotas deja exactamente (1).
+
+La proyección hasta R no presupone que el último residuo determine el paso. Basta aplicar la regla de la cadena a $H(V_s\mid Z,I)$, igual a $H(A\mid Z,I)$ porque $V_s,Z,I$ determinan $W_s$. Los condicionantes anteriores recuperan las cifras bajas del inicio incluyendo todos los acarreos. El índice original es independiente del par de residuos anteriores. No hace falta condicionar de nuevo las r copias en este paso. Así se obtiene la primera de (3) y la otra se sigue de la monotonía de la entropía condicional. El coeficiente de E al combinar las dos desigualdades es r. Si $T\le K^{1-\delta}$ y $r\delta\ge1$, el logaritmo de error es acotado para ese r fijo y el requisito $T\le K/8$ se cumple eventualmente. Markov da la conclusión en proporción de pasos, no necesariamente en proporción de residuos sin ponderar.
+
+## Aplicación
+
+La cadena puede detenerse antes de agotar Q, exactamente en Q o tras ampliarlo. Antes de agotar sus factores, los residuos individuales determinan las componentes ya utilizadas del inicio porque Q es libre de cuadrados. Si se agotan, conocer el residuo del inicio módulo Q determina ya el entero completo y todas sus ampliaciones. Vale también para $Q=1$, cuando todos los inicios son cero. La sobrepasada del umbral en logaritmos es a lo sumo el logaritmo del último primo, $o(\Lambda)$. El máximo de factores originales se obtiene acotando por debajo su producto por el factorial de su número. Los factores añadidos consumen $O(\sqrt{\log n})=o(\Lambda)$ lugares. Ambos tipos satisfacen $m_j/K=o(1)$ uniformemente. Con $T\le\sqrt K+1$ el término de (4) para dos copias es acotado, y $\log M-\log R\ge(\log K)/2-\log(n/M)-o(\Lambda)$ da la constante anunciada. En la variante de densidad más débil se usa en su lugar $\log(n/M)=o(\log n)$ y $\log K\sim\epsilon\log n$. El requisito $L\ge2K$ se puede imponer al refutar cualquier exponente estrictamente mayor, escogiendo el exponente de K en medio. No se obtiene una conclusión sobre inicios sin estructura con este corolario.

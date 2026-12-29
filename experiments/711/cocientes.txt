@@ -1,0 +1,2 @@
+registros y soluciones de congruencias (250, 2684, 44124)
+{'racionales': 15040, 'adicionales modulares': 48188}

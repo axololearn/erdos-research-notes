@@ -1,0 +1,4 @@
+systems 21810 vertices 2328
+largest sum 159205/55296 positive price vertices 2184
+minimum positive-price margin 1613/14040000
+total coefficient 97429/130000

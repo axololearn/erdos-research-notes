@@ -1,0 +1,23 @@
+# Revisión del refuerzo regular en dos copias
+
+29 de diciembre de 2026 UTC. Lectura adversarial de [regular](600/regular.md) junto con [las cuatro incidencias](600/plantilla.md#cuatro-incidencias-en-una-copia) y la [sustitución y concentración](600/resistencia.md#10-ampliación-a-cinco-vecinos-comunes). No encontré una objeción invalidante. Dictamen de IA sin revisión humana ni formalización.
+
+## Parámetros propios y clases de centros
+
+Dentro de una incidencia, la distancia vertical al plano tangente es el valor de la forma anisótropa sobre una diferencia. Al fijar un punto y un plano o un punto y un centro, esta diferencia parametriza los testigos inyectivamente. Al fijar plano y centro, la parte lineal tras completar el cuadrado determina el parámetro de tangencia y la altura residual se anula exactamente en la arista. La forma tiene una solución en cero y $q+1$ en cada valor no nulo. Dos centros de distinta forma lineal en la misma clase comparten q puntos por una ecuación lineal no degenerada, aun cuando sus valores de r estén fijados arbitrariamente.
+
+En cada parte propia la segunda parametrización al azar, preservando como primer parámetro el último de la primera, garantiza la separación para vértices distintos en esa parte. Los conjuntos que se comparan para dos incidencias son gráficos sobre dos coordenadas **en la parte donde se buscan los testigos**. La segunda gráfica toma q posiciones por estrato de tamaño $q^2$, uniformemente sin reposición, y hay independencia por estrato. Para la primera gráfica se puede tener cualquier reparto de las $q^2$ posiciones. La media q y la cota exponencial se mantienen. Las $O(q^6)$ elecciones de parámetros incluyen todas las posibilidades futuras de los centros, así que el paso a las biyecciones condicionadas de la nota nueva no afecta a este control. Los únicos tipos de centros todavía pendientes son efectivamente las clases opuestas y las formas iguales en una misma clase.
+
+## Biyectividad y aleatorización
+
+Para cada paridad hay exactamente dos filas y dos columnas. Al sumar la matriz por filas o columnas se obtienen $q^2$ formas completas por clase. El bipartito simple de cada casilla existe ya para $q\ge3$ y tiene $Nq$ aristas. Una vez asignadas las permutaciones independientes, no se repite ninguna pareja de forma y r dentro de su clase. Si dos centros opuestos en el origen acaban en la misma clase, provienen de casillas distintas y tienen formas de llegada distintas. Si empiezan en la misma clase y con una sola forma, están en la misma casilla y llegan a formas distintas por simplicidad. El resto de parejas ya estaban cubiertas por las incidencias o quedan en clases que comparten sólo un bit.
+
+La compatibilidad de una casilla para dos vértices propios se sigue porque cualquier bit entre i y j es linealmente independiente de cualquiera de $i+j,k$ sobre $\mathbb F_2$. Condicionadas las N elecciones de origen, cada forma de llegada elige exactamente una arista entre q, independientemente de las otras formas. Aunque los $c_v$ puedan ser muy desiguales, suman N y la transformada en $1/2$ queda a lo sumo en $\exp(-N/(2q))$. De aquí se obtiene la cota de fallo de la nota y alcanza para $16q^6$ parejas. La reutilización de un centro en las dos copias no puede añadir triángulos porque los vértices propios de copias distintas no son adyacentes. Se cuentan $4q^3$ centros y $8q^3$ vértices propios, y el grado es $4q^2$ en ambos casos.
+
+## Ampliación
+
+Para dos posiciones de una misma fibra se usa correctamente la suma de al menos un testigo en cada fibra vecina de la base. En una no arista de la base los triángulos hacia el testigo común son distintos y la media de la intersección es $16z^4/(12z^3)=4z/3$. El logaritmo del número de parejas es $O((\log h)^{3/2})=o(z)$. Las regularidades en las hojas se multiplican por el mismo E, la nueva celda de tamaño $O(h^{11/8})$ permite las dos uniones de sucesos y el coste logarítmico de densidad adicional es $O(\log h)$. Los centros siguen siendo despreciables en número y cada arista adicional a las principales conserva un extremo ordinario. Al añadir una arista nueva deben destruirse todos salvo dos de sus testigos originales como máximo, y para testigos distintos se borran aristas originales distintas. Es una cota al total de borrados, sin sumar esos costes sobre muchas aristas nuevas.
+
+## Margen de los parámetros
+
+Incluso se puede elegir $h^\alpha\le z\le2 h^\alpha$ para cualquier $0<\alpha<1/3$ fijo si se ajusta $\rho=h^{-(1-3\alpha)/4}$. En efecto, $d/H\gg h^{1-3\alpha}$ y $\rho^2d/H\gg h^{(1-3\alpha)/2}$. Los demás argumentos sólo requieren $z/\log n\to\infty$ y $\log z=O(\log h)$. Esto deja cualquier constante $c<1/3$ en el exponente del mínimo de testigos, sin optimizar otros pasos.

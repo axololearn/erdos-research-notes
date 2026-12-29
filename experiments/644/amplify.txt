@@ -1,0 +1,5 @@
+r 3 maximal masks 4 orbits 2 infeasibility tests 332
+r 4 maximal masks 12 orbits 3 infeasibility tests 2732
+r 5 maximal masks 81 orbits 7 infeasibility tests 10148
+mixed price tests 1080
+threshold examples 1596

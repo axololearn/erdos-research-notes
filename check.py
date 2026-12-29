@@ -2,6 +2,9 @@
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
+import shutil
+import hashlib
 ROOT = Path(__file__).resolve().parent
 
 def main():
@@ -27,7 +30,33 @@ def main():
         "153/check_product",
         "195/transfer",
         "195/mass",
-        "864/alturas", "734/binomios", "195/depth", "864/covarianza"
+        "864/alturas", "734/binomios", "195/depth", "864/covarianza",
+        '600/check_saturation',
+        '600/check_template',
+        '600/check_extraction',
+        '644/amplify',
+        '644/fano',
+        '644/five',
+        '711/colas',
+        '711/cocientes',
+        '711/extremos',
+        '778/potential',
+        '600/check_regular',
+        '600/check_resistance',
+        '711/cortes',
+        '711/cuadraticos',
+        '711/levantamientos',
+        '600/check_double',
+        '600/check_degrees',
+        '600/check_ratio',
+        '644/gamble',
+        '644/ordered',
+        '711/invertidas',
+        '778/degree',
+        '600/check_positions',
+        '644/affine',
+        '711/prueba_ternaria',
+        '711/saltos'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")
@@ -38,7 +67,28 @@ def main():
         if out.splitlines()!=recorded.splitlines():
             raise SystemExit(f"Output does not match {path.with_suffix('.txt')}. Check precision and Python version.")
         print("  matched",len(out.splitlines()),"lines")
-    print("All finite checks passed.")
+    print("All standard-library checks passed.",flush=True)
+    if "--p8" in sys.argv:
+        for name in ("band77", "recheck_band77", "permutations77", "affine_bounds"):
+            print("Checking 644 with", name, flush=True)
+            subprocess.run([sys.executable, "-B", str(ROOT/"experiments"/"644"/(name+".py"))],
+                           cwd=ROOT, check=True)
+    else:
+        print("Run python3 check.py --p8 with z3-solver to verify the 77/100 bound.")
+    if "--k9" in sys.argv:
+        compiler=shutil.which("c++") or shutil.which("clang++") or shutil.which("g++")
+        if compiler is None:raise SystemExit("Install a C++17 compiler for --k9")
+        d=ROOT/"experiments/778"
+        cert=d/"certificate9.txt"
+        expected="8d17b53281937fd8bdbc6e015b5f609b7d11d51cc619a8838cc1dfb4418b1f6a"
+        if hashlib.sha256(cert.read_bytes()).hexdigest()!=expected:
+            raise SystemExit("Unexpected K9 certificate hash")
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"check9"
+            subprocess.run([compiler,"-std=c++17","-O3",str(d/"check9.cpp"),"-o",str(path)],check=True)
+            subprocess.run([str(path),str(cert)],check=True)
+    else:
+        print("The K9 proof has a separate C++ verifier. Run python3 check.py --k9 to include it.")
 
 if __name__ == "__main__":
     main()

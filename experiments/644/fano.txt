@@ -1,0 +1,3 @@
+integer profiles 41014 rounded 5709
+local price cases 554436
+balances 1000

@@ -1,0 +1,10 @@
+difference dimension 0 spanning multisets checked 3
+difference dimension 1 spanning multisets checked 9
+difference dimension 2 spanning multisets checked 158
+difference dimension 3 spanning multisets checked 15557
+augmented rank 1 short representatives verified 1
+augmented rank 2 short representatives verified 6
+augmented rank 3 short representatives verified 228
+augmented rank 4 short representatives verified 70400
+small packing checks 879967
+deterministic label trials 12000

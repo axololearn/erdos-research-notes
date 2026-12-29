@@ -1,0 +1,4 @@
+parity 1 120 360
+parity 2 17640 88200
+graph 481 W 120 D 24 vertices 5772 edges 5552664 degree 1924 triangles 890277128
+graph 482 W 120 D 24 vertices 5784 edges 5575776 degree 1928 triangles 895841344

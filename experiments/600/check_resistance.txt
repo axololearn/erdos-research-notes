@@ -1,0 +1,3 @@
+sphere: edge, failed digit, failed norm [324, 12474, 324]
+local: columns, centers, auxiliary edges 2 432 7776
+verified free substitutions, simultaneous clones 819 3138

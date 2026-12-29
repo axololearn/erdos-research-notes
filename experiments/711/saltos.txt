@@ -1,0 +1,9 @@
+n=503 K=16 d=2 diferencias=15 caminos=68 productos=1 órdenes=1
+n=503 K=16 d=3 diferencias=15 caminos=0 productos=0 órdenes=0
+n=503 K=16 d=4 diferencias=15 caminos=0 productos=0 órdenes=0
+n=1009 K=42 d=2 diferencias=15 caminos=644 productos=1 órdenes=2
+n=1009 K=42 d=3 diferencias=15 caminos=160 productos=1 órdenes=2
+n=1009 K=42 d=4 diferencias=15 caminos=24 productos=1 órdenes=2
+n=2003 K=90 d=2 diferencias=15 caminos=2592 productos=2 órdenes=2
+n=2003 K=90 d=3 diferencias=15 caminos=1408 productos=2 órdenes=2
+n=2003 K=90 d=4 diferencias=15 caminos=542 productos=2 órdenes=2

@@ -1,0 +1,3 @@
+ensayos, incertidumbre cero 6912 180
+bloques, unión, incertidumbre cero (5, 63511, True)
+bloques, unión, incertidumbre cero (5, 82366, False)

@@ -1,0 +1,6 @@
+local q, vertices, edges: 3 81 729
+regular q, n, degree, edges, pairs below q/8: 3 324 36 5832 {'center+own': 134, 'centers': 17, 'cross': 119, 'same copy': 1}
+local q, vertices, edges: 5 375 9375
+regular q, n, degree, edges, pairs below q/8: 5 1500 100 75000 {'center+own': 489, 'centers': 82, 'cross': 449}
+local q, vertices, edges: 7 1029 50421
+regular q, n, degree, edges, pairs below q/8: 7 4116 196 403368 {'centers': 92, 'center+own': 515, 'cross': 552}

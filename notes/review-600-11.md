@@ -1,0 +1,17 @@
+# Revisión de la sustitución general de vecindades
+
+29 de diciembre de 2026 UTC. Lectura independiente de [sustitución](600/sustitucion.md), su definición de [testigos](600/vecindades.md) y las partes pertinentes de [resistencia](600/resistencia.md), [regular](600/regular.md) y [esfera](600/esfera.md). Sin objeción invalidante. Dictamen de IA, sin revisión humana ni formalización.
+
+## Identidad y restricciones
+
+La vecindad nueva está prescrita íntegramente por $U_x$ y no hay aristas entre vértices de X. En una arista $xu$ sólo pueden testificar los otros elementos de $U_x$ que aún sean vecinos de u. Toda arista original inducida allí se conserva al pertenecer a J, aunque hubiese perdido sus testigos originales. Por eso el grado interno en $G[U_x]$ es el recuento exacto. En $G-X$, quitar una arista de O no puede romper un triángulo porque por definición no estaba en ninguno. Un mismo vértice ordinario puede figurar en varios conjuntos sin riesgo de dar dos testigos nuevos a una arista antigua, puesto que se prohíbe repetir sus dos extremos si son adyacentes. Las aristas rescatadas de O tienen exactamente un testigo. El número de aristas originales perdidas al quitar X es $\sum d_G(x)-e_G(X)$, con signo positivo para el término interno en la ganancia. Todo esto valida (1).
+
+Para un solo x, O cuenta exactamente las aristas de testigo único x. Si el conjunto inducido de tamaño máximo contiene x, después de borrarlo sólo pueden quedar aislados algunos de sus a lo sumo $t+1$ vecinos internos. Retirarlos no crea más aislados. Así se pierde como máximo $t+2$. Si no quedara ningún vértice la cota inferior por esta vía sería trivial. Con $t=1$ cada vecino de x tiene exactamente un vecino dentro de la vecindad, de modo que $s(x)=d_G(x)/2$. La conclusión en todos los vértices para diferencias acotadas lleva implícito el límite de esas diferencias como la nota indica.
+
+## Aplicación a los grafos resistentes
+
+Los grados de clases son el doble de los grados de triples por la ausencia de parejas repetidas. El borrado de las aristas incidentes en las dos vecindades cerradas deja cada próxima arista sin contacto con ambos extremos actuales. Dado el coste $2(1+3d)3d$ y $(1+o(1))qd$ aristas iniciales, se obtiene con margen $q/(100d)$ parejas.
+
+Las dos hojas elegidas en cada pareja se pueden tomar del mismo triple de hojas por las biyecciones de la sección 4. Una posición ampliada fija en la tercera hoja tiene $D'$ vecinos en cada una por la regularidad de las aristas principales y luego de cada bipartita de ampliación. Cada uno de esos vecinos tiene exactamente una pareja dentro del conjunto, pues el testigo de la arista con la posición fija debe proyectarse a la tercera posición del triángulo de base y estar por ello en la otra hoja elegida. La unicidad descarta aristas adicionales. En parejas diferentes no puede haber aristas principales por la condición inducida entre clases, auxiliares porque se elige sólo una hoja por clase, ni de centros porque todas las posiciones tomadas son ordinarias. No se necesita incluir los vértices usados como testigos en el conjunto.
+
+Finalmente $q/d^2=h^{16}/4$ en resistencia y regular, y en esfera es al menos $h^{58}/4$. Por $D=2dD'$ la ganancia inferior es $D(q/(100d^2)-3/2-o(1))-3$. Es $n^{1-o(1)}$ por la cota de D y porque se sustituye un solo vértice. La comparación usa los parámetros y propiedades ya establecidos en las construcciones. La conclusión sobre ellas no verifica que un óptimo general tenga un conjunto inducido grande.

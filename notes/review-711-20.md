@@ -1,0 +1,15 @@
+# Revisión del argumento de vecinos comunes para saltos enteros
+
+29 de diciembre de 2026 UTC. Revisión adversarial por IA de [vecinos](711/vecinos.md) y del paso de área remitido a [saltos](711/saltos.md). No encontré fallo en el enunciado ni en la demostración, incluidos los signos negativos y el extremo permitido de L.
+
+## Comprobaciones
+
+1. De dos etiquetas para el mismo par de pasos distintos seguiría $p(t-t')=q(u-u')$. Como $|t-t'|\le2L<q$ y los primos son distintos, se anulan las dos diferencias. Para dos pasos $p_1,p_2$ y el mismo vecino, $u_1=u_2$ exigiría $p_1t_1=p_2t_2$, imposible aun con signos libres. También $p_1t_1-z=q u_1$ es no nulo por hipótesis.
+2. Al eliminar q multiplicando la primera ecuación por $u_2$ y la segunda por $u_1$, aparece precisamente $p_1 t_1 u_2-p_2t_2u_1=z(u_2-u_1)$. La normalización de signos cambia a la vez ambos numeradores y el denominador. Reducir módulo $p_2$ deja una ecuación no trivial porque $p_1\not\equiv0$. Así los determinantes de pares de diferencias se anulan módulo $p_2$, incluso sin suponer explícitamente la invertibilidad de z.
+3. Con el origen añadido, dos puntos de pendientes distintas definen área positiva. Las pendientes determinan A y por la ecuación también B. Los $m+1$ puntos, con los colineales incluidos, admiten la triangulación en al menos $m-1$ caras de área positiva usada en [la revisión anterior](review-711-19.md). La caja normalizada tiene área $2L\cdot2L^2=4L^3$. La cota $(m-1)p_2/2\le4L^3$ da el 16 anunciado.
+4. El paso de multiplicidad no introduce ni descarta un signo. La identidad $a t_2-b t_1=c t_1t_2$ implica $(ct_1-a)(ct_2+b)=-ab$. Para un divisor con signo de $ab\ne0$, los dos t quedan fijados porque $c\ne0$. El entero $p_1t_1-z$ determina q aun si es negativo, pues $|u_1|<n/2$. El producto de numeradores se acota por $L^4$ usando el representante de una sola solución, sin necesidad de reducirlo.
+5. La cota de pares ordenados de primeros extremos da $e^2\le |Q|e+B_L|P|^2|Q|$, que implica la primera desigualdad de la proposición incluso para una parte vacía. Al intercambiar las partes se cambia el signo de z. Para ver $T_L=n^{o(1)}$ basta para cada $\epsilon>0$ usar $\tau(k)\ll_\epsilon k^\epsilon$. Esto último se obtiene acotando $a+1\le p^{a\epsilon}$ en los primos $p\ge 2^{1/\epsilon}$ y absorbiendo el supremo de $(a+1)p^{-a\epsilon}$ para cada uno de los otros, en número finito.
+
+## Ensayo de casos con ambos signos
+
+Enumeré para $n=31,53,71,101$ los primos de $(n/2,n]$ en ambos lados y todos los coeficientes permitidos para $L=\lfloor(n-1)/4\rfloor$. Agrupé las aristas por z y los recorridos de dos aristas por $p_1<p_2$ y pendiente racional A. Verifiqué unicidad, ambas identidades racionales, (2), la factorización (3) y la inyectividad del factor con signo por clase. El número de z representados fue respectivamente $636,2142,3918,8372$. Los máximos de vecinos comunes fueron $3,5,7,9$, los de pendientes por par $3,5,7,8$ y los de multiplicidad por pendiente $3,4,4,5$. Esto confirma, en particular, que la sola recuperación de la pendiente no da unicidad de los vecinos. El ensayo no sustituye la prueba ni trata recorridos más largos.

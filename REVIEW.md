@@ -60,3 +60,49 @@ The 153 endpoint check includes a different exact integration of the discounts. 
 The [translation review](notes/review-195-14.md) found that a single itinerary need not bring all seeds to one target when the modulus increases. The corrected proof creates more seeds and fixes the finer residue before selecting the itinerary. See also the [depth examples](notes/review-195-15.md) and [induction audit](notes/review-195-16.md). These estimates concern finite label sets and binary orders.
 
 For 864 the [three-pair review](notes/review-864-28.md) identified a necessary qualification about centering the interval. The [revised theorem](notes/864/tercera-pareja.md) explicitly assumes the designated sum is attained for the quantitative estimate. Without this condition the ordinary Sidon bound suffices for that case.
+
+
+## Additional adversarial readings
+
+The next reports document the objections, scope and finite checks for the second group of problems. They record independent runs by other AI agents. Some reports also propose refinements. Each main text identifies the results it uses from those proposals.
+
+* **600** · [Report 1](notes/review-600-1.md) · [Report 2](notes/review-600-2.md) · [Report 3](notes/review-600-3.md) · [Report 4](notes/review-600-4.md) · [Report 5](notes/review-600-5.md) · [Report 6](notes/review-600-6.md)
+* **644** · [Report 1](notes/review-644-1.md) · [Report 2](notes/review-644-2.md) · [Report 3](notes/review-644-3.md) · [Report 4](notes/review-644-4.md)
+* **711** · [Report 1](notes/review-711-1.md) · [Report 2](notes/review-711-2.md) · [Report 3](notes/review-711-3.md) · [Report 4](notes/review-711-4.md) · [Report 5](notes/review-711-5.md) · [Report 6](notes/review-711-6.md)
+* **778** · [Report 1](notes/review-778-1.md) · [Report 2](notes/review-778-2.md) · [Report 3](notes/review-778-3.md) · [Report 4](notes/review-778-4.md) · [Report 5](notes/review-778-5.md)
+
+The stronger extraction examples for 600 use the lower bound on prescribed distances only above the stated finite threshold. In 644 the integer Fano realization requires one spare point in each block. The 711 estimates impose an interval and a common order of magnitude for the prime steps. The 778 strategy certificate uses exact residual positions and strict potential inequalities. The two pairing obstructions leave room for adaptive strategies.
+
+For the density argument in game 778(i), a preliminary text omitted the case where Bob has the first move in the residual board. The [revised final rule](notes/778/densidad.md#final-de-partida) explicitly covers that case. Our [additional finite test](experiments/778/potential.py) also checks the signed change using a positive red test family on five vertices. The asymptotic proof is independent of this computation.
+
+
+## Additional checks of the second group
+
+* **600** · [Report 7](notes/review-600-7.md) · [Report 8](notes/review-600-8.md) · [Report 9](notes/review-600-9.md) · [Report 10](notes/review-600-10.md) · [Report 11](notes/review-600-11.md)
+* **644** · [Report 10](notes/review-644-10.md) · [Report 11](notes/review-644-11.md)
+* **711** · [Report 7](notes/review-711-7.md) · [Report 8](notes/review-711-8.md) · [Report 9](notes/review-711-9.md)
+* **778** · [Report 6](notes/review-778-6.md) · [Report 7](notes/review-778-7.md) · [Report 8](notes/review-778-8.md) · [Report 9](notes/review-778-9.md)
+
+For 644, reports 10 and 11 check the six-stage proof. Earlier parameter tests have been omitted. One reviewer reproduced all six exclusions with a second encoding, including a point that survives an attempted symmetric replacement in stage two. Another checked all 36 cases after separately permuting the three intersection sizes. The second report links to the complete code used in this edition. Z3 is shared across the different encodings.
+
+For 600 the neighborhood changes obstructed by the examples are more restrictive than replacing all neighbors of a vertex. For 711 the sharpness comparison for quadratic starting positions uses odd n to meet the strict lower endpoint on the steps. For 778 the rule for a final unplayed blue turn has been clarified in the robustness argument.
+
+
+## Further reports on the same four problems
+
+* **600** · [Report 12](notes/review-600-12.md) · [Report 13](notes/review-600-13.md) · [Report 14](notes/review-600-14.md) · [Report 15](notes/review-600-15.md) · [Report 16](notes/review-600-16.md)
+* **644** · [Report 12](notes/review-644-12.md) · [Report 13](notes/review-644-13.md) · [Report 14](notes/review-644-14.md) · [Report 15](notes/review-644-15.md)
+* **711** · [Report 10](notes/review-711-10.md) · [Report 11](notes/review-711-11.md) · [Report 12](notes/review-711-12.md) · [Report 13](notes/review-711-13.md) · [Report 14](notes/review-711-14.md)
+* **778** · [Report 10](notes/review-778-10.md)
+
+The proof for 600 distinguishes optimizing inside a given graph from optimizing over all graphs of the same order. The 644 extension argument now states finiteness and positive rank explicitly. The comparison for 711 applies the even-length estimate after shortening odd lengths by one. The 778 degree results give necessary conditions and do not establish an outcome for every board. Optional strengthenings suggested in review reports are separate from the claims in the main proofs.
+
+
+## New estimates and finite examples
+
+* **600** · [Report 17](notes/review-600-17.md) · [Report 18](notes/review-600-18.md) · [Report 19](notes/review-600-19.md) · [Report 20](notes/review-600-20.md) · [Report 21](notes/review-600-21.md)
+* **644** · [Report 16](notes/review-644-16.md) · [Report 17](notes/review-644-17.md) · [Report 18](notes/review-644-18.md) · [Report 19](notes/review-644-19.md)
+* **711** · [Report 15](notes/review-711-15.md) · [Report 16](notes/review-711-16.md) · [Report 17](notes/review-711-17.md) · [Report 18](notes/review-711-18.md) · [Report 19](notes/review-711-19.md) · [Report 20](notes/review-711-20.md) · [Report 21](notes/review-711-21.md)
+* **778** · [Report 11](notes/review-778-11.md) · [Report 12](notes/review-778-12.md)
+
+For 600 the rounding and spectral estimates were strengthened after the first report. The argument for proportional intervals uses the version in the note on signs. For 644, reports 18 and 19 include a check of the stronger constants after revision. The parity proof and its corollary are written out without a solver assumption. The finite tests for 711 do not imply an asymptotic bound. For 778 the bipartition test is only necessary and the example on an odd cycle illustrates a limitation of ordinary ties.

@@ -1,0 +1,7 @@
+Integer and rational bounds checked, including m=300
+p, equal-weight ordered pairs checked: 2 924
+p, equal-weight ordered pairs checked: 3 48620
+r, remainder, vertices, edges, books: 20 0 572 23040 [(20, 23040)]
+r, remainder, vertices, edges, books: 21 1 4412 38400 [(1, 15360), (20, 15360), (21, 7680)]
+r, remainder, vertices, edges, books: 22 2 8252 53760 [(1, 30720), (20, 15360), (22, 7680)]
+r, remainder, vertices, edges, books: 23 3 12092 69120 [(1, 46080), (20, 15360), (23, 7680)]

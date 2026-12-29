@@ -1,0 +1,6 @@
+pruebas 770 menor unión, inicios y conteos (7, (0, 0, 0), (7, 7, 6, 6, 41))
+alrededor de cero, umbral 1 (49, 49, 120, 120, 1026)
+inicios cuadráticos, umbral 1 (51, 51, 19, 19, 1112)
+alrededor de cero, umbral 2 (49, 1, 0, 0, 6)
+inicios cuadráticos, umbral 2 (51, 3, 0, 0, 22)
+agrupaciones verificadas 17686

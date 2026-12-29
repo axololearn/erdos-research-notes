@@ -1,0 +1,6 @@
+n admissible_nonempty positive_steps_components K4 K222
+3 1 1 0 0
+4 11 10 1 0
+5 135 145 5 0
+6 2607 3082 75 15
+7 80111 104646 1470 105

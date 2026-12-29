@@ -1,0 +1,5 @@
+local q, vertices, edges: 3 81 729
+full q, vertices, edges, pairs below q/8: 3 972 23328 {'hub+label': 484, 'two copies': 8592, 'one copy': 1}
+local q, vertices, edges: 5 375 9375
+full q, vertices, edges, pairs below q/8: 5 4500 300000 {'hub+label': 1864, 'two copies': 26415}
+local q, vertices, edges: 7 1029 50421

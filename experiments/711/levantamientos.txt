@@ -1,0 +1,8 @@
+K,T,r,suma N 16 2 2 676
+K,T,r,suma N 24 3 2 1916
+pruebas, máximo de listas 128 2
+cuadrático, unión, máximo de listas (720, 1)
+K,T,r,suma N 16 2 3 7076
+K,T,r,suma N 24 3 3 27524
+pruebas, máximo de listas 128 2
+cuadrático, unión, máximo de listas (720, 1)
