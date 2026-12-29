@@ -60,7 +60,9 @@ def main():
         '600/check_growth',
         '600/check_overload',
         '644/helly',
-        '711/particion'
+        '711/particion',
+        '644/critical',
+        '711/multiplicidad'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")

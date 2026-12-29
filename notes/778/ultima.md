@@ -45,7 +45,7 @@ Una clique roja que toque Z evita todas las $R_i$. Puede usar a lo sumo una de l
 
 ## El primer orden no trivial con el conflicto
 
-Para $2\le m\le8$ no encontré ningún núcleo que admita las dos victorias estrictas al abrir la estrella. Se verificó exhaustivamente, incluso sin exigir equilibrio del número de aristas. En m igual a uno queda el caso trivial de una sola arista.
+Para $2\le m\le8$ no se encontró ningún núcleo que admita las dos victorias estrictas al abrir la estrella. Se verificó exhaustivamente, incluso sin exigir equilibrio del número de aristas. En m igual a uno queda el caso trivial de una sola arista.
 
 El [programa](../../experiments/778/laststar.cpp) enumera los grafos rojos etiquetados con grados en orden no decreciente, colocando en el paso i las aristas desde i a índices mayores. Todos los grafos aparecen al menos una vez salvo isomorfismo por la ordenación de grados. El grado de i ya es definitivo tras el paso i. No se descartan los duplicados. En cada núcleo se calculan ambas máximas sobre todos los subconjuntos quitando un vértice y comparando con la mejor clique que usa ese vértice. Se conservan sólo los empates y se prueba por separado la hipótesis de victoria estricta para cada uno de los dos colores comenzando en la estrella.
 
@@ -54,6 +54,6 @@ En la recursión a y b son los puntos reclamados por el primero y el segundo. El
     clang++ -Wall -Wextra -std=c++17 -O3 experiments/778/laststar.cpp -o /tmp/laststar
     /tmp/laststar
 
-Entre los 602544 grafos ordenados de ocho vértices hay 273690 empates y ningún caso de dos garantías estrictas. El mismo programa comprueba el ejemplo de nueve. Véase el [registro](../../experiments/778/laststar.txt). La minimalidad es un resultado de cómputo con [comprobación independiente](../review-778-15.md). La construcción y su ampliación no dependen del programa.
+Entre los 602544 grafos ordenados de ocho vértices hay 273690 empates y ningún caso de dos garantías estrictas. El mismo programa comprueba el ejemplo de nueve. Véase el [registro](../../experiments/778/laststar.txt). La [revisión independiente de IA](../review-778-15.md) verificó la minimalidad con otra enumeración y otra recurrencia. La construcción y su ampliación no dependen del programa.
 
 En el juego completo, decidir quién podrá abrir la estrella y si seguirá disponible x requiere controlar las decisiones sobre los radios **antes** de que termine el núcleo. Un empate ordinario en el núcleo, incluso con las cantidades correctas de aristas, no basta como criterio para posponer esa intervención.

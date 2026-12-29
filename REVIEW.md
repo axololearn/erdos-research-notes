@@ -126,3 +126,13 @@ The alternative in 600 is stated quantitatively. Additional suggestions in revie
 * **778** · [Report 14](notes/review-778-14.md) · [Report 15](notes/review-778-15.md) · [Report 16](notes/review-778-16.md)
 
 For 644, the reviewers of the first argument proposed entropy and later checked the calculation. A separate agent reviewed the improved selection argument with its dependencies in report 28. The numerical checks in report 29 have a narrower scope. For 711 the integer hypothesis in the projection step and the common window in the energy argument are explicit. For 778 report 15 checks the search independently. None of these internal AI reviews replaces outside verification.
+
+
+## Critical subfamilies and further restrictions
+
+* **600** · [Report 31](notes/review-600-31.md) · [Report 32](notes/review-600-32.md)
+* **644** · [Report 30](notes/review-644-30.md) · [Report 31](notes/review-644-31.md) · [Report 32](notes/review-644-32.md) · [Report 33](notes/review-644-33.md)
+* **711** · [Report 30](notes/review-711-30.md) · [Report 31](notes/review-711-31.md) · [Report 32](notes/review-711-32.md)
+* **778** · [Report 17](notes/review-778-17.md)
+
+Report 31 on 644 gives the improved constant four for extracting traces. Its consequence for witness sizes is spelled out in the corresponding note. The two-point criticality example and the weighted list update have a separate review. In 711 the last note builds on two refinements proposed in report 30. Report 17 for 778 covers the improved lower bounds for the final star, under the precise assumptions there.

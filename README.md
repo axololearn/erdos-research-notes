@@ -2,7 +2,7 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
-For problem 644 the [parity result](notes/644/rango-afin.md) gives the three-quarter coefficient for seven sets in two classes of affine families. We also prove a [bound of $\lfloor 77k/100\rfloor+7$ for eight sets](notes/644/limite77.md). For problem 778(i) our [simultaneous strategy](notes/778/densidad.md) gives Bob a win for a set of board sizes of natural density one. The [sharper estimate](notes/778/cascada.md) leaves $O(N\log\log N/\log N)$ possible exceptions up to $N$. The [ratio theorem](notes/600/dobles.md) gives $F_3(n)\le(23/12) F_2(n)$ for $n\ge3000$. The [triangle extraction theorem](notes/600/extraccion.md) determines the worst-case order of a deletion cost related to problem 600. For 153 we prove a [universal lower bound of 30.672](notes/153/extremos.md). **None of these results settles the full corresponding Erdős problem.**
+For problem 644 a [sublinear upper bound](notes/644/contraccion.md) holds under any fixed Helly bound. We also obtain [necessary conditions for linear examples](notes/644/varios.md) without a Helly hypothesis. The [parity result](notes/644/rango-afin.md) gives the three-quarter coefficient for seven sets in two classes of affine families. We also prove a [bound of $\lfloor 77k/100\rfloor+7$ for eight sets](notes/644/limite77.md). For problem 778(i) our [simultaneous strategy](notes/778/densidad.md) gives Bob a win for a set of board sizes of natural density one. The [sharper estimate](notes/778/cascada.md) leaves $O(N\log\log N/\log N)$ possible exceptions up to $N$. The [ratio theorem](notes/600/dobles.md) gives $F_3(n)\le(23/12) F_2(n)$ for $n\ge3000$. The [triangle extraction theorem](notes/600/extraccion.md) determines the worst-case order of a deletion cost related to problem 600. For 153 we prove a [universal lower bound of 30.672](notes/153/extremos.md). **None of these results settles the full corresponding Erdős problem.**
 
 The proofs and adversarial reports are in Spanish. See [review history](REVIEW.md) and [reproduction and provenance](#reproduction-and-provenance). The default Python checks use only the standard library. The proof for eight sets requires the Python package z3-solver. The nine-vertex game certificate uses a C++17 compiler. To run every check from the repository root with Python 3.10 or newer, use a virtual environment and the following commands.
 
@@ -54,6 +54,8 @@ For each fixed $r\ge2$ and $\epsilon>0$, the [moving minima theorem](notes/600/m
 
 If $F_{r+1}(n)-F_r(n)$ stays bounded along a subsequence for a fixed r, then in each neighborhood of any optimum for $F_r(n)$, strictly more than half of the pairs must have at least $r+2$ common neighbors, with a uniform positive margin for all sufficiently large orders along that subsequence. See the [proof](notes/600/mitad.md), the [underlying restrictions](notes/600/testigos.md) and [sunflower argument](notes/600/petalos.md). A separate [second-order cost calculation](notes/600/coste.md) concerns one duplication scheme.
 
+[The five-witness test](notes/600/cinco.md) gives additional constraints for the first gap. The [replacement construction](notes/600/eficiencia.md) raises every degree by an unbounded factor in a family that resists the specified vertex duplication operation. It uses an asymptotically vanishing fraction of deletions at each vertex. These graphs are far from extremal.
+
 ## 644 · An upper bound for eight sets
 
 Suppose every eight distinct sets in a family of $k$-sets admit a transversal of at most two points. We show that the whole family has a transversal of at most
@@ -97,6 +99,12 @@ $$
 $$
 with the original local requirement on seven sets. It still gives $o(k)$ whenever $h=o(\log\log k)$. The proof uses [an entropy increment and a reduction to large traces](notes/644/entropia.md). This answers a subsidiary question about $h=3$ in the [Plasma notes](https://erdosproblems.ai/wiki/research/erdos_644/helly_and_chromatic_reduction). A [weaker proof using Euclidean norm](notes/644/helly.md) and a [finite check](experiments/644/helly.py) are included. The example of all k-subsets on a suitable ground has Helly number at least $k+1$. The bound therefore does not decide either question in the unrestricted problem.
 
+### The size of critical subfamilies
+
+Without any Helly bound, if $\tau\ge\epsilon k$ then for any fixed h there is a [subfamily with growing transversal number](notes/644/extraccion.md) in which every intersection of at most h sets has size at least $(\epsilon/5)^h k/4$. There must be [minimal empty intersections of intermediate sizes](notes/644/espectro.md), even when the Helly number is linear.
+
+More generally, call a subfamily q-critical if it is inclusion-minimal among families needing more than q points. For fixed q the [weighted selection argument](notes/644/varios.md) shows that a linear example must have at least $\lfloor\epsilon k/(2(q+1))\rfloor$ pairwise row-disjoint q-critical subfamilies of size greater than $c q\log\log k$, for some $c>0$ depending on $\epsilon$. This includes q equal to two. See the [separation example](notes/644/criticas.md) and the [exact checks of the weight updates](experiments/644/critical.py).
+
 ## 711 · A restriction on short unions of progressions
 
 The [exact hypotheses](notes/711/extremos.md) involve M prime steps of comparable size, progressions of length L in one short interval and a union of cardinality at most M. When $M=n^{1+o(1)}$ and $L=n^{1/3+o(1)}$, certain three-edge paths in the incidence graph must then have at least $M^{2-o(1)}$ distinct endpoint pairs. This is the largest possible exponent, conditional on the assumed configurations. A [weighted statement](notes/711/distribucion.md) rules out concentrating positive probability on a set smaller by any fixed power of n under the specified sampling rule. The arguments use a [joint moment over multiplicative characters](notes/711/cocientes.md). See the [first counting estimate](notes/711/colas.md), [intermediate divisors](notes/711/divisores.md) and [background](notes/711/fuentes.md). This does not lower the known exponent for arbitrary intervals.
@@ -112,6 +120,10 @@ The [entropy profile of a walk](notes/711/paseo.md) describes positions and step
 ### Repeated residues and mixed energy
 
 [Mixed energy](notes/711/mixta.md) bounds the number of triples satisfying a fixed integer linear equation with all three coefficients nonzero. One position has degree at least D and the other two may be arbitrary. When the last two coefficients are units modulo every step, the bound is $2M^2/D$, where M is the number of prime steps and also bounds the union size. This strengthens the [earlier energy argument](notes/711/energia.md). See also [the order of visits](notes/711/orden.md), [projections with three coordinates](notes/711/tres-dimensiones.md), [synchronization](notes/711/sincronia.md) and [list prediction](notes/711/listas.md). These results do not handle all starting residues at the scale needed in the question.
+
+### Projection bounds with repeated outputs
+
+The [multiplicity argument](notes/711/multiplicidad.md) transfers a cardinality bound on a projection to a bound on the underlying set of pairs in terms of the largest output multiplicity. A [functional version](notes/711/pesos.md) gives a weighted estimate for all fibers. In a hypothetical critical configuration with $M=L^{3+o(1)}$ prime steps, a [pair of linked jumps](notes/711/brazos.md) has endpoints that escape any prescribed $L^\lambda$ pairs for fixed $\lambda<5.43453$ with probability tending to one, under the distribution specified there. There is also a common choice of jump ratio that works across transitions, allowed to vary with L. A [finite program](experiments/711/multiplicidad.py) checks smaller examples and the earlier witness at 761.
 
 ## 778 · A simultaneous strategy for a set of orders of density one
 
@@ -137,7 +149,7 @@ An [obstruction involving the outer vertices](notes/778/exterior.md) concerns tr
 
 ### Completing a free star
 
-[Removing edges at one vertex](notes/778/radios.md) gives necessary conditions on any counterexample. For [a completely free star over a fixed colored board](notes/778/ultima.md), both colors can have a strict win when moving first. The minimum size of the fixed board is nine by finite enumeration. The [four-clique argument](notes/778/doble-estrella.md) gives a lower bound of $4k-6$ for equal prior clique numbers k and a classification at equality in the count of maximum cliques. The option for the nine-vertex board also runs the [star enumeration](experiments/778/laststar.cpp) and checks the recorded output.
+[Removing edges at one vertex](notes/778/radios.md) gives necessary conditions on any counterexample. For [a completely free star over a fixed colored board](notes/778/ultima.md), both colors can have a strict win when moving first. The minimum size of the fixed board is nine by finite enumeration. The [four-clique argument](notes/778/doble-estrella.md) first gives a lower bound of $4k-6$ for equal prior clique numbers k. The last two sections improve this to $4k-5$ and to $4k-3$ if both colors have a common winning opening. The option for the nine-vertex board also runs the [star enumeration](experiments/778/laststar.cpp) and checks the recorded output.
 
 ### Degree game
 

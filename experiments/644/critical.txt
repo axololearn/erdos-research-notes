@@ -1,0 +1,10 @@
+Helly at least, largest critical size for two (5, 10)
+Helly at least, largest critical size for two (6, 10)
+Helly at least, largest critical size for two (10, 10)
+Helly at least, largest critical size for two (100, 10)
+m,q,steps 3 1 3
+m,q,steps 5 2 10
+m,q,steps 5 3 10
+m,q,steps 6 3 20
+m,q,steps 7 3 35
+m,q,steps 6 4 15
