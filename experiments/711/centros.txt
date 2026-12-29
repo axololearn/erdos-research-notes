@@ -1,0 +1,3 @@
+Banda 127 103 25 7 clases 102 máximo 6
+Banda 521 389 32 10 clases 388 máximo 9
+Momento 53 6 3 racionales 1368 resto ponderado 154608 total 539016

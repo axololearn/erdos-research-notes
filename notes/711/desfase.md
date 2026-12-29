@@ -1,6 +1,6 @@
 # Desfasar dos tiempos después del encuentro mejora la dispersión de los extremos
 
-29 de diciembre de 2026 UTC. Resultado parcial para [Erdős 711](fuentes.md). Se refuerza [el exponente para dos saltos ligados](pesos.md#2-un-índice-para-todas-las-transiciones) usando la coincidencia de dos trayectorias en un tiempo s. En [rectángulos](rectangulos.md) las dos se volvían a observar juntas en otro tiempo. Aquí conviene observar una en $s+u$ y la otra en $s+\ell u$, con $\ell$ elegido por proyecciones.
+29 de diciembre de 2026 UTC. [Revisión independiente de IA](../review-711-35.md) sin objeción invalidante. Resultado parcial para [Erdős 711](fuentes.md). Se refuerza [el exponente para dos saltos ligados](pesos.md#2-un-índice-para-todas-las-transiciones) usando la coincidencia de dos trayectorias en un tiempo s. En [rectángulos](rectangulos.md) las dos se volvían a observar juntas en otro tiempo. Aquí conviene observar una en $s+u$ y la otra en $s+\ell u$, con $\ell$ elegido por proyecciones.
 
 ## 1. Tablas de pendientes distintas
 

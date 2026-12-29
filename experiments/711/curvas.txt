@@ -1,0 +1,4 @@
+Formas 15336 pérdida máxima observada respecto de B 3
+46 puntos. Grado mínimo en F_1000003 9 rango al primer defecto 46
+138 puntos. Grado mínimo en F_1000003 16 rango al primer defecto 138
+Rango de las proyecciones en tres tiempos 38

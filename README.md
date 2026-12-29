@@ -2,6 +2,8 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+For problem 810 the [three-annulus construction](notes/810/coronas.md) gives at least a constant times $n^2(\log n)^{1/4}\exp(-2\sqrt{\log(4/3)\log n})$ edges even with induced matchings. It gives a second term for triangle removal. For problem 1159 we give [one blocking set](notes/1159/resto.md) and [a partition into many blocking sets](notes/1159/colores.md) in every sufficiently large projective plane, with logarithmic upper bounds on the number of points per line.
+
 For problem 810 we determine [the degree-six case $f(6)=14$](notes/810/seis.md) of the perfect B-colouring parameter, [exclude $2d-1$ for $d\ge3$](notes/810/perfectas.md) and give a [local density bound](notes/810/mitad.md) for general colourings. For problem 1159 any set that meets each line in one to four points in a plane of prime order has [a power saving on every conic](notes/1159/conicas.md).
 
 For problem 644 a [sublinear upper bound](notes/644/contraccion.md) holds under any fixed Helly bound. We also obtain [necessary conditions for linear examples](notes/644/varios.md) without a Helly hypothesis. The [parity result](notes/644/rango-afin.md) gives the three-quarter coefficient for seven sets in two classes of affine families. We also prove a [bound of $\lfloor 77k/100\rfloor+7$ for eight sets](notes/644/limite77.md). For problem 778(i) our [simultaneous strategy](notes/778/densidad.md) gives Bob a win for a set of board sizes of natural density one. The [sharper estimate](notes/778/cascada.md) leaves $O(N\log\log N/\log N)$ possible exceptions up to $N$. The [ratio theorem](notes/600/dobles.md) gives $F_3(n)\le(23/12) F_2(n)$ for $n\ge3000$. The [triangle extraction theorem](notes/600/extraccion.md) determines the worst-case order of a deletion cost related to problem 600. For 153 we prove a [universal lower bound of 30.672](notes/153/extremos.md). **None of these results settles the full corresponding Erdős problem.**
@@ -34,6 +36,10 @@ In the regular variant of [Gyárfás, Sárközy and Wagner](https://doi.org/10.1
 
 [For degree six](notes/810/seis.md) we exclude 12 and 13 by exhausting the admissible supports and checking the remaining perfect matchings. The [order-fourteen witness](experiments/810/order14.py) is checked on every pair of rows and columns. The known upper bound 14 is thus attained at the minimum. Use the option **--810-all** in place of **--810** to rerun the longer enumeration without the first-row symmetry reduction as well. Independent programs for [12](experiments/810/independent12.cpp) and [13](experiments/810/check13.cpp) are documented in reports [5](notes/review-810-5.md) and [6](notes/review-810-6.md).
 
+A [multiplier restriction](notes/810/multiplicadores.md) and a [norm bound](notes/810/norma.md) exclude equality $f(2q-1)=4q-1$ in infinite families. The separate [orbit construction](notes/810/orbitas.md) has a necessary energy condition in every finite group. There are [thirty finite examples](notes/810/ejemplos.md). In powers of a fixed Latin square, the [balancing theorem](notes/810/equilibrio.md) gives an exponential loss in every selection invariant under coordinate permutations. See also [the restriction for a single set of representatives](notes/810/tipos.md).
+
+The [lower bound](notes/810/coronas.md) uses the geometry of [Hunter, Theorem 1](https://arxiv.org/pdf/2507.05231#page=2) with a different discretization. A random line in a finite vector space selects three cosets in three thin annuli. Conditional on selecting any particular edge, the line is still uniform. This gives the factor $\sqrt d$ in the stated dimension range. In particular with $L=\log(1/\epsilon)$ the triangle removal parameter satisfies $\log(1/\delta(\epsilon))\ge(L^2+L\log L)/(4\log(4/3))-O(L)$. The [finite checks](experiments/810/annuli.py) verify incidences and induced matchings on five grids.
+
 These results leave open both superlinearity of $f(d)$ and the existence of a positive density in the original problem.
 
 ## 1159 · Blocking sets and low-degree curves
@@ -41,6 +47,8 @@ These results leave open both superlinearity of $f(d)$ and the existence of a po
 In the Desarguesian plane of prime order p, suppose S meets each line in one to four points. [The conic estimate](notes/1159/conicas.md) gives $O(p^{1-\kappa})$ points on any conic for an absolute $\kappa>0$. The involutions induced by points outside the conic lead to a mixing bound. See [secant counts](notes/1159/secantes.md) and the [polynomial argument](notes/1159/huecos.md).
 
 If the lines with two or three points of S leave a point of S uncovered and number at most $(31/18-\epsilon)p$, then [all uncovered points lie on one absolutely irreducible cubic](notes/1159/privados.md), and all its smooth rational points belong to S for sufficiently large p. This leaves open whether an absolute upper bound on the line intersections can always be achieved.
+
+The [order-thirteen computation](notes/1159/simetria.md) reproduces an existing restriction on projective symmetries. For arbitrary planes of order q put $x=\log q$, $y=\log x$ and $z=\log y$. Using [pencils](notes/1159/haces.md), [packings](notes/1159/empaquetamiento.md), [two stages](notes/1159/segundo.md), [layers](notes/1159/capas.md) and [a variable threshold](notes/1159/movil.md) gives [a set meeting every line](notes/1159/resto.md) in at least one and at most $\lceil e x-(e+1/2)y+\beta y/z\rceil$ points for any fixed $\beta>1$ and sufficiently large q. The [selection lemma](notes/1159/residuo.md) also gives [a partition](notes/1159/colores.md) into at least $q/(x-y+C_\epsilon)$ blocking sets with at most $e x-(e-1/2-\epsilon)y$ points per set on each line for any fixed $\epsilon>0$.
 
 ## 600 · The worst-case cost of lowering the triangle cap
 
@@ -149,6 +157,8 @@ The [multiplicity argument](notes/711/multiplicidad.md) transfers a cardinality 
 
 The [section estimate](notes/711/secciones.md) and [simultaneous closures](notes/711/rectangulos.md) identify what concentration would require. Observing two trajectories [at different times](notes/711/desfase.md) raises the exponent for the common jump ratio to $5.50284691\ldots$ and for the fixed ratio one to $5.26108869\ldots$. The same method rules out positive prediction accuracy below the list-size exponent $0.26108869\ldots$ in the critical regime specified there.
 
+The [common modulus](notes/711/modulo-comun.md) and [label estimate](notes/711/coste-etiqueta.md) refine the trajectory bounds. See also [cyclotomic restrictions](notes/711/ciclotomia.md), [reconstruction](notes/711/curvas.md) and [incidences with curves](notes/711/interseccion.md). In hypothetical compressed families of prime-step progressions, covering a fixed fraction of the rows requires [many points](notes/711/centros.md), at least [a constant times the row length times $\log n$](notes/711/centros-densos.md) in the dense regime.
+
 ## 778 · A simultaneous strategy for a set of orders of density one
 
 In game (i) Alice starts. Each player takes one edge on each turn. Bob wins whenever his largest clique is at least as large as Alice's. Our [proof](notes/778/densidad.md) gives Bob a win for all but
@@ -174,6 +184,10 @@ An [obstruction involving the outer vertices](notes/778/exterior.md) concerns tr
 ### Forcing moves at specified vertices
 
 The [one-centre estimate](notes/778/centro.md) leads to a [strategy for an entire cut](notes/778/corte.md) in part of the critical range. Under its size and clique-mass hypotheses Bob prevents a red clique of size $s+1$ and obtains a blue clique of size $s-1$. Unless he obtains a blue clique of size s, Alice must spend at least $(ac-o(1))n^2/s^2$ moves on the cut by the end of the first stage, for the parameters a and c of the theorem. The strategy leaves a possible strict win for Alice.
+
+### The two sides of a prescribed cut
+
+The [blue strategy](notes/778/reloj.md) is combined with [exposure](notes/778/exposicion.md), [promotion](notes/778/promocion.md) and [two-sided control](notes/778/bilateral.md). The [label estimate](notes/778/etiquetas.md) and [tuples](notes/778/tuplas.md) give restrictions on possible red threats. In the critical range stated in [the price argument](notes/778/precio.md), Bob can get a blue clique of size s and ensure that each red clique of size $s+1$ has at least a constant times $\log\log n$ vertices on each side of his prescribed cut. This leaves open whether he can exclude all such red cliques.
 
 ### Completing a free star
 

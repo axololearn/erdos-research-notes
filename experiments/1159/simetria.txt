@@ -1,0 +1,66 @@
+map 2 columns 99 rows 99
+center 0 axis 1 last 2 nodes 3283815
+center 0 axis 2 last 2 nodes 1448070
+center 0 axis 3 last 2 nodes 703046
+center 0 axis 4 last 2 nodes 386413
+center 0 axis 4 last 3 nodes 383673
+center 0 axis 4 last 4 nodes 381427
+center 0 axis 4 last 5 nodes 384603
+center 0 axis 4 last 6 nodes 382460
+center 0 axis 4 last 7 nodes 383423
+center 0 axis 4 last 8 nodes 381723
+center 0 axis 4 last 9 nodes 379824
+center 0 axis 4 last 10 nodes 374978
+center 0 axis 4 last 11 nodes 376058
+center 0 axis 4 last 12 nodes 383722
+center 1 axis 1 last 2 nodes 368982
+center 1 axis 2 last 2 nodes 267582
+center 1 axis 3 last 2 nodes 204198
+center 1 axis 4 last 2 nodes 160343
+center 1 axis 4 last 3 nodes 161378
+center 1 axis 4 last 4 nodes 158902
+center 1 axis 4 last 5 nodes 157224
+center 1 axis 4 last 6 nodes 159023
+center 1 axis 4 last 7 nodes 159494
+center 1 axis 4 last 8 nodes 158567
+center 1 axis 4 last 9 nodes 156243
+center 1 axis 4 last 10 nodes 154969
+center 1 axis 4 last 11 nodes 159407
+center 1 axis 4 last 12 nodes 157048
+none 12216595 nodes
+map 3 columns 71 rows 71
+center 0 axis 1 last 2 nodes 2774
+center 0 axis 2 last 2 nodes 1763
+center 0 axis 3 last 2 nodes 1208
+center 0 axis 4 last 2 nodes 840
+center 0 axis 4 last 3 nodes 849
+center 0 axis 4 last 4 nodes 834
+center 0 axis 4 last 5 nodes 847
+center 0 axis 4 last 6 nodes 837
+center 0 axis 4 last 7 nodes 835
+center 0 axis 4 last 8 nodes 880
+center 0 axis 4 last 9 nodes 848
+center 0 axis 4 last 10 nodes 879
+center 0 axis 4 last 11 nodes 864
+center 0 axis 4 last 12 nodes 835
+center 1 axis 1 last 2 nodes 18932
+center 1 axis 2 last 2 nodes 6278
+center 1 axis 3 last 2 nodes 2327
+center 1 axis 4 last 2 nodes 946
+center 1 axis 4 last 3 nodes 900
+center 1 axis 4 last 4 nodes 924
+center 1 axis 4 last 5 nodes 894
+center 1 axis 4 last 6 nodes 905
+center 1 axis 4 last 7 nodes 956
+center 1 axis 4 last 8 nodes 924
+center 1 axis 4 last 9 nodes 916
+center 1 axis 4 last 10 nodes 905
+center 1 axis 4 last 11 nodes 888
+center 1 axis 4 last 12 nodes 919
+none 52707 nodes
+map d columns 63 rows 63
+none 251416 nodes
+map s columns 61 rows 61
+none 1118579 nodes
+map u columns 15 rows 15
+none 41 nodes

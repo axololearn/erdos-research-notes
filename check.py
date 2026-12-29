@@ -66,7 +66,12 @@ def main():
         '600/check_witness',
         '711/rectangulos',
         '810/order14',
-        '810/energy'
+        '810/energy',
+        '711/desfase',
+        '711/curvas',
+        '711/centros',
+        '810/check_orbits',
+        '810/annuli'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")

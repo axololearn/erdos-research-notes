@@ -147,3 +147,13 @@ Report 31 on 644 gives the improved constant four for extracting traces. Its con
 * **1159** · [Report 1](notes/review-1159-1.md) · [Report 2](notes/review-1159-2.md) · [Report 3](notes/review-1159-3.md) · [Report 4](notes/review-1159-4.md)
 
 The local density and Cayley arguments each had two independent readings. For 810, reports 5 and 6 include separate implementations for the two lower-bound cases of the degree-six theorem. Report 7 checks both the complete tables and the example of order 14. A check for disabled Python assertions has since been added to the example. Reports 8 and 9 concern the obstruction in odd degree. Report 10 concerns the operator on cells. For 1159, the conic estimate and the private-point argument appear in reports 3 and 4. All these reports are AI reviews. Human verification is still needed.
+
+
+## Induced matchings, simultaneous blocking sets and further bounds
+
+* **711** · [Report 36](notes/review-711-36.md) · [Report 37](notes/review-711-37.md) · [Report 38](notes/review-711-38.md) · [Report 39](notes/review-711-39.md) · [Report 40](notes/review-711-40.md) · [Report 41](notes/review-711-41.md) · [Report 42](notes/review-711-42.md)
+* **778** · [Report 21](notes/review-778-21.md) · [Report 22](notes/review-778-22.md) · [Report 23](notes/review-778-23.md) · [Report 24](notes/review-778-24.md) · [Report 25](notes/review-778-25.md) · [Report 26](notes/review-778-26.md) · [Report 27](notes/review-778-27.md)
+* **810** · [Report 11](notes/review-810-11.md) · [Report 12](notes/review-810-12.md) · [Report 13](notes/review-810-13.md) · [Report 14](notes/review-810-14.md) · [Report 15](notes/review-810-15.md) · [Report 16](notes/review-810-16.md) · [Report 17](notes/review-810-17.md) · [Report 18](notes/review-810-18.md) · [Report 19](notes/review-810-19.md) · [Report 20](notes/review-810-20.md) · [Report 21](notes/review-810-21.md) · [Report 22](notes/review-810-22.md)
+* **1159** · [Report 5](notes/review-1159-5.md) · [Report 6](notes/review-1159-6.md) · [Report 7](notes/review-1159-7.md) · [Report 8](notes/review-1159-8.md) · [Report 9](notes/review-1159-9.md) · [Report 10](notes/review-1159-10.md) · [Report 11](notes/review-1159-11.md)
+
+For 810, reports 17 and 18 examine the balancing theorem, now with the order at least two also specified in its application. Reports 20 and 21 examine the random discretization, the spherical volume and the optimization. Report 22 covers the second term for triangle removal and the checks on small grids. For 1159, reports 9 and 10 examine the partition, and report 11 examines the refined estimate for one blocking set. These are independent AI readings. No claim of human verification or of priority over all other work is made.

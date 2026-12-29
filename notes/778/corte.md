@@ -1,6 +1,6 @@
 # Ataques necesarios en casi cada vértice de un corte prescrito
 
-29 de diciembre de 2026 UTC. Resultado parcial para [Erdős 778 (i)](https://erdosproblemaday.com/problem/778). Se acoplan [el potencial de bases](centro.md) y [las reservas en cascada](cascada.md). A diferencia del intento con un centro, aquí se sostiene la defensa roja durante toda la partida y los centros sobre los que se intentará completar la clique se eligen tras observar las primeras jugadas de ambos colores. Véase la [lectura independiente](../review-778-20.md).
+29 de diciembre de 2026 UTC. Resultado parcial para [Erdős 778 (i)](https://erdosproblemaday.com/problem/778). Se acoplan [el potencial de bases](centro.md) y [las reservas en cascada](cascada.md). A diferencia del intento con un centro, aquí se sostiene la defensa roja durante toda la partida y los centros sobre los que se intentará completar la clique se eligen tras observar las primeras jugadas de ambos colores. [Lectura adversarial de IA](../review-778-20.md), sin revisión humana ni formalización.
 
 ## Enunciado
 
@@ -80,7 +80,7 @@ La primera etapa acaba al quedar el núcleo B sin aristas libres grandes. Si ell
 
 Para cada $v\in U$ contar las aristas rojas grandes de v a B hasta este momento. Escoger los $m=\lceil x^8\rceil$ vértices con los menores conteos, con desempate arbitrario. Si alguno de ellos llega a $cn/s$ se habrá logrado la alternativa de gasto. La estrategia siguiente se aplica aun en ese caso.
 
-Para cada v elegido, retirar de la lista las bases que toquen el extremo en B de una arista roja grande o ya reservada desde v. Conservar sólo las bases azules según el cálculo de la primera etapa. Las bases de peso cero no aportaban nada ni a las uniones. Para la lista resultante usar un potencial $P_v'$ de las estrellas de [centro](centro.md#etapa-de-la-estrella). Cada base exige ahora las k aristas desde v a sus vértices. Se suman los pesos simples y se restan los de las parejas con coeficiente $2\mathbf1_{l\ge2}+x^{-3}\mathbf1_{l\ge1}$. Poner
+Para cada v elegido, retirar de la lista las bases que toquen el extremo en B de una arista roja grande o ya reservada desde v. Se incluyen como reservadas las aristas de todas las asignaciones anteriores, incluso las que ya se hayan jugado. Conservar sólo las bases azules según el cálculo de la primera etapa. Las bases de peso cero no aportaban nada ni a las uniones. Para la lista resultante usar un potencial $P_v'$ de las estrellas de [centro](centro.md#etapa-de-la-estrella). Cada base exige ahora las k aristas desde v a sus vértices. Se suman los pesos simples y se restan los de las parejas con coeficiente $2\mathbf1_{l\ge2}+x^{-3}\mathbf1_{l\ge1}$. Poner
 $$
                              P'=\frac hm\sum_v P_v' .
 $$

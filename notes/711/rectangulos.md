@@ -1,6 +1,6 @@
 # Cierres simultáneos de dos recorridos y diferencias con muchas representaciones
 
-29 de diciembre de 2026 UTC. Resultado parcial para [711](fuentes.md), continuación de [dos saltos](brazos.md) y [pesos](pesos.md). Se obtienen dos condiciones necesarias sobre las concentraciones que los resultados anteriores aún admiten. No se han excluido estas condiciones.
+29 de diciembre de 2026 UTC. [Revisión independiente de IA](../review-711-34.md) sin objeción invalidante. Resultado parcial para [711](fuentes.md), continuación de [dos saltos](brazos.md) y [pesos](pesos.md). Se obtienen dos condiciones necesarias sobre las concentraciones que los resultados anteriores aún admiten. No se han excluido estas condiciones.
 
 ## La tabla y el umbral
 
