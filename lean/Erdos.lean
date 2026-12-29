@@ -1,3 +1,10 @@
+import Erdos.P128Double
+import Erdos.P128Edge
+import Erdos.P128Five
+import Erdos.P128Half
+import Erdos.P128Seven
+import Erdos.P149Three
+import Erdos.P149Weight
 import Erdos.P151Cap
 import Erdos.P151Lift
 import Erdos.P151Price

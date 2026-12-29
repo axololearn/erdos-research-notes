@@ -1,0 +1,6 @@
+# Alcance de la comprobación formal
+
+* [P149Weight](../../lean/Erdos/P149Weight.lean) prueba sobre los reales la comparación que convierte la suma de recíprocos de Peng y Wu en la condición de pesos para colorear, el paso a la suma sobre la clique finita, el descuento uniforme y los cálculos de los presupuestos en grados seis a ocho y de las dos cotas para vecindades simples. No formaliza el teorema de Peng y Wu, el árbol de cambios, la estructura de las firmas ni su traducción al grafo de conflictos.
+* [P149Three](../../lean/Erdos/P149Three.lean) demuestra la contradicción por sumas sobre un conjunto finito para dos triángulos de [tres](tres.md), suponiendo los recuentos locales. Usa una recta tangente en vez de Cauchy. También prueba la cuenta de excesos en la clique universal, el caso límite de tamaños en Hall, el precio de los puntos exteriores para un solo triángulo central y las cotas de selección de la pareja y de excesos en el join con el pentágono. Las clasificaciones por Gallai, las propiedades de intersección de los triángulos, la deducción de los recuentos y la asignación efectiva de colores quedan en papel.
+
+No hay una formalización completa de ninguno de los enunciados para grafos. Las búsquedas de familias de cliques no se usan como prueba de una cota superior.

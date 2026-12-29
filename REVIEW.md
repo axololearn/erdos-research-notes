@@ -293,3 +293,10 @@ These are AI checks of written arguments and their scope. The references record 
 ## Erdős 19 on fifteen points
 
 The readings of the [triple argument](notes/review-19-ternas.md) and [matching table](notes/review-19-emparejamiento.md) cover the reductions used by the Python enumeration. The checks of the [list argument](notes/review-19-pares.md) and [coefficients](notes/review-19-pares-coef.md) include separate counts and small independent expansions. Two readings cover the [dense case](notes/review-19-densa.md) and [its colour requests](notes/review-19-treinta.md). These checks were done by AI agents. The finite graph generators and coefficient computations run separately from Lean.
+
+## Erdős 128 and 149
+
+* For 149 see the checks of [Gallai's decomposition](notes/review-149-gallai.md), [Hall's condition](notes/review-149-hall.md), [two disjoint triangles](notes/review-149-dos.md), [odd degrees](notes/review-149-impar.md), [local signatures](notes/review-149-bifurcacion.md), [switching weights](notes/review-149-cambios.md) and [the comparison of budgets](notes/review-149-interpolar.md). The moment certificate of Peng and Wu is an external input.
+* For 128 see the [two-layer argument](notes/review-128-doble.md), [second reading](notes/review-128-doble-coord.md), [rational certificates](notes/review-128-certificado.md), [adjacent vertices and final improvement](notes/review-128-arista-grafos.md), [numerical margins and their interpretation](notes/review-128-arista.md), [characteristic five](notes/review-128-cinco.md), [characteristic seven](notes/review-128-siete.md) and [two-sided costs](notes/review-128-censo.md).
+
+These are adversarial readings by AI agents. Their scope and dependence on prior theorems are stated separately.

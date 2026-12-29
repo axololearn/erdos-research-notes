@@ -2,6 +2,22 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 149 and strong edge colourings
+
+Write $k=\lfloor5d^2/4\rfloor$ for the version in the [catalogue](https://erdosproblemaday.com/problem/149), with d the maximum degree. We prove the following partial results.
+
+* For [even degrees at least six](notes/149/tres.md), k colours suffice through $2k+3$ edges per component. This includes every graph of maximum degree six on at most 31 vertices. For [odd degrees at least seven](notes/149/dos.md) the bound is $2k+2$ edges. Both cutoffs improve the [component bounds of Davis and Codex](https://itsdavis.com/solved-conjectures/results/erdos-nesetril/proof/) by one edge and also apply to minimal induced obstructions in the conflict graph.
+* For [triangle-free graphs without a copy of $K_{2,3}$](notes/149/bifurcacion.md) we obtain 45 colours in degree six and 61 in degree seven, with no order bound. Four-cycles are allowed.
+* For general graphs, [comparison of two existing criteria](notes/149/interpolar.md) gives upper bounds of 50, 69 and 91 in degrees six, seven and eight. We use [Peng and Wu, Theorem 4](https://doi.org/10.5281/zenodo.25143307) and the [switching argument of Davis and Codex](https://itsdavis.com/solved-conjectures/results/erdos-nesetril/degree-five-31/).
+
+See the [comparison with other bounds and a limitation of uniform weights](notes/149/frontera.md) and [formal coverage](notes/149/lean.md). The bounds leave open the original question for arbitrary graphs. The stronger parity target in odd degree is a different question.
+
+## Erdős 128 and sparse halves
+
+In every triangle-free and pentagon-free graph on n vertices we obtain a set of $\lfloor n/2\rfloor$ vertices spanning at most $n^2/94.2$ edges. The [reading guide](notes/128/lectura.md) explains the proof for arbitrary vertex masses and how to reproduce the [two final rational checks](experiments/128/residuo.py). We use the two layers and inductive comparison of [ToskElCalcetin](https://erdosproblemaday.com/submission/3gp8t7) and compare to the [previous uniform denominator 90 of Ameztoy](https://erdosproblemaday.com/submission/r05jsv). The proposed denominator 98 for this subclass remains open here.
+
+Other results include the [Cayley case in characteristic five](notes/128/cinco.md) using external classification and spectral results, a [range in characteristic seven](notes/128/siete.md) and a [study of both sides of a partition](notes/128/volumen.md). See [prior work](notes/128/frontera.md) and [formal coverage](notes/128/lean.md). The [original question](https://erdosproblemaday.com/problem/128) allows pentagons.
+
 ## Erdős 19 on fifteen points with pairs and triples
 
 Consider a finite linear space on fifteen points, all of whose lines have size two or three. We prove that its lines can be properly coloured using fifteen colours under **either** of the following assumptions.

@@ -1,0 +1,8 @@
+# Segunda lectura de la cota sin pentágonos
+
+29 de diciembre, 20:59 UTC. Revisé la [prueba](128/doble.md) y reproduje [el certificado](../experiments/128/certifica.py). No encontré una objeción a la cota de 48 más 32 raíces de dos bajo ambas exclusiones de ciclos.
+
+* Al expandir $Q_H(1-\xi)$, cada término de grado se cancela con la cota en las aristas a J. Cambiar al complemento cuando sea más barato en la mitad no requiere una segunda hipótesis inductiva. Los costes no están normalizados dos veces.
+* En $e=py_0$ la diferencia es $p(sq+kp(4p-1)/4-p/k)$, con discriminante negativo en la variable p al dividir por p. La otra desigualdad cuadrática usa el k exacto, sin redondear. El promedio sobre vértices es la media cuadrática de grados normalizados a ambos lados de (4). La suma de grados de la capa I cuenta cada arista que sale una vez. El término al completar el cuadrado tiene signo favorable por $2z<ep$.
+* En la segunda separación el coste de quitar la fracción de L cuenta las aristas de L a I y a R. La fórmula con $l_0$ usa $e/u=p+B/u$. Cuando $l_0$ pudiera ser no positivo, se usa sólo el extremo U. En la otra rama $l>r$ permite descartar un término positivo en (5).
+* La sustitución da $U=s+r$. Verifiqué los signos del caso $W>0$ para decidir el máximo M. En el programa la transformación a Bernstein escala por un común positivo en cada coordenada. Los dos extremos de cada fila de promedios se recogen en orden inverso en la derecha. Se recorren ambas ramas, y una sola alternativa de la disyunción debe cubrir la caja completa. Se reprodujeron 58 cajas terminales con profundidad máxima 15. No es una comprobación formal de esta parte.
