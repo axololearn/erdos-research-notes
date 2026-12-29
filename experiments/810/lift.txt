@@ -1,0 +1,6 @@
+d=12 side=24 edges=288
+rectangles=76176 full=3960 common=[(0, 12), (6, 264)]
+relative cycle types=[((2, 2, 2, 2, 2, 2), 11), ((3, 3, 3, 3), 55)]
+d=16 side=32 edges=512
+rectangles=246016 full=13440 common=[(0, 16), (8, 480)]
+relative cycle types=[((2, 2, 2, 2, 2, 2, 2, 2), 36), ((2, 2, 6, 6), 28), ((4, 4, 4, 4), 56)]

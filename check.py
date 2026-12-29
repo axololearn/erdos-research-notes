@@ -71,7 +71,13 @@ def main():
         '711/curvas',
         '711/centros',
         '810/check_orbits',
-        '810/annuli'
+        '810/annuli',
+        '711/hiperbola',
+        '711/cuadrados_primos',
+        '711/arbol_digitos',
+        '810/order16',
+        '810/lift',
+        '810/recheck28'
     ]
     for relative in scripts:
         path = ROOT/"experiments"/(relative+".py")
@@ -127,6 +133,20 @@ def main():
                 if trace.splitlines()!=(d/(expected+".txt")).read_text(encoding="utf8").splitlines():
                     raise SystemExit("Mismatch in "+expected)
                 print("  matched",len(trace.splitlines()),"lines",flush=True)
+            for name,opts,sizes in [
+                ("signed",[],[20,24]), ("blocks",[],[28]),
+                ("blocks",["-DPREFIX_CHECK"],[32]), ("models",[],[None])
+            ]:
+                path=Path(tmp)/name
+                subprocess.run([compiler,"-std=c++17","-O3",*opts,str(d/(name+".cpp")),"-o",str(path)],check=True)
+                for size in sizes:
+                    expected=name+("" if size is None else str(size))
+                    print("Checking 810 with",expected,flush=True)
+                    args=[] if size is None else [str(size)]
+                    trace=subprocess.check_output([str(path),*args],cwd=ROOT,encoding="utf8")
+                    if trace.splitlines()!=(d/(expected+".txt")).read_text(encoding="utf8").splitlines():
+                        raise SystemExit("Mismatch in "+expected)
+                    print("  matched",len(trace.splitlines()),"lines",flush=True)
     else:
         print("For the perfect B-colouring computations use --810 or --810-all.")
 

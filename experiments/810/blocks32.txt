@@ -1,0 +1,6 @@
+8 8 8 8 | 0 candidates, 0 solutions | 1 5 80 2 0 |
+7 7 3 3 3 3 3 3 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 |
+6 6 6 6 2 2 2 2 | 0 candidates, 0 solutions | 1 2 54 288 0 0 0 0 0 |
+6 6 2 2 2 2 2 2 2 2 2 2 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 0 0 0 0 |
+5 5 5 5 3 3 3 3 | 0 candidates, 0 solutions | 1 0 0 0 0 0 0 0 0 |
+4 4 4 4 4 4 4 4 | 2 candidates, 0 solutions | 1 1 856 15796 2458 2 2 2 2 | 5=2

@@ -1,0 +1,5 @@
+primo, árboles, ocupaciones en (t,y), densidad 3 81 42 14/27
+primo, árboles, ocupaciones en (t,y), densidad 5 15625 7125 57/125
+techo, óptimos por exponentes 1, 2, 3 y sin límite 1000 [(935, '162/935'), (819, '56/351'), (945, '536/3645'), (945, '536/3645')]
+techo, óptimos por exponentes 1, 2, 3 y sin límite 10000 [(8645, '24/247'), (9009, '112/1287'), (9009, '112/1287'), (9009, '112/1287')]
+techo, óptimos por exponentes 1, 2, 3 y sin límite 100000 [(95095, '144/2717'), (94185, '224/4485'), (94185, '224/4485'), (94185, '224/4485')]

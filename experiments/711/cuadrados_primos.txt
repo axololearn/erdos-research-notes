@@ -1,0 +1,12 @@
+p, mínimo, máximo, media 3 4 5 14/3
+p, mínimo, máximo, media 5 9 13 57/5
+p, mínimo, máximo, media 7 16 22 148/7
+p, mínimo, máximo, media 11 36 51 546/11
+p, mínimo, máximo, media 13 49 72 889/13
+p, mínimo, máximo, media 17 81 119 1953/17
+p, mínimo, máximo, media 19 100 145 2710/19
+p, mínimo, máximo, media 23 144 210 4764/23
+x, duplicados, retirados, ganancia logarítmica 997 6 2 -2.56721
+x, duplicados, retirados, ganancia logarítmica 9973 13 4 -2.61048
+x, duplicados, retirados, ganancia logarítmica 99991 29 10 -2.73397
+P, y elegido, duplicados, retirados, bits mínimos 9999999967 14000 1651 603 43

@@ -1,0 +1,14 @@
+Paley 19 order 20 additional 0 covers 0
+Paley 23 order 24 additional 0 covers 0
+Paley 31 order 32 additional 0 covers 0
+Paley 43 order 44 additional 0 covers 0
+Paley 47 order 48 additional 0 covers 0
+Paley 59 order 60 additional 0 covers 0
+doubled witness 12 order 24 additional 1 covers 0
+doubled witness 16 order 32 additional 1 covers 0
+iterated Paley 3 order 32 additional 1 covers 0
+iterated Paley 7 order 32 additional 1 covers 0
+iterated Paley 11 order 24 additional 1 covers 0
+iterated Paley 11 order 48 additional 1 covers 0
+iterated Paley 19 order 40 additional 1 covers 0
+iterated Paley 23 order 48 additional 1 covers 0

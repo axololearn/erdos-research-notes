@@ -2,13 +2,15 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+In the perfect bipartite variant of problem 810, [complementary row and column pairs](notes/810/gemelos.md) are forced at order twice the degree. This determines the minimum side length at degrees [eight](notes/810/ocho.md), [twelve and sixteen](notes/810/firmados.md) and excludes equality at [twenty, twenty-four](notes/810/firmados.md), [twenty-eight and thirty-two](notes/810/ciclos.md). For 711, [a construction using prime powers](notes/711/unidades.md) improves the lower bound for the interval required for distinct multiples.
+
 For problem 810 the [three-annulus construction](notes/810/coronas.md) gives at least a constant times $n^2(\log n)^{1/4}\exp(-2\sqrt{\log(4/3)\log n})$ edges even with induced matchings. It gives a second term for triangle removal. For problem 1159 we give [one blocking set](notes/1159/resto.md) and [a partition into many blocking sets](notes/1159/colores.md) in every sufficiently large projective plane, with logarithmic upper bounds on the number of points per line.
 
 For problem 810 we determine [the degree-six case $f(6)=14$](notes/810/seis.md) of the perfect B-colouring parameter, [exclude $2d-1$ for $d\ge3$](notes/810/perfectas.md) and give a [local density bound](notes/810/mitad.md) for general colourings. For problem 1159 any set that meets each line in one to four points in a plane of prime order has [a power saving on every conic](notes/1159/conicas.md).
 
 For problem 644 a [sublinear upper bound](notes/644/contraccion.md) holds under any fixed Helly bound. We also obtain [necessary conditions for linear examples](notes/644/varios.md) without a Helly hypothesis. The [parity result](notes/644/rango-afin.md) gives the three-quarter coefficient for seven sets in two classes of affine families. We also prove a [bound of $\lfloor 77k/100\rfloor+7$ for eight sets](notes/644/limite77.md). For problem 778(i) our [simultaneous strategy](notes/778/densidad.md) gives Bob a win for a set of board sizes of natural density one. The [sharper estimate](notes/778/cascada.md) leaves $O(N\log\log N/\log N)$ possible exceptions up to $N$. The [ratio theorem](notes/600/dobles.md) gives $F_3(n)\le(23/12) F_2(n)$ for $n\ge3000$. The [triangle extraction theorem](notes/600/extraccion.md) determines the worst-case order of a deletion cost related to problem 600. For 153 we prove a [universal lower bound of 30.672](notes/153/extremos.md). **None of these results settles the full corresponding Erdős problem.**
 
-The proofs and adversarial reports are in Spanish. See [review history](REVIEW.md) and [reproduction and provenance](#reproduction-and-provenance). The default Python checks use only the standard library. The proof for eight sets requires the Python package z3-solver. The nine-vertex game certificate and the two proofs by computation in 810 use a C++17 compiler such as GCC or Clang. To run the main checks from the repository root with Python 3.10 or newer, use a virtual environment and the following commands.
+The proofs and adversarial reports are in Spanish. See [review history](REVIEW.md) and [reproduction and provenance](#reproduction-and-provenance). The default Python checks use only the standard library. The proof for eight sets requires the Python package z3-solver. The nine-vertex game certificate and the exhaustive searches in 810 use a C++17 compiler such as GCC or Clang. To run the main checks from the repository root with Python 3.10 or newer, use a virtual environment and the following commands.
 
 ~~~sh
 python3 -m pip install z3-solver
@@ -40,6 +42,10 @@ A [multiplier restriction](notes/810/multiplicadores.md) and a [norm bound](note
 
 The [lower bound](notes/810/coronas.md) uses the geometry of [Hunter, Theorem 1](https://arxiv.org/pdf/2507.05231#page=2) with a different discretization. A random line in a finite vector space selects three cosets in three thin annuli. Conditional on selecting any particular edge, the line is still uniform. This gives the factor $\sqrt d$ in the stated dimension range. In particular with $L=\log(1/\epsilon)$ the triangle removal parameter satisfies $\log(1/\delta(\epsilon))\ge(L^2+L\log L)/(4\log(4/3))-O(L)$. The [finite checks](experiments/810/annuli.py) verify incidences and induced matchings on five grids.
 
+For every fixed positive density, a properly coloured matrix with n colours contains [all small tournaments](notes/810/torneos.md) within one matching when an arc means that the indicated cross entry is present. The arcs can be required to have distinct colours. In a B-colouring all the reverse entries are then absent. The argument does not force a pair of opposite arcs.
+
+For the perfect variant, the [complementary pair theorem](notes/810/gemelos.md) reduces equality $f(d)=2d$ to a partition of a signed Latin square. It requires $4\mid d$ for $d>2$. We obtain [$f(8)=16$](notes/810/ocho.md), [$f(12)=24$, $f(16)=32$, $f(20)\ge41$, $f(24)\ge49$](notes/810/firmados.md), and [$f(28)\ge57$, $f(32)\ge65$](notes/810/ciclos.md). The positive cases can be verified by inspecting the rectangles directly with [order16.py](experiments/810/order16.py) and [lift.py](experiments/810/lift.py). The negative cases use exhaustive search with two different reductions. The flag --810 reproduces the four negative computations. The separate [model experiment](experiments/810/models.cpp) tests a fixed diagonal in several explicit matrices and is only exploratory.
+
 These results leave open both superlinearity of $f(d)$ and the existence of a positive density in the original problem.
 
 ## 1159 · Blocking sets and low-degree curves
@@ -49,6 +55,8 @@ In the Desarguesian plane of prime order p, suppose S meets each line in one to 
 If the lines with two or three points of S leave a point of S uncovered and number at most $(31/18-\epsilon)p$, then [all uncovered points lie on one absolutely irreducible cubic](notes/1159/privados.md), and all its smooth rational points belong to S for sufficiently large p. This leaves open whether an absolute upper bound on the line intersections can always be achieved.
 
 The [order-thirteen computation](notes/1159/simetria.md) reproduces an existing restriction on projective symmetries. For arbitrary planes of order q put $x=\log q$, $y=\log x$ and $z=\log y$. Using [pencils](notes/1159/haces.md), [packings](notes/1159/empaquetamiento.md), [two stages](notes/1159/segundo.md), [layers](notes/1159/capas.md) and [a variable threshold](notes/1159/movil.md) gives [a set meeting every line](notes/1159/resto.md) in at least one and at most $\lceil e x-(e+1/2)y+\beta y/z\rceil$ points for any fixed $\beta>1$ and sufficiently large q. The [selection lemma](notes/1159/residuo.md) also gives [a partition](notes/1159/colores.md) into at least $q/(x-y+C_\epsilon)$ blocking sets with at most $e x-(e-1/2-\epsilon)y$ points per set on each line for any fixed $\epsilon>0$.
+
+For [translation planes](notes/1159/traslacion.md) we study [André planes](notes/1159/normas.md), [the choice of twists](notes/1159/ataque.md), [changes of coordinates](notes/1159/cambios.md) and [cosets](notes/1159/cosets.md). The [monodromy argument](notes/1159/monodromia.md) and [ramification analysis](notes/1159/ramificacion.md) exclude concentration on [curves of bounded degree](notes/1159/curvas.md) in a family of these planes. For fixed $D\ge2$, $p\equiv1\bmod D!$ prime tending to infinity and $q=p^{p-1}$, a set meeting each line in at most C points has at most $(2+o_D(1))Cq/p$ affine points on each absolutely irreducible curve of degree at most D in the indicated coordinates. This excludes a construction by a union of $o(p)$ such curves for fixed C.
 
 ## 600 · The worst-case cost of lowering the triangle cap
 
@@ -135,7 +143,16 @@ Without any Helly bound, if $\tau\ge\epsilon k$ then for any fixed h there is a 
 
 More generally, call a subfamily q-critical if it is inclusion-minimal among families needing more than q points. For fixed q the [weighted selection argument](notes/644/varios.md) shows that a linear example must have at least $\lfloor\epsilon k/(2(q+1))\rfloor$ pairwise row-disjoint q-critical subfamilies of size greater than $c q\log\log k$, for some $c>0$ depending on $\epsilon$. This includes q equal to two. See the [separation example](notes/644/criticas.md) and the [exact checks of the weight updates](experiments/644/critical.py).
 
-## 711 · A restriction on short unions of progressions
+## 711 · A lower bound and restrictions on short unions of progressions
+
+Let $P(n)$ be the shortest interval length in consecutive integers guaranteeing distinct multiples for every prime up to n, regardless of the starting point. Write R for the largest number of consecutive odd primes starting at three whose product is at most n and $\theta=\log_2(4/3)$. The [two-digit construction](notes/711/cuadrados-primos.md) gives
+
+$$
+ P(n)\ge n2^{R/2}\exp\left(\left(\frac{\log 2}{2\theta}+o(1)\right)
+             \frac{(\log n)^\theta}{(\log\log n)^2}\right).
+$$
+
+This refines the lower-bound argument of [Chen and Korsky, Theorem 1.3 and §5](https://arxiv.org/pdf/2607.26450v2#page=6), preserving its leading constant. A [tree of digits](notes/711/arbol-digitos.md) and the [restriction to units](notes/711/unidades.md) give $P(n)\gg n 2^{B(x)/2}/\sqrt{\log n}$ with all profitable levels in the stated model, where $B(x)$ and x are defined in the tree argument. We also give an [optimality criterion for the second digit](notes/711/segunda-cifra.md) and a [different construction using a hyperbola](notes/711/hiperbola.md). The upper bound asked for by Erdős remains open.
 
 The [exact hypotheses](notes/711/extremos.md) involve M prime steps of comparable size, progressions of length L in one short interval and a union of cardinality at most M. When $M=n^{1+o(1)}$ and $L=n^{1/3+o(1)}$, certain three-edge paths in the incidence graph must then have at least $M^{2-o(1)}$ distinct endpoint pairs. This is the largest possible exponent, conditional on the assumed configurations. A [weighted statement](notes/711/distribucion.md) rules out concentrating positive probability on a set smaller by any fixed power of n under the specified sampling rule. The arguments use a [joint moment over multiplicative characters](notes/711/cocientes.md). See the [first counting estimate](notes/711/colas.md), [intermediate divisors](notes/711/divisores.md) and [background](notes/711/fuentes.md). This does not lower the known exponent for arbitrary intervals.
 
@@ -188,6 +205,8 @@ The [one-centre estimate](notes/778/centro.md) leads to a [strategy for an entir
 ### The two sides of a prescribed cut
 
 The [blue strategy](notes/778/reloj.md) is combined with [exposure](notes/778/exposicion.md), [promotion](notes/778/promocion.md) and [two-sided control](notes/778/bilateral.md). The [label estimate](notes/778/etiquetas.md) and [tuples](notes/778/tuplas.md) give restrictions on possible red threats. In the critical range stated in [the price argument](notes/778/precio.md), Bob can get a blue clique of size s and ensure that each red clique of size $s+1$ has at least a constant times $\log\log n$ vertices on each side of his prescribed cut. This leaves open whether he can exclude all such red cliques.
+
+The [stopping threshold](notes/778/parada.md) and [interpolation](notes/778/interpolacion.md) extend the cut strategy down to mass $C n^2/\log n$. In another range we study [the remaining free edges](notes/778/huecos.md). [Allocating pairs during the game](notes/778/turnos.md) forces each surviving red clique to have had many previous contacts with related threats. Excluding all of these cliques would require a further argument.
 
 ### Completing a free star
 

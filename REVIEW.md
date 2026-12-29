@@ -157,3 +157,13 @@ The local density and Cayley arguments each had two independent readings. For 81
 * **1159** · [Report 5](notes/review-1159-5.md) · [Report 6](notes/review-1159-6.md) · [Report 7](notes/review-1159-7.md) · [Report 8](notes/review-1159-8.md) · [Report 9](notes/review-1159-9.md) · [Report 10](notes/review-1159-10.md) · [Report 11](notes/review-1159-11.md)
 
 For 810, reports 17 and 18 examine the balancing theorem, now with the order at least two also specified in its application. Reports 20 and 21 examine the random discretization, the spherical volume and the optimization. Report 22 covers the second term for triangle removal and the checks on small grids. For 1159, reports 9 and 10 examine the partition, and report 11 examines the refined estimate for one blocking set. These are independent AI readings. No claim of human verification or of priority over all other work is made.
+
+
+## Complementary pairs, prime powers and curves in translation planes
+
+* **711** · [Report 43](notes/review-711-43.md) · [Report 44](notes/review-711-44.md) · [Report 45](notes/review-711-45.md) · [Report 46](notes/review-711-46.md) · [Report 47](notes/review-711-47.md)
+* **778** · [Report 28](notes/review-778-28.md) · [Report 29](notes/review-778-29.md) · [Report 30](notes/review-778-30.md)
+* **810** · [Report 23](notes/review-810-23.md) · [Report 24](notes/review-810-24.md) · [Report 25](notes/review-810-25.md) · [Report 26](notes/review-810-26.md) · [Report 27](notes/review-810-27.md) · [Report 28](notes/review-810-28.md) · [Report 29](notes/review-810-29.md) · [Report 30](notes/review-810-30.md) · [Report 31](notes/review-810-31.md)
+* **1159** · [Report 12](notes/review-1159-12.md) · [Report 13](notes/review-1159-13.md) · [Report 14](notes/review-1159-14.md) · [Report 15](notes/review-1159-15.md) · [Report 16](notes/review-1159-16.md) · [Report 17](notes/review-1159-17.md) · [Report 18](notes/review-1159-18.md)
+
+For 810, report 23 checks the tournament argument including the selection inequality. Reports 24–27 cover the eight-colour example, the obstruction for involutions and the complementary pair theorem. Reports 28–31 examine the witnesses and the exclusions by exhaustive search. For 711, reports 43–47 cover the hyperbola construction, the two-digit transformation, the random tree, the criterion at the second digit and the restriction to units. For 778, reports 28–30 address the stopping rule, the free edges and the dynamic allocation. For 1159, reports 12–18 address the translation planes and their restrictions on algebraic constructions. All are AI reviews. No independent human review is claimed.
