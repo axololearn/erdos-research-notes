@@ -1,0 +1,15 @@
+# Prueba de la corona única
+
+30 de diciembre de 2026 UTC. [Una corona](810/una-corona.md) pasa. Las filas y columnas viven en copias distintas aunque dos enteros codificados sean iguales y un color sea cero. La paleta de diferencias impide las dos esquinas cruzadas a la vez. Al separar clases de color no puede introducirse ninguna igualdad nueva.
+
+En la codificación entera hay a lo sumo cuatro veces el máximo absoluto de coordenada en los coeficientes de una relación de progresión y a lo sumo tres en la de suma. Si la combinación de los números codificados es cero, el término constante es divisible por la base y por tamaño es cero. Eliminarlo y dividir da todas las demás coordenadas incluso con signos negativos. No hace falta transportar la norma a los enteros.
+
+Dadas x,y, sobre cada W las dos condiciones de pertenencia tienen probabilidad conjunta constante $h^{2d}$. Incluso cuando los índices de dos clases coinciden la probabilidad es la misma, pues las elecciones de A,D son independientes. Las expectativas de los otros elementos usan sólo linealidad. El condicionamiento no cambia la ley de la recta y $ph=p^{1/d}$ crece tomando el límite en p para n,d fijos. Al pasar de esperanza al umbral, superar n exige al menos n elementos **adicionales** en esa lista. El conteo de vectores cortos no requiere independencia con las tres listas. Las fronteras de las bolas y las coronas son nulas para las sumas de Riemann.
+
+Con $w=cd$ se puede tomar c menor que $1/(2\pi e)$ para la cota de volumen asintótica. Del cociente de las ecuaciones de normalización resulta $r^{d-2}=2L^2/(dw)$. El factor $d^{-1}$ en ese cociente produce el término $-2\log d/d$ en $r^2/4$. En la lente se gana $v_{d-1}/v_d$ y se pierde d al truncar el intervalo. El margen $1-s>0$ absorbe el desplazamiento del extremo y el error cuadrático de Taylor multiplicado por d es acotado. Verifiqué $C_{.37}=.73791945538\ldots$ y $\gamma_{.37}=11/252$. Las consultas por 810, rainbow C4, Ruzsa–Szemerédi, bolas y las constantes .738 y .7379 no localizaron la combinación específica, sin certificación de prioridad.
+
+## Adenda de Hunter y Lean
+
+En [Hunter §4](https://arxiv.org/pdf/2507.05231#page=10) el lema 4.2 pide dos conjuntos de n elementos, $cn^2$ parejas admisibles y a lo sumo n sumas. El relleno de X y Z no se incorpora al conjunto de parejas E. Por tanto ni las sumas ni el tamaño de E cambian y retirar el relleno tras el lema conserva las parejas. El conjunto A residual es no vacío y eligiendo $a\in A$ se tiene $2a-(B+B)\subset A+A-B-B$. El teorema 3 de la misma página se aplica al propio B, contenido en las diferencias sin progresiones. La inversión de la cuarta potencia y el paso por monotonía de $r_3$ se sostienen.
+
+En P810Shell, unique da unicidad de la diferencia, rainbow da la matriz de P810Centers (incluida la condición de emparejamiento) y separated aplica la ley del paralelogramo usando el R del módulo como cota del **cuadrado** de la norma. La formulación de NoTriple fuerza $v=0$ aun si $z+v=z-v$ en el grupo ambiente, inocuo en enteros y vectores reales. La malla y la estimación de volúmenes no se formalizan allí. Sin objeción.

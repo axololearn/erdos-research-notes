@@ -2,9 +2,17 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Pentagon covers, rainbow rectangles and Steiner systems
+
+* [Problem 64](notes/64/solapados.md). Every nonempty finite simple cubic graph with each vertex on at least one pentagon has a cycle of length a power of two. Intersections and triangles are allowed. The [bibliography](notes/64/frontera-giros.md) credits Gebendorfer's earlier first-return method for even rings. [Section 7](notes/64/solapados.md#7-se-puede-suprimir-la-hipótesis-sobre-triángulos) treats triangles. For a graph of minimum degree at least three the same conclusion holds given a [spanning disjoint union of pentagons](notes/64/factor-general.md). There is also a [packing result for vertex replacements](notes/64/giros.md) and a [reduction with two deficient vertices](notes/64/pieza.md).
+* [Problem 810](notes/810/balance-0310.md). A [one-shell construction](notes/810/una-corona.md) gives at least $c n^2(\log n)^{11/252}\exp(-0.738\sqrt{\log n})$ edges for all sufficiently large orders. In the [perfect matching variant](notes/810/reflexiones.md) the minimum side length is at least $2d+\Omega(d/\log^2d)$.
+* [Problem 835](notes/835/balance2.md). For even $k\ge16$, the union of at least $0.41k$ pairwise disjoint Steiner systems $S(k-1,k,2k)$ on the same points is [connected by single-element swaps](notes/835/maximo.md). The question of existence remains open here.
+
+These are partial results. The formal and computational checks have narrower scopes specified in the notes.
+
 ## Convex heptagons, sparse halves and distances
 
-* [Problem 107](notes/107/balance-0030.md). Eight specified order types have maximum ordered expansion size 32 under the stated sign constraints. The [cell tests](notes/107/celdas-libres.md) exclude local replacements of size two through eleven in the tabulated examples even when the new points have no prescribed common slope. See [reproduction instructions](notes/107/reproduccion.md). A general configuration on 33 points need not arise this way.
+* [Problem 107](notes/107/balance-0030.md). Eight specified order types have maximum ordered expansion size 32 under the stated sign constraints. The [cell tests](notes/107/celdas-libres.md) exclude local replacements of size two through sixteen in the tabulated examples even when the new points have no prescribed common slope. See [reproduction instructions](notes/107/reproduccion.md). A general configuration on 33 points need not arise this way.
 * [Problem 128](notes/128/relevo-dual.md). For each side of a partition, measure the minimum internal degree a and the minimum degree into it from the opposite side b as fractions of the receiving side. Positive a and $a+4b\ge2$ on both sides give a [classification](notes/128/extremo.md), and the sparse half follows if either a exceeds $1/8$. The finite formulation uses the floor when the order is odd.
 * [Problem 982](notes/982/rotacion.md). A strictly convex polygon on $ht$ vertices invariant under a rotation of order $h\ge24t$ has a vertex determining at least $\lfloor ht/2\rfloor$ positive distances. The case of two radii uses Zhou's result. An independent [rank estimate](notes/982/rango.md) applies under a deletion hypothesis.
 

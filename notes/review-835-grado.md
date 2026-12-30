@@ -1,0 +1,22 @@
+# Control del rango de las pruebas alternadas
+
+30 de diciembre de 2026 UTC. Leí [grado §§1–4](835/grado.md). No encontré un defecto en la demostración de rango.
+
+* Para U fijo los r-conjuntos se forman en $n=2r+d$ puntos. Toda extensión de un conjunto de r−1 puntos admite $n-r+1=k+1$ posibilidades, exactamente una de cada sistema. Se anulan sobre esas extensiones los dos vectores enteros usados, incluso en el caso de $p a_c-1$.
+* En la capa de peso r−1, DE tiene término diagonal $n-r+1$, ED tiene $r-1$, y cualquier sustitución por un punto fuera del conjunto aparece una vez en ambos. Por tanto $\|Ev\|^2=\|Dv\|^2+(n-2r+2)\|v\|^2$ sobre racionales. Si r=1 se interpreta D desde la capa vacía como cero. El núcleo racional en la capa r tiene así el tamaño requerido. Entre los $b_i-1$ puntos anteriores a $b_i$ hay $b_i-i$ exteriores a B, y a lo sumo i−1 ya se usaron. Los compañeros pueden elegirse. Cualquier transversal distinto de B reemplaza algún elemento por uno más pequeño, así que el pivote de B sí es final y de valor unidad. El argumento triangular da generación entera, sin identificarla con el núcleo completo en característica q.
+* Si una diferencia de orden r del producto con un marcador contribuye, S tiene que ocupar parejas distintas. Fijadas éstas, los restantes signos son los de la diferencia de orden r−j, salvo un signo global. Esto basta para aplicar la ortogonalidad y obtener el umbral de l. En la cuenta de extensiones de $\Delta_L f$ el núcleo fijado tras incluir U tiene tamaño k−i en cada transversal. Como i es positivo vale la uniformidad de diseño y como l es positivo la suma con signos se anula. Contener ambas puntas da cancelación propia aun módulo dos. Restan h+d+i puntos para elegir i, y la constante de la diferencia no nula fuerza divisibilidad.
+* Para $i=q^j$ el coeficiente binomial satisface módulo q que se lee la cifra j de $h+d+q^j$. La cifra sólo es cero si la de $h+d$ era q−1, también en caso de propagación de acarreos. El argumento de la siguiente potencia cubre tanto d=0 como la frontera $h=d+1$. Comprobé los siete enteros del caso k=16 mediante combinaciones exactas. La comparación con los vectores sin puntos prescritos usa el antecedente citado allí y no es una entrada de esta prueba.
+
+## Extensión
+
+El mismo argumento sirve para todo $0\le d\le t$ que cumpla, escribiendo $a=v_q(d+1)$,
+$$
+   q^{a+1}\left(1+\left\lfloor(d+1)/q^{a+1}\right\rfloor\right)>t+1.
+$$
+Si $h<q^a$, Q divide $d+1$ pero no h. Si $h\ge q^a$, la divisibilidad forzada exigiría un múltiplo de $q^{a+1}$ en $(d+1,t+1]$. Así en k=16 y módulo tres también se obtienen los valores d=5 y d=6.
+
+## Adenda a §§5–7
+
+El criterio de §5 reproduce el de esta revisión. En §6 supongo el complemento y la cancelación de Bernabeu Navarrete como en la nota. La paridad impar de k−1 y k−3 hace que al complementar la evaluación se invierta el signo. Para (3) sumo las cuatro extensiones de i,j, obteniendo $4b+3(a_i+a_j)+\sum a_l$. El complemento da $2b+\sum a_l$, de modo que $b=0$ y $\sum a_l=0$. Entonces $\sum_{j\ne i}Z_{ij}=6a_i-\sum a_j=0$. Las multiplicidades congruentes dan 9,9 y 12 aristas activas. Al intercambiar dos etiquetas con una sola usada basta mantener dos puntos libres que eviten a ambas, posibles entre los otros tres. Para dos usadas en parejas distintas la identidad de determinantes tiene el signo indicado. Transponer preserva los valores orientados si ij es inactiva, luego conjugando por una transposición de otra inactiva se transporta esa inactividad. Sustituir una exterior por una cruzada deja al menos un punto libre de H disponible en cada paso, pues $|H|>m+2$ y se usan a lo sumo m. La ecuación con origen en H suprime los otros términos internos a H y conserva exactamente los c con orientación elegida. En m+1 exteriores se anulan por las tres ecuaciones de oposición. Reproduje ambos productos finales de §7 dividiendo por m en cada etapa, incluyendo el último con 496 en vez de 256 aristas.
+
+Para §7, cada sistema cuenta $\lambda_{t-1}-\lambda_t$ bloques por cada elección de una punta y exclusión de la otra. Sus restricciones tienen soportes disjuntos aun antes de reducir módulo tres. Las sumas sobre extensiones son idénticas para ambas puntas antes de restar, pues las comunes se excluyen simétricamente. El marcador da $h\le t-2$. En particular si t fuese 2 o 3 las hipótesis ya resultarían imposibles. Con d cero y $Q>h$ mínimo, $Q\mid h+1$ fuerza igualdad por tamaño, así que de 2 a 5 sólo sirve h igual a dos. Sin objeción.

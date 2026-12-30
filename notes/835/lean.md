@@ -63,3 +63,27 @@ En papel queda el paso desde la definición del grafo a la estructura de inciden
 ### Desde los dos presupuestos normalizados
 
 Se amplió la parte algebraica con P835Normalize, comprobado al recompilar juntos los once módulos P835 el 29 de diciembre de 2026 UTC. El teorema Erdos.P835.Line.no_raw_cut usa propext, Classical.choice y Quot.sound. Su estructura Raw parte del dominio de los grados, el presupuesto de vértices puros y el de triángulos mixtos de [conectividad §2](conectividad.md), expresados en las variables a,d,y,z normalizadas por c. Así se deducen también en Lean las dos versiones de la cota de enlaces que antes entraban por LinkData. Las hipótesis CoreData y los rangos de los parámetros siguen siendo datos. El recuento de triángulos, la obtención de núcleos mixtos desde una desconexión y sus restricciones de grados y mayorías siguen únicamente en papel.
+
+## Cuatro emparejamientos disjuntos que conmutan
+
+30 de diciembre de 2026 UTC. [P835Orbit](../../lean/Erdos/P835Orbit.lean) compilado con lake build Erdos.P835Orbit. La consulta #print axioms de Erdos.P835.Orbit.multiple da propext, Classical.choice y Quot.sound.
+
+Se comprueba la obstrucción de [dos tamaños §2](dos-tamanos.md) aplicada a cuatro involuciones de los apartados 2 y 6. La hipótesis Compatible exige involuciones y conmutación de cada par. La separación se expresa por cinco imágenes distintas al incluir la identidad. El conjunto finito S debe contener la órbita de cada punto propio, lo que se cumple para el universo finito de los emparejamientos. La conclusión es divisibilidad de su talla por ocho. Se induce sobre la lista de generadores para probar que toda órbita tiene cardinal divisor de 16. Su tamaño mínimo es cinco y se suman por retirada de órbitas enteras. No se usa clasificación de grupos. El argumento de Turán, los sistemas derivados de ternas y los recuentos de fronteras siguen en papel.
+
+## Torneo de signos de filas
+
+30 de diciembre de 2026 UTC. [P835Rows](../../lean/Erdos/P835Rows.lean) se compiló con lake build Erdos.P835Rows. La consulta #print axioms para Erdos.P835.Rows.no_three dio propext, Classical.choice y Quot.sound.
+
+Frame codifica las filas extendidas de [cambios §4](cambios.md), tras identificar por una biyección común el dominio de las dos posiciones y Z con el alfabeto de colores X. Para cada par de índices distintos las dos primeras posiciones se llenan con esos índices en orden y las restantes no cambian si se invierten. Los valores de la diagonal no intervienen y pueden elegirse como la identidad. Los lemas reverse_row, opposite y no_three deducen que se invierte el signo al intercambiar los dos índices y que no hay tres índices con signo uniforme. El paso desde una coloración a estos datos, la relación entre los signos de la fila y su prolongación, y los defectos cuantitativos quedan en papel.
+
+## Último nivel de diferencias
+
+30 de diciembre de 2026 UTC. [P835Level](../../lean/Erdos/P835Level.lean), verificado con lake build Erdos.P835Level y #print axioms Erdos.P835.Level.full_level. Resultado con propext, Classical.choice y Quot.sound.
+
+Se formaliza el final de [grado §3](grado.md) en el caso principal. Dado $d+1=q^a$, $h+d+1<q^{a+1}$ y $q\mid\binom{h+d+i}i$ para todo $1\le i\le h$, se concluye $h=0$. Se usa Kummer en lugar de Lucas. Si P es la mayor potencia de q divisora de $h+d+1$, no se produce acarreo al sumar P a $h+d$. El lema unit_binom concluye que q no divide el binomial correspondiente. Luego $P>h$ y como $P\le q^a$, la divisibilidad obliga a $P\mid h$, como se quería. Las entradas desde diferencias, diseño, generación del núcleo, rango y soporte cuantitativo permanecen en papel.
+
+## Intersecciones en el corte de grado máximo
+
+30 de diciembre de 2026 UTC. [P835Maximum](../../lean/Erdos/P835Maximum.lean) compilado con lake build Erdos.P835Maximum. Consultas #print axioms sobre triples y bound con propext, Classical.choice y Quot.sound.
+
+Se formaliza la suma del recuento sobre los dos lados de [máximo §2](maximo.md). En triples, R es la matriz de vecindades rojas cerradas en X y C es la matriz de aristas rojas de X a Y. Se admiten entradas reales y se suponen no negativas las de R. Las premisas incluyen las dos tallas normalizadas, las sumas para S y S−W, la cota inferior de cada intersección y la cota superior de cada fila de C. El lema concluye $b(S-H(3D-t))\le (H-w)(S-W)$. El lema bound deduce (3) suponiendo además los dos límites para $S+W,S-W$ y $0\le b$, $H-w\le b/2$. Las estimaciones de cada pareja, la existencia y estructura del corte, §3, el peso de §4 y los certificados de intervalos de §5 están fuera de este módulo.

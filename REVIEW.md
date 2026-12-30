@@ -339,3 +339,7 @@ The reviews for [stratification](notes/review-23-tasa.md), [finite cyclic orderi
 ## Vertex replacements and geometric estimates
 
 The [free-cell check](notes/review-107-celdas-libres.md), [matrix classification](notes/review-128-matriz.md) and [rotational estimate](notes/review-982-rotacion.md) have separate internal AI reviews. The SAT certificate checks run outside Lean. The references in each note distinguish external results from the claims considered here.
+
+## Pentagon covers and related partial results
+
+For 64, see the reviews of the [factor argument](notes/review-64-factor-general.md), [cover argument](notes/review-64-calendario.md), [independent tabulation](notes/review-64-solapados.md) and [formal checks](notes/review-64-lean-calendar.md). For 810, see the [geometry](notes/review-810-lente.md) and [reflections](notes/review-810-reflexiones.md). For 835, see the [link bound](notes/review-835-maximo.md). These reviews were made by other AI agents.

@@ -1,0 +1,13 @@
+# Revisión de los defectos anteriores a la extracción
+
+30 de diciembre de 2026 UTC. Leí [frontera interior](64/frontera-interior.md) con [dos](64/dos.md) y [cuatro](64/cuatro.md).
+
+Para $U_1$ el coste anterior $o(\nu n)$ absorbe el factor $M+2=O_K(1/\nu)$ de la suma de grados. Para $U_2$ se cuenta por punto marcado sólo cuando no hay vecino retirado de J. Entonces (3) se aplica a cada conjunto de la unión por separado. Cada vértice en alguna pieza tiene grado a lo sumo el orden de esa pieza más dos, aun si pertenece a muchas. Al separar las componentes de orden a lo sumo K cada una cobra al menos una arista a U por la conectividad de R. La constante final es admisible pues $1+K(K+2)=(K+1)^2\le(K+4)^2$.
+
+La nueva componente sólo necesita más de K puntos, no más de M. El primer cruce de K en la unión conexa de las piezas que rodean aristas tiene orden a lo sumo $2K$, y frontera a lo sumo tres por submodularidad. Está dentro del régimen examinado hasta M y toca la componente, luego tiene la misma frontera en J y contradice (3). La arista obtenida por contradicción cumple en cambio la condición de salida hasta M. En dos salidas, al contar todo S de modo auxiliar se garantiza también que se toca la componente mientras se usa la cota local. La búsqueda no tiene que pasar por las marcas de G exteriores a J.
+
+En la segunda parte, cada vértice fuera del solapamiento mantiene en su lado todos sus vecinos de W, incluso cuando ya era marca por falta de grado en G. En el solapamiento el sobrecoste máximo es dos por punto. La desigualdad estricta por minimalidad se aplica a ambos lados porque $x+y<n$ y $x>0$, y $x^{1-a}-xn^{-a}\ge (1-2^{-a})x^{1-a}$. K queda determinado antes que el coste lineal $\theta$, lo que evita circularidad. Para el complemento de Y, las marcas cuestan a lo sumo $2+\theta |V(G)|/4$, dentro del presupuesto para G grande. Tras la cota uniforme de orden, W es propio y toca el exterior. La separación ávida por vecindades usa el grado máximo de G y conserva linealidad. Sin objeciones a §§1–2.
+
+## Correspondencia con P64Anchor
+
+Leí [el módulo](../lean/Erdos/P64Anchor.lean) y [el alcance](64/lean.md). La frontera se define como vecindad cerrada menos el conjunto. La submodularidad no necesita hipótesis adicionales. En la aplicación no dirigida, Linked es la condición de corte conexo y low se justifica para la intersección aunque sea disconexa tomando su componente por el punto común. La maximalidad escogida por cardinal permite usar size sólo en la unión conexa, de orden a lo sumo $2K$. La arista obtenida en la componente tiene la conclusión requerida hasta ese umbral. El tramo restante hasta M se excluye en papel. No hallé desfase de alcance.

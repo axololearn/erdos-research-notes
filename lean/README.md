@@ -28,6 +28,8 @@ Additional Lean checks are indexed by [problem 23](../notes/23/lean-signos.md), 
 
 Additional checks are described for [107](../notes/107/lean.md), [128](../notes/128/lean-local.md) and [982](../notes/982/monge-lean.md). Further formal steps for 982 accompany the [rank](../notes/982/rango.md) and [rotation](../notes/982/rotacion.md) arguments. The statements proved in Lean cover only parts of these arguments.
 
+Further checks are described for [64](../notes/64/lean.md), [810](../notes/810/lean.md) and [835](../notes/835/lean.md). The full passage from a simple 5-regular base to a cycle in its pentagonal truncation is formalized. For intersecting pentagons Lean checks the calendar tables and the length calculations. The decomposition and reconstruction in that more general setting are on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.
