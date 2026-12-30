@@ -3,6 +3,7 @@ import Erdos.P1192Angle
 import Erdos.P1192Cones
 import Erdos.P1192Flow
 import Erdos.P1192Image
+import Erdos.P1192Planes
 import Erdos.P1192Powers
 import Erdos.P1192Quadratic
 import Erdos.P1192Radial

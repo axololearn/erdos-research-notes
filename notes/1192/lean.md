@@ -60,3 +60,10 @@ Finalmente distinct_signs y distinct_centers comprueban ambos casos de la separa
 ~~~sh
 python3 experiments/1192/laguerre.py
 ~~~
+
+## Concentración de proyecciones
+
+[P1192Planes](../../lean/Erdos/P1192Planes.lean) comprueba el cálculo de la desviación en [planos §5](planos.md), la identidad de covarianza al centrar, la suma de cuadrados bajo la hipótesis de ortogonalidad, la contribución inferior de un subconjunto con desviación fija y la eliminación de los factores comunes para dar la cota final. La interpolación, la geometría de las curvas y el refuerzo de [rectas](rectas.md) requieren justificaciones adicionales en papel. El archivo se compiló en Lean 4.37.0.
+
+
+El teorema rectangle comprueba la cota completa por dos aplicaciones de Cauchy para la matriz real y los pesos arbitrarios de [rectas §3](rectas.md) en forma de sumas sin normalizar. La estimación aritmética de la suma de rectángulos sigue como demostración escrita.

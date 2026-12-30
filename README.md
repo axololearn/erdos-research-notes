@@ -2,6 +2,12 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Uniform projections over prime fields and Erdős 1192
+
+For fixed $C,\delta>0$ and dimension $r\ge2$, a multiset of $cp$ points in $\mathbb F_p^r$ with $1\le c\le C$ and at least $\delta p^r$ linear forms having all fibres of size c lies on a bounded number of affine lines. See [the proof](notes/1192/rectas.md), the [interpolation lemma](notes/1192/planos.md) and [six numerical checks](experiments/1192/rectas.py).
+
+Consequently r sets with a fixed positive number k of representations of every target have a factor of r-fold energy at least a constant times $p^{2r-1}$. The case $k=1$ follows from Rédei's theorem. The argument for general fixed k uses four dependent sections of a family of curves and cancellation against arbitrary weights on lines. The original integer basis question allows variable multiplicity and remains open here. [Comparison with prior results](notes/1192/frontera.md).
+
 ## Erdős 1192 and the mean square of additive bases
 
 Let $H=r!$ and $L=\lceil r/2\rceil!\lfloor r/2\rfloor!$. For an asymptotic basis A of order r write $R_r(n)$ for the number of ordered representations, allowing repeated summands, and $K=\limsup_{X\to\infty} X^{-1}\sum_{n\le X} R_r(n)^2$. We obtain

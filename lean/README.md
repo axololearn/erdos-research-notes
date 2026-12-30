@@ -22,6 +22,8 @@ For [23](../notes/23/lean.md) the checks include the table of sixteen independen
 
 For [1192](../notes/1192/lean.md) the checks include finite field, energy and arithmetic lemmas. [P1192Flow](Erdos/P1192Flow.lean) verifies algebraic steps of the effective estimate and the final inequality of the asymptotic estimate. The analytic and probabilistic proofs are written arguments outside Lean.
 
+For [uniform projections](../notes/1192/rectas.md), [P1192Planes](Erdos/P1192Planes.lean) checks the weighted rectangle inequality and the algebra in the variance argument for planar components. Interpolation, geometry and point counts are written proofs.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

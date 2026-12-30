@@ -327,3 +327,7 @@ The readings are by AI agents. They are not external referee reports.
 ## Additional reviews for 1192
 
 The three parts of the main argument have readings on [Gaussian approximation](notes/review-1192-gauss.md), [phase cancellation](notes/review-1192-fases.md) and [the last limit](notes/review-1192-mitad.md). For the effective bound see [the distributional identity](notes/review-1192-flujo.md) and [the neighbourhoods of zeros](notes/review-1192-laguerre.md). These are independent AI readings. External mathematical review remains necessary.
+
+## Uniform projections for 1192
+
+The interpolation proof accounts for intersections in [its review](notes/review-1192-interpolar.md). See also the [directions of chords](notes/review-1192-cuerdas.md) and [planar components](notes/review-1192-planos.md). For the stronger result see the AI readings of the [reduction](notes/review-1192-rectas.md), [four sections](notes/review-1192-cuatro.md) and [monodromy](notes/review-1192-duales.md).
