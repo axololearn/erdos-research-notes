@@ -1,0 +1,11 @@
+up to 3 millionths rounded down 1500000
+up to 7 millionths rounded down 2333333
+up to 15 millionths rounded down 3983333
+up to 31 millionths rounded down 5994949
+up to 63 millionths rounded down 9235105
+up to 127 millionths rounded down 15042109
+up to 255 millionths rounded down 23673740
+up to 511 millionths rounded down 35813497
+up to 1023 millionths rounded down 54222982
+up to 2047 millionths rounded down 80907988
+up to 4095 millionths rounded down 123413538

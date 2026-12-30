@@ -1,0 +1,11 @@
+# Dos movimientos con una sola omisión
+
+30 de diciembre UTC. Leí dobles §§4–6 frente a Osorio Oviedo, apartados Exchanges in two selected directions y The last four edges, tomando como entradas las comparaciones y la compleción citadas. Sin objeción invalidante.
+
+En §4 W cabe tras descontar las dos pérdidas. Las J se pueden completar fuera de $Y\setminus R_1$ con pétalos disjuntos porque $2b\le t$. N se escoge una vez conocidos ambos defectos y antes de elegir el índice ganador. Al contener ambos defectos, en el test inverso se tiene exactamente $|N\cap D_j|=d_j$. El signo del término exterior es negativo y al pasarlo a la suma de defectos se obtiene el tamaño de la unión. La media de las dos cargas sobre $D_Y$ es a lo sumo $(x+j_1)/2$ y $x\le2\rho$. El mismo movimiento elegido suministra la respuesta real porque las primeras partes están en los soportes recortados, con el orden exigido por la compleción.
+
+En §5 la retención supera $.723$ por Markov. La pérdida condicionada en U se controla por $u+(28.03\Delta+33.16s)/.723$, usando la cota punto a punto de áreas. Al repetir miembros en el exterior, (moment) lleva a $1.5\Delta+3.02(s+\Delta/2)/.723$, de coeficientes menores que 3.589 y 4.178. La aproximación por $185\Delta+200s$ domina tras elevar al cuadrado incluso el coeficiente mixto. Sumando los costes y la unidad se cubre el piso de t/3. Se elige una sola tercera arista en la sublista por promedio del coste combinado.
+
+En §6 la exclusión en X cubre $w_0+b-v-w_0=b-v$ puntos, y en Y y Z cubre b. El cuarto test permite intercambiar los bloques completos del sentido uno si el menor número está en Y. En el caso $x>l$ usar $l=t-y$ da inmediatamente la cota sobre la unión con Z. En el recuento de exceso se cancela $w_0$ entre el tercer y cuarto término, y v con la segunda incidencia exterior del tercer miembro, aun si esas coincidencias estaban también en el conjunto de cardinal g. El resto usa (7) una sola vez. La última suma da como máximo $976\Delta+889.5s$.
+
+Se pueden tomar incluso tres J con el mismo núcleo y pétalos disjuntos, pues $3b\le t$. En efecto $C_2\le98\Delta+90s$ por ordenación y $C_1\ge30\Delta+8s$, así que $j_2+6\rho\le992\Delta+850s$. Una de las tres uniones cuesta a lo sumo $5\rho/3+2j_1/3$. Esto amplía el margen del cierre pero no relaja por sí solo la condición de las diagonales.

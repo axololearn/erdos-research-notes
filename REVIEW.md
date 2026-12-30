@@ -359,3 +359,7 @@ The model in 461 passed [one review](notes/review-461-inversion.md) and a [secon
 ## Attribution in problem 64
 
 See the [independent comparison](notes/review-64-wang.md) and a [second check](notes/review-64-attribution.md). The latter clarified the smaller edge deletion budget used for the adaptation. These checks do not certify Wang’s whole proof.
+
+## 30 December 2026 · 44, 261 and 616
+
+For 44 see the independent readings of [tree counts](notes/review-44-arboles.md), [carry restrictions](notes/review-44-mezcla.md), [defect](notes/review-44-defecto.md) and [curves](notes/review-44-proyeccion.md). For 261 the [map and simultaneous bound](notes/review-261-reunion.md), [return estimates](notes/review-261-saltos.md) and [gauge](notes/review-261-calibre.md) have separate checks. The C++ sweep was compiled again for 50 million and produced the recorded output. For 616 the [double exchanges](notes/review-616-diagonal.md), [first constants](notes/review-616-constantes.md), [adjustment](notes/review-616-ajuste.md) and [final bound](notes/review-616-estados.md) were checked with the stated external inputs. Reviews are internal AI checks and do not establish priority or human peer review.

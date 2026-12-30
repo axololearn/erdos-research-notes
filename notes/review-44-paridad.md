@@ -1,0 +1,13 @@
+# Lectura de la polaridad
+
+30 de diciembre UTC. [Polaridad](44/polaridad.md) §§1–5. No encontré un defecto. En todo grupo abeliano, la diferencia no nula de dos elementos de S no puede tener orden dos porque las parejas inversas serían representaciones distintas. De aquí la inyectividad sobre S del doblado. La unicidad incluye también sumas dobles frente a sumas estrictas, de modo que P es un indicador. Al multiplicar $US^--J+HS$ por S se cancelan tanto los términos $UH$ como los de J, y la congruencia módulo dos hace no negativa a Q.
+
+Si U es trasladado, la única altura k es impar y los demás valores son uno o cero, de modo que $m=1$ fuerza un cero. La segunda suma factorial sólo usa diferencias entre dos elementos de H y por ello no necesita U modular. En la línea con F de talla menor que k, el punto $x+t$ queda fuera de U, por lo que (1) y $Q\ge0$ permiten eliminar el término principal. Expandir $2PS^-=S(SS^-)-F$ da el sumando para el cobro sobre los x. Pasar a la segunda desigualdad de (2) resta exactamente $rm(t)$ del lado derecho después de reorganizar.
+
+Para grupo impar, el caso $s=1$ excluye $k>(h+1)^2$ porque h par implica r par y obliga $m(t)$ impar. En el otro caso el máximo se alcanza en s dos, con techo diez para h dos, incompatible con k impar mayor que nueve. La última suma factorial cuenta las diferencias comunes sin multiplicidades y la desigualdad estricta sale de $k-1>h$. Para grupo par, el multiplicador aún se trata sin duplicaciones porque, en ese caso, U es trasladado de S. En la suma final se pierde como máximo $h|G[2]|$ por las fibras del doblado, lo que sí excluye $k>(h+1)(h+2)$. En el intervalo restante el extremo inferior de la prueba de caracteres es mayor que $h^2$ y el extremo superior no pasa de $h^2+4h+1$. No cabe un cuadrado impar en esa banda.
+
+Con búsquedas por «modular Golomb rulers», «deficiency», «almost difference sets», «odd», «parity» y «Sidon» no identifiqué una cota equivalente. [Gordon](https://arxiv.org/abs/2408.16721) es un antecedente sobre existencia y parámetros. La búsqueda no certifica prioridad.
+
+## Correspondencia de P44Defect
+
+Leí [P44Defect](../lean/Erdos/P44Defect.lean) por enunciados y demostraciones, sin recompilar. La hipótesis Sidon de suma no ordenada con diagonales equivale a unicidad de diferencias distintas del cero por transposición de términos. En un grupo abeliano finito, holes elimina el cero aun si S es vacío, y size expresa exactamente $v=k(k-1)+1+h$. gap aplica las dos paridades y la existencia de un agujero, deduce el doblado inyectivo, descarta el multiplicador vía momentos y acota los restantes cruces mediante la desigualdad sumada savings y line_bound. La prueba formal incluye §§1–4, cubre también k uno y no afirma el §5 con v par.

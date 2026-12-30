@@ -1,0 +1,12 @@
+# Balance del 44 · 30 de diciembre de 2026 UTC
+
+El objetivo sigue abierto. Estos son resultados parciales, con prioridad por contrastar más allá de la [frontera revisada](frontera.md). En todos los casos se permite repetir un sumando en la condición Sidon.
+
+1. **Construcción.** Para todo prefijo de tamaño k, en el límite inferior del coeficiente al crecer M, [árboles](arboles.md) mejora el primer término de la cota de Lopez para k grande. Tras multiplicar el coeficiente por $\sqrt 2$, el término de orden $1/k$ sube de $(1-\log 2)/4$ a $B>0.093$. El umbral de M depende del prefijo. Para cinco o al menos siete marcas hay también mejora estricta en [vecinos](vecinos.md).
+2. **Acarreos.** [Cuadrática](cuadratica.md) impide superar el coeficiente de separación con una parábola en base entre p y 2p recortando filas. [Flujo](flujo.md) obliga a pagar desplazamiento medio divergente para conservar casi todas las filas en base p y [tramos](tramos.md) descarta moverlas por o(p) tiras. Una reorganización general queda libre.
+3. **Regla modular.** [Polaridad](polaridad.md) prueba para k impar un salto entre cero y $\sqrt k-1$ en el número de diferencias ausentes de una regla modular. Para volver a enteros falla el control de diferencias que se repiten sólo al tomar residuos.
+4. **Dos residuos.** [Costas](costas.md) y [representantes](representantes.md) dan compleción en clases multiplicativas. [Curvas](curvas.md) permite las dos proyecciones libres. Para $p\sim\sqrt M$ y cualquier raíz primitiva g, un conjunto Sidon de $[1,M]$ que prolonga cualquier prefijo fijo de al menos cuatro marcas no puede concentrar $p-(1/16-\eta)p/d^3$ de sus parejas $(g^a,a\bmod p)$ en una curva plana geométricamente irreducible de grado $d=o(p^{1/10})$. La clasificación de Costas y la obstrucción exterior son previas. El paso de la curva parcial a la estructura de Welch y la obstrucción para toda cuaterna corta se detallan en §§1–9.
+
+[Alcance formal](lean.md). De los cuatro módulos, P44Defect cubre la proposición inicial de polaridad cuando el grupo también es de orden impar. Los demás verifican pasos parciales.
+
+**Continuación.** En una unión de componentes, los subconjuntos efectivos de cada curva pueden omitir una fracción positiva de los puntos racionales, así que el recuento de la segunda cubierta ya no basta. Un siguiente ensayo es fijar dos funciones de Welch distintas y elegir exactamente una de las dos en cada abscisa. Habría que estudiar las colisiones cruzadas de las cuatro parejas de funciones por razón, conservando la fase del representante.

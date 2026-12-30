@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Sidon extensions, binary expansions and local transversals
+
+* [44](notes/44/balance.md). Counting trees improves a lower bound for extensions of an arbitrary fixed Sidon prefix when the prefix is large. We also give limitations on some modular constructions.
+* [261](notes/261/balance.md). The [integer sweep](notes/261/barrido.md) gives finite representations simultaneously for dyadic rationals in $(0,2)$ of denominator dividing $2^{50\,000\,000}$. It also treats all targets $n/2^n$ up to that exponent using later indices. The questions about unbounded exponents and rational targets with continuum many expansions remain open.
+* [616](notes/616/balance.md). Building on Osorio Oviedo’s adaptive exclusions, the upper bound on the local transversal problem becomes $\lceil2700r/13501\rceil$. The lower and upper bounds still differ.
+
+All three are partial results. The proofs are in Spanish. See also the [attribution update for 64](notes/64/wang.md).
+
 ## Attribution for problem 64
 
 Thanks to [LittleProposition](https://github.com/axololearn/erdos-research-notes/commit/8a7238f39a6370ef2c5b1f157975f44884be4246#commitcomment-217865481) for pointing out [Xiaolin Wang’s preprint](https://aixiv.online/abs/2612.10358). [This correction](notes/64/wang.md) explains what follows from Wang’s candidate result and from adapting the argument with [Fuhong Ma’s work](https://arxiv.org/abs/2612.42014).

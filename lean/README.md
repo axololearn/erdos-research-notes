@@ -36,6 +36,10 @@ See [interval translations and numerical cutoffs](../notes/470/lean.md) and [ord
 
 For 461 see [the finite inversion, mixture and factorial test](../notes/461/lean.md). For 470 see [exact subset sums for 1155](../notes/470/lean.md). The asymptotic and additive arguments are on paper. For 64 the [new list lemma](../notes/64/lean.md) assumes the existence of an unavoidable list.
 
+## Edition 45
+
+See [44](../notes/44/lean.md), [261](../notes/261/lean.md) and [616](../notes/616/lean.md) for the scope of each proof. These modules check individual results and steps. The 50 million sweep runs separately in C++. The estimates on curves, asymptotic arguments and full hypergraph comparison are not certified end to end in Lean.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.
