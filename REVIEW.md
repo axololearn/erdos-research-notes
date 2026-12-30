@@ -399,3 +399,7 @@ For 719 see the readings on [Shearer's estimate and tournaments](notes/review-71
 ## 30 December 2026 · 51 and 238
 
 For 51 see the [review map](notes/51/control2.md). Two readings found an endpoint issue for real y and the second interval has been enlarged. For 238 see the readings on [the operator](notes/review-238-operador.md), [the marked detector](notes/review-238-esquina.md), [short intervals](notes/review-238-intervalos.md), [a positive character class](notes/review-238-positiva.md), [minima](notes/review-238-minimos.md), [two lengths](notes/review-238-ventanas.md), [the inverse implication](notes/review-238-inversa.md), [isolation](notes/review-238-aislar.md) and [translated classes](notes/review-238-traslados.md). These are internal AI checks.
+
+## 30 December 2026 · 357
+
+[Two crossing levels](notes/review-357-cruces.md) and [the small tables](notes/review-357-bandas.md) were checked separately. See the readings of [the prefix search](notes/review-357-prefijos.md) and [the digit search](notes/review-357-digitos.md) for the longer bound. Both C++ programs produced the same [43 counts](experiments/357/prefix42.txt). The intersection results have a [control note](notes/357/control.md) and reports for [polynomial windows](notes/review-357-ventanas.md), [interpolation](notes/review-357-graficas.md), [projective curves](notes/review-357-curvas.md) and [cyclic models](notes/review-357-sidon.md).

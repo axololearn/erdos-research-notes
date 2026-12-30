@@ -76,6 +76,10 @@ The new [719 modules](../notes/719/lean2.md) check algebraic estimates and the p
 
 The [transfer module](../notes/51/control2.md) verifies finite grouping, selection, interval bounds and a product identity. For 238 see the [formal scope](../notes/238/lean.md) of the norm, run-length, moment and affine-copy arguments. The sieve inputs, asymptotic assertions and applications remain on paper.
 
+## Edition 55
+
+The [crossing module](Erdos/P357Cross.lean) proves the weighted accounting and the global estimate **given** a local prefix inequality. Two separate C++ programs verify the finite case used in the proof. That computation is outside Lean. The [control note](../notes/357/control.md) details which algebraic and interval steps of the other partial results are formalized.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

@@ -134,6 +134,9 @@ import Erdos.P312
 import Erdos.P312Batches
 import Erdos.P312Powers
 import Erdos.P312Windows
+import Erdos.P357Cross
+import Erdos.P357Cyclic
+import Erdos.P357Poly
 import Erdos.P44Carry
 import Erdos.P44Defect
 import Erdos.P44Fibers

@@ -2,6 +2,12 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Distinct consecutive sums
+
+For [Erdős and Harzheim's problem 357](https://erdosproblemaday.com/problem/357) we obtain the unconditional upper bound $f(N)\le (341/720)N+O(\sqrt N)$, where $341/720=0.473611\ldots$. It improves the coefficient $35/72$ of [grigiq and Claude](https://github.com/grigiq/erdos-357-upper-bound/blob/bf336abb9434f28649ef922381d65a3dc0f10f58/EXPLANATION.md), whose earlier automaton already considered the same three scales, and the coefficient $44273/90000$ of [Snively, Theorem 1.1](https://aixiv.online/pdf/2610.02761#page=1). Our [proof](notes/357/cruces.md) uses his suffix crossings, charges two thresholds with different weights, and excludes dense prefixes jointly in three bands at scales 3, 4 and 6. A [shorter check](experiments/357/bandas_ind.py) gives $23/48$. For the strongest bound run both C++17 checks in the proof, which are separate from the default Python suite.
+
+Sublinearity is still open. The [cyclic model result](notes/357/ciclicos.md) gives $O_\delta(N^{2/3})$ when every partial sum belongs to a single affine copy of a Singer, Bose–Chowla or Ruzsa construction of period at least $\delta N^2$. For partial intersections it gives a power saving, as does the [polynomial graph argument](notes/357/polinomio.md) in its stated range. [Sources and scope](notes/357/frontera.md) include Davis's lower bound of order at least $N^{2/3}$.
+
 ## Transferring small factors and sieving pairs
 
 * [51, arbitrary support up to a fixed power](notes/51/traspaso.md). For $N=\prod_{p\le y}p^{e_p}$ we get an absolute bound for the least-preimage ratio of $\varphi(N)$ under three restrictions. Up to $Z=y^\tau$ the sum of exponents is at most $\sqrt y$. In $(Z,y/2]$ the sum of reciprocals of missing primes is sufficiently small. In $(y/2,y]$ a single fixed reduced arithmetic progression has exponent one with a sufficiently small constant proportion of exceptions. The last two tolerances may depend on the progression. The argument builds on Haytoumi's carriers. It transfers all small factors by a simultaneous choice of divisors and uses [a sieve for two nearly balanced factors](notes/51/rugosos.md). Other supports and unrestricted exponents at small primes remain open.
