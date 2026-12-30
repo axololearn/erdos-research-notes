@@ -1,0 +1,3 @@
+closed intervals 232 union 0 1
+ordered positive pairs per interval 12
+largest coordinate 1095

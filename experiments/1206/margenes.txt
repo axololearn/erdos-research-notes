@@ -1,0 +1,24 @@
+min side vs 1/9 5/9
+max side vs 7/9 1/9
+area vs secondary 1/9
+min side vs 1/9 91/180
+max side vs 7/9 91/900
+area vs secondary 61/900
+min side vs 1/9 91/180
+max side vs 7/9 91/900
+area vs secondary 61/900
+min side vs 1/9 847/1800
+max side vs 7/9 191/1800
+area vs secondary 53/1800
+large gcd 1/45
+initial deletion 878/74175
+cycle scales 6720690641/1000000000000
+cycle 2 9829/360000
+cycle 3 17829/200000
+cycle 4 6829/150000
+first far case 991/28125
+second far case 1091203/600000000
+sampling vs far 809/90000
+lower bound for V 36791/4500000
+geometric decay 1/900
+envelope 27571/9890

@@ -2,6 +2,12 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Shifted circles, distinct covering moduli and sums of two cubes
+
+* The [shifted circle criterion for 749](notes/749/coronas.md) reduces a sufficient condition to finding one diagonal shift with bounded counts in positive lattice annuli of unit squared width. Bounded counts would force finite Diophantine type. [Lean proves](lean/Erdos/P749Cover.lean) that every shift in $[0,1]$ has such an annulus containing at least 12 ordered positive pairs. Finiteness of the supremum for even one shift remains unsettled here.
+* For [273](notes/273/balance.md), a cover by distinct moduli of the form $p-1$ with primes $p\ge5$ must have least common multiple exceeding $10^{16}$, with at least ten distinct prime divisors, including at least eight in $[5,4096]$. These are necessary conditions proved with finite searches. See the [comparisons](notes/273/frontera.md), [period test](notes/273/escalera.md), [support test](notes/273/soporte.md) and [cubic tail bound](notes/273/cubo.md).
+* For [1206](notes/1206/relevo.md), a single infinite set of positive integers whose cubes are Sidon has at least $x^{8/9}(\log x)^{-1/3-o(1)}$ members in every sufficiently large $[x,2x)$. This improves the logarithmic loss of [Koch v2](https://doi.org/10.5281/zenodo.25694385), building on his estimates and the work of Davis and Codex. It leaves positive lower density open. The [proof guide](notes/1206/relevo.md) links the separate steps and their reviews.
+
 ## Three signed sums and a criterion for almost complete additive coverage
 
 * For [Problem 317](notes/317/frontera.md) write $M(n)$ for the smallest positive signed sum of reciprocals with coefficients in $\{-1,0,1\}$. A [three-cut comparison](notes/317/ternas.md) gives $\liminf(-\log M(n))/n\le 0.866767142565$ and an interval of ratio 1.0001 in every sufficiently large $[X,1.235X]$ on which the ratio is below 0.867. We also obtain [frequency bounds](notes/317/frecuencia.md) and examine the [limits of the independent local method](notes/317/dual.md). Both original questions remain open.

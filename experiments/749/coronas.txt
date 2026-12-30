@@ -1,0 +1,12 @@
+factors 4 q 121 points 8 normalized spread 3240/11
+factors 4 q 1089 points 8 normalized spread 3240/11
+factors 4 q 9801 points 8 normalized spread 3240/11
+factors 6 q 121 points 32 normalized spread 3035951280/14641
+factors 6 q 1089 points 32 normalized spread 3035957680/14641
+factors 6 q 9801 points 32 normalized spread 245912578480/1185921
+factors 8 q 121 points 128 normalized spread 3425087284735653000/2357947691
+factors 8 q 1089 points 128 normalized spread 277432879449847726600/190993762971
+factors 8 q 9801 points 128 normalized spread 1820237187630744299336200/1253110078852731
+factors 10 q 121 points 512 normalized spread 7934887301336863784658003600/34522712143931
+factors 10 q 1089 points 512 normalized spread 5784550991096674979699893322000/25167057152925699
+factors 10 q 9801 points 512 normalized spread 3074147682331221336274941132401123600/13374806020407986402259

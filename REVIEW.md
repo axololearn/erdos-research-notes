@@ -417,3 +417,7 @@ See the readings of [local membership](notes/review-317-interior.md), [entropy](
 ## 30 December 2026 · 317 and 749
 
 See the checks of [the integer product](notes/review-317-producto.md), [the cut argument and dual](notes/review-317-mitades.md), [residue counts](notes/review-749-escalas.md), [the Hardy estimate](notes/review-749-hardy.md), [block patterns](notes/review-749-bloques.md), [windows](notes/review-749-ventanas.md) and [translated bands](notes/review-749-traslados.md).
+
+## 30 December 2026 · 749, 273 and 1206
+
+For 749 see [the circle reduction and coverage certificate](notes/review-749-coronas.md), [Gaussian products and moment obstruction](notes/review-749-argumentos.md), and [a check of the determinant](notes/review-749-momentos.md). For 273 see [the tree](notes/review-273-arbol.md), [two chains](notes/review-273-anticadenas.md), [the support](notes/review-273-soporte.md) and [prime and tail estimates](notes/review-273-primos.md). The C++ computations have separate reproduction instructions in the papers. For 1206 see [the process](notes/review-1206-martingalas.md), [pruning](notes/review-1206-poda.md), [close roots and lists](notes/review-1206-corto.md) and [the full selection](notes/review-1206-rodillos.md).

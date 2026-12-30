@@ -92,6 +92,10 @@ The [scope note](../notes/317/lean.md) records the finite steps formalized for i
 
 See the [three-cut scope](../notes/317/lean-ternas.md) for digit costs and algebra. P749, P749Hardy and P749Shift concern finite steps in counting, summation and transfer. The asymptotic arguments and the conditional existence implication are paper proofs.
 
+## Edition 59
+
+[P749Circle](Erdos/P749Circle.lean) relates uniform caps before and after rounding and proves a transfer estimate. [P749Cover](Erdos/P749Cover.lean) proves the obstruction of twelve points over the real unit interval including the rational certificates. The sufficient criterion uses analytic arguments on paper. See also the partial coverage for [273](../notes/273/lean.md) and [1206](../notes/1206/lean.md). The C++ searches and the stochastic analysis are outside Lean.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

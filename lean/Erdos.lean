@@ -16,6 +16,9 @@ import Erdos.P1200Clock
 import Erdos.P1200Events
 import Erdos.P1200Height
 import Erdos.P1200Profile
+import Erdos.P1206Cells
+import Erdos.P1206Masks
+import Erdos.P1206Open
 import Erdos.P1210Units
 import Erdos.P1210Variance
 import Erdos.P128Colors
@@ -131,6 +134,10 @@ import Erdos.P261Blocks
 import Erdos.P261Levels
 import Erdos.P261Return
 import Erdos.P261Sweep
+import Erdos.P273Allocate
+import Erdos.P273Cubic
+import Erdos.P273Stair
+import Erdos.P273Tree
 import Erdos.P295
 import Erdos.P295Excess
 import Erdos.P295Packing
@@ -260,6 +267,8 @@ import Erdos.P719Priority
 import Erdos.P719Roots
 import Erdos.P719Slope
 import Erdos.P749
+import Erdos.P749Circle
+import Erdos.P749Cover
 import Erdos.P749Hardy
 import Erdos.P749Shift
 import Erdos.P761
