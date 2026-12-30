@@ -2,6 +2,15 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Smooth predecessors, cyclic triples and graph links
+
+* [51, §4](notes/51/caja.md). If the least totient preimage divided by its totient is bounded, some fixed finite set of primes supports the predecessors of at least $c\log x$ primes up to x for all sufficiently large x. The count can be stratified by the power of two in each predecessor, with separation at several scales. See the [prior infinitude obstruction and other sources](notes/51/frontera.md).
+* [719](notes/719/frontera.md). The decomposition bound holds after adding arbitrary triples to the [cyclic construction](notes/719/ciclica.md) with three equal classes. We give conditions allowing deletions. A separate [ordering criterion](notes/719/orden.md) works for all $r\ge3$, $n>3r$ with at most $n\binom nr/(29r)$ defective pairs as defined there. For the covering version, [two choices of roots](notes/719/raices.md) extend a graph link reduction of Lopez to a class with arbitrarily many branching vertices on odd cycles.
+* [963](notes/963/dos.md). Two coordinates suffice for the indicated certificate of Davis at fixed positive density in cyclic groups of prime order. One can lose an unbounded number of positions with just one coordinate. The resulting cardinality estimate was already known.
+* [667](notes/667/balance2.md). Further restrictions on a possible jump between six and seven allowed edges on six vertices, and limitations of constructions excluding $K_{2,3}$.
+
+All four questions remain open in this work.
+
 ## Adaptive bit intervals and the shifted reciprocal sum
 
 * [1146, §5](notes/1146/acoplamiento.md). For density one half, a decision tree reading intervals of at most $c\log_2 k$ bits has mean conditional bias at most $C\epsilon$ times its expected number of queries. Intervals may overlap and be chosen in any order. Here $\epsilon$ is the directed vertex boundary measure for the truncated 3-smooth shifts. The argument uses the prior expansion estimate of Davis. This does not rule out sets requiring many queries.

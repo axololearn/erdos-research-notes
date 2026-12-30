@@ -383,3 +383,7 @@ For 1146 see [the prerequisites and four readings](notes/1146/control.md). For 9
 ## 30 December 2026 · 1146 and 1210
 
 See the [coupling review](notes/review-1146-acoplamiento.md) and the eight readings linked from the [1210 overview](notes/1210/frontera.md). These are internal AI reviews. In particular, the fixed family in the result for 1210 cannot vary with n.
+
+## 30 December 2026 · 51, 719, 963 and 667
+
+These are internal AI readings. See [51](notes/51/control.md), [719 orders](notes/review-719-orden.md), [triples](notes/review-719-ciclica.md), [nearby orders](notes/review-719-impar.md), [chains](notes/review-719-cadenas.md), [paths](notes/review-719-caminos.md), [paired roots](notes/review-719-parejas.md), [terminals](notes/review-719-terminales.md), [963 phases](notes/review-963-fases.md), [characters](notes/review-963-caracter.md) and [667](notes/667/balance2.md). Added a reading of the [1210 matrix argument](notes/review-1210-series.md).

@@ -60,6 +60,10 @@ See [1146](../notes/1146/control.md) for the finite summation and separation sta
 
 See [1146 §6](../notes/1146/acoplamiento.md) for exact uniformity from bit flips and the interval estimate. For [1210](../notes/1210/lean.md) the formal part covers two finite inequalities for the variance and the finite matrix correction for unit distributions. The analytic estimates and the two main arguments remain on paper.
 
+## Edition 51
+
+The new formal parts cover [51 valuation identities and list bounds](../notes/51/control.md), [719 inequalities, triple sums and the comparison of two orientations](../notes/719/lean.md), [963 parity and cost](../notes/963/lean.md) and [667 positive correlation](../notes/667/lean2.md). The linked notes identify the steps still on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

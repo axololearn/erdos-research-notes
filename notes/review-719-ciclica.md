@@ -1,0 +1,15 @@
+# Control de las tres listas de Turán
+
+30 de diciembre de 2026 UTC. [Cíclica §§1 y 2](719/ciclica.md). Sin objeción para $q\ge1$ entero.
+
+Las cuatro reparticiones de color de una cuaterna eliminan una cara de R. Fuera de R aparecen exactamente AAA y ABB con las dos rotaciones de cada una. Al añadir B a AAA, todas las caras distintas de la original son AAB, y al añadir C a ABB, son ABC o BBC. Esto separa los dos grupos también cuando sus adiciones se solapan en dos vértices. Entre dos cuaternas del mismo grupo, una cara de ayuda común identifica el punto añadido y los dos puntos originales que permanecen. La ecuación con coeficiente uno para el punto omitido se resuelve sin invertir 2 ni 3, incluyendo q compuesto. La repetición de la cara original no ocurre porque cada adición se usa una sola vez. El agrupamiento es por tres listas, no se necesita que la unión sea empaquetamiento.
+
+En una baja ABC aparecen como posibilidades ABB añadiendo C, BCC añadiendo A y CAA añadiendo B. En AAB el añadido sería B, tanto al completar AAA como al completar CAA. Las parejas AA predeterminadas soportan en total a lo sumo la cota de adiciones por pareja, sin duplicarla. Cada posibilidad determina un único valor de una de las constantes, y la unión acota el número perdido incluso si varias bajas concurren en una misma cuaterna. Al promediar, el total de las tres listas que queda es al menos $z-\sum d(f)/q$ en esperanza y a lo sumo $3\nu$ para todo valor de las constantes. Se obtiene la deducción con bajas arbitrarias que satisfagan (2).
+
+## Adenda a §§3 y 4
+
+Las CCAA consumen dos CAA de adición y dos CCA de ayuda. Fijada una cara, la ecuación de cuatro números despeja el cuarto con coeficiente unidad, también para $q$ par. La probabilidad para dos c distintos prescritos es $1/q$, sin requerir que sus sumas se distribuyan uniformemente. Se puede descontar cada baja CCA a lo sumo una vez. En la rotación las huellas por parejas de clases quedan separadas y los monocromos de clases distintas tampoco se pisan. La suma de máximos de §4 es válida incluso escogiendo los máximos antes de los sorteos. En el ejemplo con todas las adiciones bicolores y sin monocromas, $z=3q\binom q2$ y $P=3\binom q2^2$. La comparación con $P/q$ equivale a $3(q-1)\ge 2q$ cuando $q>1$.
+
+## Adenda de Lean
+
+Leído [P719Cycle](../lean/Erdos/P719Cycle.lean) contra [el alcance](719/lean.md). Las tres recuperaciones despejan el término variable con los demás datos fijos, también con torsión dos en el grupo. En lost, la constante común trasladada por v es biyectiva para cada adición, por lo que la doble suma cuenta la cardinalidad de los conjuntos de opciones malas, que puede ser menor que el número de bajas que las producen. Charge verifica la combinación numérica con escalas distintas para P y para las cantidades multiplicadas por q. La hipótesis de las tres cotas es exactamente la necesaria para combinar las listas por la mejor reserva. No se identifica L con el número exacto de opciones malas. No repetí la compilación.

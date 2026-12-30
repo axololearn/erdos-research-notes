@@ -1,0 +1,7 @@
+# Revisión de la extensión a tamaños contiguos
+
+30 diciembre de 2026 UTC. Examiné [cíclica §5](719/ciclica.md) bajo la hipótesis de ninguna baja.
+
+Si B tiene $q+1$ puntos, en torno al residuo b las semisumas de las parejas de residuos cubren exactamente los q colores salvo b, que es el de la pareja con el símbolo adicional. En torno a dicho símbolo los colores son todos distintos. Restringir esta coloración a q puntos conserva la propiedad. Para una cara ABC, el punto de A está identificado incluso si su número se repite. Por tanto la repetición del número afecta sólo a las caras BBC. Cada pareja de B contribuye a lo sumo un conflicto que obliga a borrar una cuaterna y la probabilidad en el caso de $q+1$ puntos de A es exactamente el cociente escrito, sin necesidad de independencia entre conflictos.
+
+En la reserva de dos adiciones las inyecciones en el grupo mayor bastan para que cada terna determine el cuarto vértice, y cada pareja elegible impone una sola constante. La otra reserva sólo requiere la cota de probabilidad de llegada de una monocroma. Cambiar grupos de numeración entre secciones no genera conflictos porque las caras auxiliares están separadas por tipos según §§1 y 3. La esperanza de la suma menos z se acota por abajo por $M(q-2)/(2(q+1))+P(q-4)/(2q(q+1))$, no negativa para los q indicados. Cada lista tiene tamaño a lo sumo la capacidad de empaquetamiento. No encuentro objeción al enunciado con q impar, $q\ge5$.

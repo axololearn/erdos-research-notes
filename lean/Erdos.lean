@@ -144,6 +144,7 @@ import Erdos.P475Pairs
 import Erdos.P475Reduction
 import Erdos.P475Size
 import Erdos.P475Split
+import Erdos.P51Box
 import Erdos.P580Charges
 import Erdos.P580Cycle
 import Erdos.P580Drift
@@ -221,8 +222,12 @@ import Erdos.P64Tripod
 import Erdos.P64Truncation
 import Erdos.P64Turns
 import Erdos.P667Digits
+import Erdos.P667Harris
 import Erdos.P667Lines
 import Erdos.P667Return
+import Erdos.P719Cycle
+import Erdos.P719Order
+import Erdos.P719Roots
 import Erdos.P761
 import Erdos.P761Alphabet
 import Erdos.P761Even
@@ -280,6 +285,7 @@ import Erdos.P963
 import Erdos.P963Charges
 import Erdos.P963Forest
 import Erdos.P963Guard
+import Erdos.P963Phase
 import Erdos.P982Grid
 import Erdos.P982Intervals
 import Erdos.P982Rank
