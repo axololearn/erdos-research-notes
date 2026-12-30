@@ -64,6 +64,10 @@ See [1146 §6](../notes/1146/acoplamiento.md) for exact uniformity from bit flip
 
 The new formal parts cover [51 valuation identities and list bounds](../notes/51/control.md), [719 inequalities, triple sums and the comparison of two orientations](../notes/719/lean.md), [963 parity and cost](../notes/963/lean.md) and [667 positive correlation](../notes/667/lean2.md). The linked notes identify the steps still on paper.
 
+## Edition 52
+
+The new modules check [the exchange of prime factors, marked moments and margins](../notes/51/alcance.md) and [a tournament calculation and two saving criteria](../notes/719/lean2.md). The analytic inputs, the selections of primes and the random constructions remain on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

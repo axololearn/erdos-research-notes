@@ -145,6 +145,7 @@ import Erdos.P475Reduction
 import Erdos.P475Size
 import Erdos.P475Split
 import Erdos.P51Box
+import Erdos.P51Cut
 import Erdos.P580Charges
 import Erdos.P580Cycle
 import Erdos.P580Drift
@@ -227,6 +228,7 @@ import Erdos.P667Lines
 import Erdos.P667Return
 import Erdos.P719Cycle
 import Erdos.P719Order
+import Erdos.P719Priority
 import Erdos.P719Roots
 import Erdos.P761
 import Erdos.P761Alphabet

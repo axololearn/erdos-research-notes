@@ -2,6 +2,11 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## A cutoff for the exponents in a primorial and two covering criteria
+
+* [51, cutoff theorem](notes/51/umbral.md). Suppose $N=\prod_{p\le y}p^{e_p}$ with exponent one up to Y and exponents at least two above Y, with no upper bound. Uniformly for $y^{0.0001}\le Y\le y$, the least preimage of $\varphi(N)$ is at most $(10000+o(1))\varphi(N)$. For every fixed $Y=y^\lambda$, $0<\lambda\le1$, the limsup of the ratio is at most $\max(10000,1/\lambda)$. This covers the interval left open in §§6–7 of [Haytoumi's consolidated note](https://github.com/ahaytoumi97/formal-conjectures/blob/ee7c261d68ce07395fdeed9521b50d1052386726/erdos51_consolidated.pdf). His bounds are better in several ranges. The proof combines an [averaged Brun–Titchmarsh estimate](notes/51/ventana.md) with [marked divisors and Maynard's theorem](notes/51/altos.md). Arbitrary exponent patterns and supports remain outside the argument.
+* [719, pairs](notes/719/prioridad.md). Criteria for the stronger covering bound on families of four- or five-element sets use the degree distribution of conflicts involving two faces. A [circular labeling](notes/719/arcos.md) also handles omissions with repeated patterns. Both are sufficient conditions.
+
 ## Smooth predecessors, cyclic triples and graph links
 
 * [51, §4](notes/51/caja.md). If the least totient preimage divided by its totient is bounded, some fixed finite set of primes supports the predecessors of at least $c\log x$ primes up to x for all sufficiently large x. The count can be stratified by the power of two in each predecessor, with separation at several scales. See the [prior infinitude obstruction and other sources](notes/51/frontera.md).

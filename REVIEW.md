@@ -387,3 +387,7 @@ See the [coupling review](notes/review-1146-acoplamiento.md) and the eight readi
 ## 30 December 2026 · 51, 719, 963 and 667
 
 These are internal AI readings. See [51](notes/51/control.md), [719 orders](notes/review-719-orden.md), [triples](notes/review-719-ciclica.md), [nearby orders](notes/review-719-impar.md), [chains](notes/review-719-cadenas.md), [paths](notes/review-719-caminos.md), [paired roots](notes/review-719-parejas.md), [terminals](notes/review-719-terminales.md), [963 phases](notes/review-963-fases.md), [characters](notes/review-963-caracter.md) and [667](notes/667/balance2.md). Added a reading of the [1210 matrix argument](notes/review-1210-series.md).
+
+## 30 December 2026 · 51 and 719
+
+The [cutoff checks](notes/51/alcance.md) include three independent AI readings. The [intermediate range](notes/51/ventana.md) explicitly discards multiples of squares above the cutoff. For 719 see [the counting argument](notes/review-719-seis.md), [the tournament](notes/review-719-torneo.md) and the two readings of the circular labeling [here](notes/review-719-orden-circular.md) and [here](notes/review-719-arcos.md). The individual term for s omissions in that argument was clarified after review.
