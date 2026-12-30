@@ -1,5 +1,6 @@
 import Erdos.P107Cuts
 import Erdos.P107Shapes
+import Erdos.P1146Blocks
 import Erdos.P1192Angle
 import Erdos.P1192Cones
 import Erdos.P1192Flow
@@ -215,6 +216,9 @@ import Erdos.P64Terminals
 import Erdos.P64Tripod
 import Erdos.P64Truncation
 import Erdos.P64Turns
+import Erdos.P667Digits
+import Erdos.P667Lines
+import Erdos.P667Return
 import Erdos.P761
 import Erdos.P761Alphabet
 import Erdos.P761Even
@@ -268,6 +272,8 @@ import Erdos.P84Shifts
 import Erdos.P84Signals
 import Erdos.P84Suffix
 import Erdos.P84Triangle
+import Erdos.P963
+import Erdos.P963Charges
 import Erdos.P982Grid
 import Erdos.P982Intervals
 import Erdos.P982Rank

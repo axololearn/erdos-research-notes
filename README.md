@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Seven elements with distinct subset sums, strict jumps and binary digits
+
+* [963](notes/963/siete.md). Every set of 128 distinct reals contains seven elements whose subset sums are all distinct. This gives the requested floor bound from 128 through 255. The proof uses the earlier affine results and the theorem of Zixuan He listed in the [comparison](notes/963/frontera.md). To reproduce the finite classifications, run the C++20 commands in the last section from experiments/963. There is also a [conditional recurrence](notes/963/diametro.md).
+* [667](notes/667/saltos.md). The number of strict jumps in row p is $\Omega(p/\sqrt{\log\log p})$. See the [two levels of the graph](notes/667/retorno.md), the [recursion in the slopes](notes/667/digitos.md) and the [asymptotic constant](notes/667/constante.md). One equality would answer the original question negatively.
+* [1146](notes/1146/bloques.md). In the cyclic formulation, the advantage of predicting membership in a half-set from m prescribed blocks of $c\log k$ bits at arbitrary locations is at most a constant times m times the normalized boundary. The adaptive version needs space around each query. This leaves dependence on many blocks open.
+
+These are partial results. The notes are in Spanish.
+
 ## Reciprocal tails, mixed exchanges and consecutive sums
 
 * [243](notes/243/rachas.md). Sufficient conditions for irrationality near the logarithmic rate, with a lower constraint as well as an upper one. A separate [necessary condition](notes/243/minimos.md) for an exception involves distances to multiples of the running least common multiple.

@@ -1,0 +1,10 @@
+# Revisión de las pendientes y del recuento del problema 667
+
+30 de diciembre UTC. Leí [saltos](667/saltos.md), [retorno](667/retorno.md) y [dígitos](667/digitos.md). Intenté romper el paso de la cota para $p-h$ a saltos de la fila p, la medida de los intervalos de pendientes y los cuantificadores del exponente.
+
+* El índice k se escoge por la cota determinista $p x_k\le1$. Sirve para cada $p-h$ pues $\beta_k\le2x_k$, y $p-h\ge3$ desde cierto p. En la construcción con dos dígitos el primer intervalo tiene longitud $x_1/a_0>0$ y cae estrictamente en el de $x_0$ por $1/a_0=4x_0/3$. La suma de pérdidas es menor que $10^8\cdot 2^{-60}/(1-2^{-20/3})$. La elección de trayectorias no requiere una medida uniforme en los grafos.
+* Al parar en el medio de una petición del retorno todavía puede faltar la arista al padre. Su coste se acota sin descontarla. Al terminar el sufijo en la colisión, la arista hacia el candidato es adicional a la del árbol porque ese candidato está en una letra posterior que se mantuvo separada. Las constantes de las particiones y de los grados mínimos pueden depender de la pendiente y de p. No se invoca uniformidad en la pendiente al pasar al límite inferior en n.
+* La pérdida por las h extracciones es $ht-\binom h2 =h(h+3)/2+h\beta$. Incluso $h\le\sqrt D$ da $h(h+3)/2+h\beta\le D/2+5\sqrt D/2<3D$ para $D\ge8$. La desigualdad es estricta y permite emplear el piso en el extremo inferior. Para el superior, $tp-1<r_1$ y $2t>1$ bastan con la cota del lema local. También se puede tomar la cota aleatoria más débil del texto.
+* De $r_0\le s<r_1$ se deducen $s+1\le tp<s+4D+1$. No se requiere que la asignación de s sea medible, ya que la unión finita de todos esos intervalos cubre los trasladados de E. Estos son disjuntos por $E\subset(0,1)$. El arco $p-2\le s\le\binom p2-2$ se recorre en sentido inverso en q. No se ha probado el salto en un índice individual arbitrario.
+
+No encontré una objeción pendiente para la cota asintótica en función de las premisas citadas. Es revisión interna de un resultado parcial.

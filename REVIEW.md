@@ -371,3 +371,7 @@ For 312 see [projections](notes/review-312-volumen.md), [power growth](notes/rev
 ## 30 December 2026 · 243, 635 and 839
 
 For 243 see [the band](notes/review-243-bandas.md), [the integral form](notes/review-243-pivotes.md) and [the jumps](notes/review-243-cadena.md). For 635 see [initial cases](notes/review-635-dos-lados.md), [two vertices and contraction](notes/review-635-dos.md) and [longer paths](notes/review-635-largos.md). The twelve relaxed histograms also have a separate C++ reproduction. For 839 see [automatic sequences](notes/review-839-automaticos.md), [lengths](notes/review-839-primos.md) and [another check of the construction](notes/review-839-lista.md). These are AI readings, with the external inputs indicated in each note. No human review or priority certification is implied.
+
+## 30 December 2026 · 963, 667 and 1146
+
+For 963 see [the shape](notes/review-963-forma.md), [intersections](notes/review-963-interseccion.md), [independent execution](notes/review-963-cierre.md), [holes](notes/review-963-huecos.md) and [recurrence](notes/review-963-recursion.md). For 667 see [paths](notes/review-667-retorno.md), [digits](notes/review-667-digitos.md), [counting](notes/review-667-saltos.md) and [the constant](notes/review-667-limite.md). For 1146 see [the local check](notes/review-1146-abajo.md) and [the global check](notes/review-1146-arriba.md). AI checks only. External inputs and limits are given in the notes.

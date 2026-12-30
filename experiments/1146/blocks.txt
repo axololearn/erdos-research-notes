@@ -1,0 +1,14 @@
+k 2 sets 16 plans 2 pairs 32
+k 3 sets 256 plans 12 pairs 3072
+k 4 sets 65536 plans 46 pairs 3014656
+k 6 sets 12 plans 6 pairs 72
+k 8 sets 12 plans 15 pairs 180
+k 10 sets 12 plans 34 pairs 408
+k 12 sets 12 plans 50 pairs 600
+k 14 sets 12 plans 48 pairs 576
+local obstruction 16 gap 3328 cylinder size 512
+local obstruction 20 gap 53248 cylinder size 2048
+local obstruction 24 gap 851968 cylinder size 8192
+local obstruction 32 gap 162482080 cylinder size 131072
+local obstruction 64 gap 455702429769662464 cylinder size 8589934592
+local obstruction 128 gap 3878352035435888409338149222148472832 cylinder size 36893488147419103232
