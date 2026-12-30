@@ -391,3 +391,7 @@ These are internal AI readings. See [51](notes/51/control.md), [719 orders](note
 ## 30 December 2026 · 51 and 719
 
 The [cutoff checks](notes/51/alcance.md) include three independent AI readings. The [intermediate range](notes/51/ventana.md) explicitly discards multiples of squares above the cutoff. For 719 see [the counting argument](notes/review-719-seis.md), [the tournament](notes/review-719-torneo.md) and the two readings of the circular labeling [here](notes/review-719-orden-circular.md) and [here](notes/review-719-arcos.md). The individual term for s omissions in that argument was clarified after review.
+
+## 30 December 2026 · 719 and 51
+
+For 719 see the readings on [Shearer's estimate and tournaments](notes/review-719-shearer.md) and [the weighted argument](notes/review-719-doble.md), including the exact checks of constants. The proof depends on earlier work as detailed [here](notes/719/frontera2.md). For 51 see [the sieve and incidences](notes/review-51-presupuesto.md) and [the second term](notes/review-51-segundo.md). These are internal AI checks.

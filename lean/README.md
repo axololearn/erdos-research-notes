@@ -68,6 +68,10 @@ The new formal parts cover [51 valuation identities and list bounds](../notes/51
 
 The new modules check [the exchange of prime factors, marked moments and margins](../notes/51/alcance.md) and [a tournament calculation and two saving criteria](../notes/719/lean2.md). The analytic inputs, the selections of primes and the random constructions remain on paper.
 
+## Edition 53
+
+The new [719 modules](../notes/719/lean2.md) check algebraic estimates and the propagation to higher ranks conditional on the initial covering bound. Establishing that initial case uses the written argument, external inputs and Python. For 51 the [finite lemmas](../notes/51/topes.md) concern incidences, valuations and the factorial construction. Sieve estimates and asymptotics remain on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

@@ -2,6 +2,11 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Decomposition for all ranks from 12287 and a criterion for totient multiplicities
+
+* [719, all orders and $r\ge12287$](notes/719/pendiente.md). Building on [Javi Lopez's marked pairs supplement](https://github.com/Javilop/erdos-719/tree/55b51cc9b0588c302f566b9af46c12b8bc8e8b0b/supplements/marked-pairs), we get a face cover of size at most $(k-1.004)\nu$ for arbitrary families of k-sets when $k\ge12288$. Here $\nu$ is the packing number with no repeated face. This lowers the starting rank of the decomposition result from 16383 to 12287. The proof uses two kinds of conflict, a continuation of the tangent bound in the independence estimate and a joint calculation of the marked moments. See the [scope and instructions](notes/719/relevo.md). Small ranks remain outside the proof.
+* [51, upper limits on odd valuations](notes/51/presupuesto.md). For nondecreasing caps on the odd prime exponents in $\varphi(m)$ we give an integral criterion for bounded $m/\varphi(m)$. For a common cap K we obtain a two-term expansion of the supremum. Only the upper estimate transfers directly to minimal preimages. Very large ratios require [many highly repeated factors in one band](notes/51/banda.md).
+
 ## A cutoff for the exponents in a primorial and two covering criteria
 
 * [51, cutoff theorem](notes/51/umbral.md). Suppose $N=\prod_{p\le y}p^{e_p}$ with exponent one up to Y and exponents at least two above Y, with no upper bound. Uniformly for $y^{0.0001}\le Y\le y$, the least preimage of $\varphi(N)$ is at most $(10000+o(1))\varphi(N)$. For every fixed $Y=y^\lambda$, $0<\lambda\le1$, the limsup of the ratio is at most $\max(10000,1/\lambda)$. This covers the interval left open in §§6–7 of [Haytoumi's consolidated note](https://github.com/ahaytoumi97/formal-conjectures/blob/ee7c261d68ce07395fdeed9521b50d1052386726/erdos51_consolidated.pdf). His bounds are better in several ranges. The proof combines an [averaged Brun–Titchmarsh estimate](notes/51/ventana.md) with [marked divisors and Maynard's theorem](notes/51/altos.md). Arbitrary exponent patterns and supports remain outside the argument.

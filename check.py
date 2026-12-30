@@ -11,6 +11,9 @@ def main():
     if not __debug__ or sys.version_info < (3,10):
         raise SystemExit("Use Python >=3.10 without -O")
     scripts = [
+        '51/caps',
+        '719/precio',
+        '719/torneos',
         '51/cut',
         '51/box',
         '719/orden',
