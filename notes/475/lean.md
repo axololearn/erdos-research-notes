@@ -22,3 +22,17 @@ En [P475Data](../../lean/Erdos/P475Data.lean) se especifican las dos listas Q. E
 Para 59 y 67, `reduce59` y `reduce67` concluyen `HasOrder T` para **todo** T que omita el cero a partir de una única hipótesis explícita `pairCover Q`. Ésta pide una ordenación válida de la unión disjunta de A y los opuestos de B para cada par con suma uno en ambos lados, los dos tamaños estrictamente inferiores al de Q y las restricciones de una de las dos familias de [espejo §2](espejo.md). Los [programas](../../experiments/475/) cubren esta hipótesis de forma exhaustiva fuera de Lean. En particular, ninguna prueba formal incorpora un axioma que declare correcto el resultado de C++.
 
 El [control de las tablas](../../experiments/475/check.py) comprueba las listas Q de Lean contra los dos métodos de formación de las familias en C++ y contrasta las cardinalidades mediante programación dinámica. Para las verificaciones completas desde la raíz se usa `python3 experiments/475/check.py --all` con Python 3.10 o posterior y un compilador C++17 con enteros sin signo de 128 bits. Se pueden elegir de uno a cuatro hilos para 67 con `--workers`. [Revisión de la correspondencia](../review-475-lean.md).
+
+## Orden explícito con suma común uno
+
+[P475Pairs](../../lean/Erdos/P475Pairs.lean) comprueba el orden de [parejas §1](parejas.md) en el módulo $2m+1$ para $m>0$. El dato Radii es la enumeración estrictamente decreciente de radios entre uno y $m-1$, con una diferencia al menos igual a la diferencia de índices. labels describe el conjunto de las dos etiquetas por radio con un uno opcional. La prueba de covers verifica la correspondencia en ambos sentidos y no_repeat la ausencia de pasos repetidos. Los teoremas strong y base_order verifican la distinción de todas las posiciones, incluida la inicial, y el enunciado de ordenación para este conjunto. extra_order añade un paso arbitrario ajeno al conjunto conservando la distinción de los prefijos positivos, ahora sin exigir evitar cero. El cambio de escala para una suma común invertible y la identificación de las órbitas de una reflexión quedan en papel. No se requiere primalidad.
+
+Se ejecutaron «lake build Erdos.P475Pairs» y las consultas «#print axioms» para los tres teoremas anteriores. Sólo aparecieron «propext», «Classical.choice» y «Quot.sound».
+
+## Reducción que conserva el tamaño
+
+[P475Size](../../lean/Erdos/P475Size.lean) verifica [seis §5](seis.md). El teorema moments da la identidad cuadrática en un anillo conmutativo con unidad. En el cuerpo primo, same_size_escape obtiene un elemento del propio conjunto que permite cambiar la suma a cero sin duplicados ni cero. El teorema from_zero_size demuestra la implicación para cada tamaño $1<n<p-2$ con la hipótesis de ordenación de todo conjunto de ese mismo tamaño y suma cero. Se compiló con «lake build Erdos.P475Size». Las consultas «#print axioms» de los tres teoremas sólo dieron «propext», «Classical.choice» y «Quot.sound». No hay cálculo de órbitas ni de reparaciones dentro de este módulo.
+
+## Alcance del último cambio
+
+La [dilatación](dilatacion.md) y los [dos caminos periódicos](onda.md) se tratan en papel. No se han incorporado a los módulos Lean. Los controles de las tablas y las pruebas numéricas de familias se ejecutaron en Python.

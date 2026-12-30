@@ -331,3 +331,7 @@ The three parts of the main argument have readings on [Gaussian approximation](n
 ## Uniform projections for 1192
 
 The interpolation proof accounts for intersections in [its review](notes/review-1192-interpolar.md). See also the [directions of chords](notes/review-1192-cuerdas.md) and [planar components](notes/review-1192-planos.md). For the stronger result see the AI readings of the [reduction](notes/review-1192-rectas.md), [four sections](notes/review-1192-cuatro.md) and [monodromy](notes/review-1192-duales.md).
+
+## Stratification, cyclic orderings and tree embeddings
+
+The reviews for [stratification](notes/review-23-tasa.md), [finite cyclic orderings](notes/review-475-seis.md), [the large core](notes/review-580-tercio.md) and [oriented paths in the embedding argument](notes/review-580-desbalance.md) are internal AI checks. The proof with opposite omitted elements overlaps Kapre's Corollary 2 as explained in [the scope note](notes/475/balance.md).

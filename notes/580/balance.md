@@ -40,3 +40,14 @@ No se conocen aquí tales listas en todo huésped del problema. El control de la
 ### Relevo
 
 Una vía pendiente consiste en usar el peso real de los padres, en lugar de una sola oportunidad por padre útil, para mejorar el segundo sorteo. Conviene separar los árboles cuyo núcleo tiene muchas hojas de los restantes. Si el núcleo tiene pocas hojas y H es denso, probar primero Kaul y Reiniger, y comprobar si variantes de empaquetamiento por suma de grados ya cubren el caso. Otra vía es acoplar las urnas al cruce inicial con listas parcialmente superpuestas. Antes de abrir una vía, revisar las fuentes y aportaciones del portal en [frontera](frontera.md), incluidas las novedades posteriores a diciembre de 2026 si las hay. Para comprobar el tramo finito de dos urnas basta repetir el programa desde la raíz sin desactivar las aserciones. No se precisa construir los grafos ni los árboles de esos tamaños.
+
+## Segunda vuelta
+
+29–30 de diciembre de 2026 UTC. Los nuevos turnos siguen usando k vértices en el árbol. Ninguna de las condiciones de grado siguientes se deduce aquí para un huésped arbitrario del problema.
+
+* 23:16–23:36. [Estrellas](estrellas.md) da un criterio por la parte de grado interior bajo de la lista. [Reserva](reserva.md) y [reinicio](reinicio.md) llegan a un criterio suficiente de grado interior máximo $\lfloor5k/16\rfloor$ entre los k altos, sin grados mínimos sobre los demás.
+* 23:36–23:56. [Tres sitios](tres-sitios.md), [dos libres](dos-libres.md) y [varios libres](varios-libres.md) dan grado interno mínimo $9k/13$. El resultado sobre el bosque con aislados no requiere grados exteriores. Se incorporó a la edición 36.
+* 23:56–00:16. [Recorte](recorte.md) y [cuarto](cuarto.md) permiten descartar altos. [Tercio §4](tercio.md) obtiene que si $k-r$ vértices de grado total al menos k en un grafo de $2k$ inducen mínimo $\delta$ con $4\delta\ge3k-r-3$, cabe todo árbol de k vértices. [Dos revisiones](../review-580-tercio.md) y [control del margen](../review-580-bosque.md).
+* 00:16–00:36. [Parejas](parejas.md) elimina la condición desde los ordinarios en ciertos injertos, por emparejamiento de Hall y el teorema de árboles antidireccionales. [Desbalance](desbalance.md) da una condición por grados medios sobre un emparejamiento cualquiera. Se busca que la elección de las etiquetas dependa de las ramificaciones concretas. Los alcances de [Lean](lean.md) son parciales.
+
+Los antecedentes y las diferencias se registran en [frontera](frontera.md). Sigue abierta la transición entre las dos bandas de grado cuando el árbol tiene a la vez trayectos largos de grado dos y ramificaciones internas en ambas clases.

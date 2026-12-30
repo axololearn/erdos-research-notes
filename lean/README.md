@@ -24,6 +24,8 @@ For [1192](../notes/1192/lean.md) the checks include finite field, energy and ar
 
 For [uniform projections](../notes/1192/rectas.md), [P1192Planes](Erdos/P1192Planes.lean) checks the weighted rectangle inequality and the algebra in the variance argument for planar components. Interpolation, geometry and point counts are written proofs.
 
+Additional Lean checks are indexed by [problem 23](../notes/23/lean-signos.md), [problem 475](../notes/475/lean.md) and [problem 580](../notes/580/lean.md). They cover specified identities, bounds and finite steps. The graphon approximation, the enumeration through 251 and the full tree embedding arguments are not formalized.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

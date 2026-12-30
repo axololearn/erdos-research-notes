@@ -1,0 +1,22 @@
+# Codegrados pequeños de baja masa
+
+30 de diciembre de 2026 UTC. [Raras](23/raras.md) revisada en particular en §§1, 2 y 4. No hallé defecto invalidante.
+
+* La retirada de filas cuesta a lo sumo $D/\eta$. Si una fila retenida no supera c en grado, sus no aristas distintas son malas y tiene masa al menos $1-c-\eta$. Al contar diagonales ya se incluiría ella misma y la alternativa desaparece. En ausencia de filas así, una pareja cuyas filas difieran a un lado en a lo sumo c no puede ser arista. El argumento de la diferencia opuesta produce no aristas malas de peso a lo sumo $\eta$ y se puede repetir a la inversa. Para clases enlazadas, los vecinos comunes de una pareja sin arista tienen que salir de al menos una fila de la arista testigo. La cota $2\eta$ hace mala esa no arista, luego se cobra la unión dentro de $B_x$, sin multiplicidad por clases.
+* Para una hipotética terna de clases en triángulo, los dos extremos de una arista entre dos de ellas tienen un vecino común real en la tercera por el límite $2\eta$. Para clases separadas la masa de la segunda permite escoger y fuera de $B_x$. Dentro de una clase, al completar las aristas se igualan las filas y basta el grado de una. La normalización de la masa retenida no disminuye los codegrados.
+* En la ruta VC, excluir primero la unión de malos garantiza que cualquier testigo de la pareja faltante en una traza de ocho sobre nueve posiciones tiene codegrado estrictamente mayor que c con la columna excluida. Si coinciden como vértices se usa el grado de la fila. Repeticiones de columnas impiden de entrada la fragmentación de esas nueve posiciones. Los nueve conjuntos de vecinos comunes serían disjuntos dos a dos porque cada testigo ve a todas las otras columnas. Son imposibles pues $9c>1$. El cálculo original satisface tanto la cota sobre pares indistinguibles como la de Sauer y Shelah.
+* En el corte de la escalera se usa $e<1/17$ y únicamente la cuenta por rotación de [holgura §4](23/holgura.md). Para el pentágono o Clebsch la densidad se expresa en pares ordenados y por eso se divide por diez. La normalización en la escalera sólo mayoraría su coste sobre las masas originales. Al reponer una masa h con signos aleatorios, cada arista repuesta contribuye con probabilidad un medio, por lo que basta $h/2\le\delta/4$. El máximo de las cotas indicadas, más esa aportación, queda bajo .035. El umbral alto concuerda con [Balogh, Clemen y Lidický, teorema 2](https://arxiv.org/pdf/2103.14179#page=2).
+
+## Refuerzo sencillo por trazas repetidas
+
+Se puede tomar $2^{-42}$ en lugar de $2^{-64}$. Poner $m=2^{39}$ y usar 100 columnas. Tras descontar los malos de todos los representantes, las diferencias simétricas entre sus filas tienen masa mayor que $2c-m\eta>4/17$. El número de trazas distintas es al menos m menos el número de parejas con trazas iguales. No hace falta que cada pareja se distinga. La esperanza mínima de dicho número ya supera la cota de Sauer y Shelah, según la desigualdad entera
+\[
+ \left(m-\sum_{i=0}^8\binom{100}{i}\right)17^{100}>\binom m2 13^{100}.
+\]
+Comprobada con enteros. Sigue valiendo $2m\eta=\delta/4$ cuando domina esta ruta.
+
+## Adenda de la versión final de dimensión cinco
+
+El refuerzo a $2^{-26}\delta^2$ se sostiene y reemplaza las constantes de las dos secciones anteriores. En particular los representantes se escogen sin pares malos, de modo que una arista entre clases exige la arista entre los representantes. El cociente es por tanto un subgrafo del original y se ahorra tirar las clases pequeñas. Los dos gastos de masa son ahora $\delta/2$ cada uno. El presupuesto de pares repuestos en §4 es $\delta/2$ de coste y deja el máximo bajo .038.
+
+Para la fragmentación de seis posiciones, $[z,x_1]$ pesa más que c por la elección de representantes y el vecino común existente. Como $z y_1$ es arista, ese conjunto está contenido en $N(x_1)\setminus N(y_1)$. Esto excluye también $x_1=y_1$ y da la diferencia inversa por dicotomía. El código de la columna garantiza $w([x_1,y_1])>c$. Los otros cinco conjuntos de vecinos comunes son disjuntos de $N(z)$ por $z y_j$, de $N(y_1)$ por $x_j y_1$ y dos a dos por $x_j y_i$. De ahí las nueve unidades de c, sin contar doble. Las cifras numéricas dan esperanza al menos 11856216 y cota de trazas 8303633. La posible repetición de una columna no aumenta la dimensión VC. El factor $2^{-26}$ concuerda con $m=2^{24}$ y la definición de $\eta$.

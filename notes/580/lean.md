@@ -71,3 +71,42 @@ La elección de posiciones y los argumentos de minimalidad, existencia de una ar
 Los argumentos de obstrucción mínima, la procedencia de estas cotas y la asignación de cada y no excepcional a un vecino concreto quedan en papel.
 
 [Erdos.P580Together](../../lean/Erdos/P580Together.lean) cubre el movimiento simultáneo de [varios libres §1](varios-libres.md). En el código S son las posiciones ocupadas más z, que se usa como nombre de la hoja pendiente. W denota el conjunto más pequeño de bloqueadores del vértice elegido, escrito $A_y$ en la nota. P denota las plazas libres que cumplen simultáneamente los contactos necesarios. assign_free las asigna a los bloqueadores siempre que haya suficientes. place_inj comprueba la inyectividad al pasar la hoja a y, el ocupante de y a z y sus bloqueadores a las plazas escogidas. together comprueba a la vez todas las aristas del árbol resultante, suponiendo las condiciones locales y que los bloqueadores son independientes. Queda en papel la derivación de esas condiciones a partir del árbol y de la inserción incompleta.
+
+## Dos vecinos por marca y posiciones fijas
+
+30 de diciembre de 2026 UTC. [Erdos.P580Trim](../../lean/Erdos/P580Trim.lean) compiló por lake build. Las dos declaraciones sólo usan propext, Classical.choice y Quot.sound.
+
+* next_two_star demuestra la existencia de la siguiente columna con dos vecinos libres en [recorte §3](recorte.md), por doble cuenta de aristas. La condición numérica es ahora $4r\le k$ como en [cuarto §2](cuarto.md). Se presupone la cuenta de plazas y el grado disponible tras descontar los centros ya usados.
+* trim_switch comprueba el conteo y la transposición de [recorte §4](recorte.md). T da las aristas obligatorias del subconjunto mínimo y F las ausencias entre las posiciones de R, con la diagonal. Se parte de una asignación con un fallo en x, grado obligatorio de x a lo sumo dos, cota D en las ausencias relevantes y la cota de suma de grados de los ocupantes en las ausencias de x. El y obtenido da una transposición inyectiva que fija todo lugar no móvil y repara todas las aristas obligatorias.
+
+Quedan en papel la selección de marcas en caminos verticales, la obtención de la asignación parcial con conflicto por minimalidad y el paso desde la transposición hasta la incrustación del árbol.
+
+## Recolocación de las estrellas
+
+30 de diciembre de 2026 UTC. [Erdos.P580Third](../../lean/Erdos/P580Third.lean) compiló por lake build. Las tres declaraciones sólo usan propext, Classical.choice y Quot.sound. Se usa el margen mejorado de [tercio §4](tercio.md).
+
+* bad_used suma las ausencias de las columnas usadas malas C en W y deduce la primera cota del §4. Se parte de la cota fila a fila para las ausencias en C, de las intersecciones de tamaño a lo sumo uno en W de las columnas no usadas B y del número máximo D de contactos en W de una mala.
+* free_budget deduce $|A|(t+1)>k+t$ usando el tamaño suficiente de A, el límite de las malas, las cuotas de f y el margen $3r+4D\le k+3$.
+* available_pair demuestra la existencia de una columna con dos filas accesibles por la última doble cuenta, dados los grados mínimos de las filas hacia B y la desigualdad estricta.
+
+Se usa la transposición anterior una vez colocadas las estrellas. Quedan en papel la selección, el bosque contraído, los traslados de hasta dos ocupantes del §2 y la obtención de las hipótesis combinatorias a partir del huésped.
+
+[Erdos.P580RowsFree](../../lean/Erdos/P580RowsFree.lean) cubre la elección de los destinos de los traslados en [tercio §4](tercio.md). shift_one da una fila compatible fuera de las prohibiciones y de la reserva cuando el contacto adicional o bien tiene menos de D prohibiciones, o bien alguna prohibición fuera de F, o bien pierde la propia reserva. shift_two elige dos filas distintas cuando las prohibiciones del segundo movimiento dependen del resultado del primero. La identificación de la diagonal con una prohibición y la conservación de las demás aristas del bosque al usar esas dos filas se mantienen en papel. Compilación por lake build y comprobación de los tres axiomas usuales.
+
+## Núcleo de filas emparejadas
+
+30 de diciembre de 2026 UTC. [Erdos.P580Pairs](../../lean/Erdos/P580Pairs.lean) importa la equivalencia finita de Hall de P19Hall. Compilación y revisión de los tres axiomas usuales.
+
+* paired_rows comprueba [parejas §1](parejas.md), desde las dos partes de igual tamaño y mínimo hacia la segunda, hasta la elección de filas R con biyección f hacia la unión completa de sus vecindades y la cota d por fila, incluyendo su propia etiqueta.
+* paired_next encuentra una nueva etiqueta y su columna, ambas sin usar, para colocar un paso de dos aristas desde una fila ya ocupada. U incluye las etiquetas reservadas y se supone de tamaño menor que d.
+
+La construcción del digrafo, las contracciones del árbol, el uso de los teoremas orientados y la iteración de los pasos hasta colocar el prefijo o el árbol entero se mantienen en papel.
+
+## Coste de los cambios de sentido
+
+30 de diciembre de 2026 UTC. [Erdos.P580Drift](../../lean/Erdos/P580Drift.lean) compilado con los tres axiomas usuales.
+
+* prefix_transfer prueba la desigualdad para los dos conjuntos de vecinos de [desbalance §4](desbalance.md), dados los límites de las probabilidades de prefijo por posición, la comparación entre prefijos de dos posiciones y la cota del primer cambio. Toma una probabilidad estricta máxima e inserta ese umbral común en las dos sumas. Sirve también con L uno para la transferencia no ponderada.
+* paired_all deduce el umbral del árbol orientado de la cota uniforme para el emparejamiento en §3, dados los límites de a, b y u. En el código g es ya el grado medio de salida, por lo que la media de los grados cruzados es g+1.
+
+La deducción de las hipótesis sobre los prefijos desde los órdenes, la inducción de saltos y la contracción de P quedan en papel.

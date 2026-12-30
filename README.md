@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Three partial results on finite graphs and cyclic orders
+
+* [Problem 23](notes/23/estratos.md). If B is the supremal normalized cost of making a triangle-free graph bipartite, the optimum on n vertices is $Bn^2-o(n^{3/2})$. The proof samples independent layers of one extremal graphon. It leaves B undetermined. See also [sparse exceptional pairs](notes/23/raras.md).
+* [Problem 475](notes/475/seis.md). All subsets omitting six nonzero residues have the required ordering for primes through 251 in the stated range. The finite computation extends earlier coverage through 101. [A formula for pairs](notes/475/parejas.md) works at arbitrary odd orders with invertible common sum. [Lists](notes/475/intervalos.md) permit prescribed forbidden differences and interval sums for sizes 3 through 17 under the characteristic hypothesis.
+* [Problem 580](notes/580/tercio.md). In a graph on $2k$ vertices, take $k-r$ vertices of degree at least k and let D be their number minus the minimum degree they induce. The condition $3r+4D\le k+3$ suffices to embed every tree of order k. See §4 for the last three units. A [separate bound](notes/580/desbalance.md) measures changes of orientation in the directed tree argument.
+
+None of these results settles the corresponding unrestricted problem.
+
 ## Uniform projections over prime fields and Erdős 1192
 
 For fixed $C,\delta>0$ and dimension $r\ge2$, a multiset of $cp$ points in $\mathbb F_p^r$ with $1\le c\le C$ and at least $\delta p^r$ linear forms having all fibres of size c lies on a bounded number of affine lines. See [the proof](notes/1192/rectas.md), the [interpolation lemma](notes/1192/planos.md) and [six numerical checks](experiments/1192/rectas.py).
