@@ -33,3 +33,28 @@ python3 -B experiments/195/centros_lean.py varios | cmp - lean/Erdos/P195Ninetee
 ~~~
 
 El generador usa los dos archivos de texto `centros.chain` y `varios.chain`, así como `centros.py` y `alas.py` de la misma carpeta. No requiere la red. Las revisiones de la argumentación por otros agentes de IA son distintas de la comprobación de Lean y de una lectura humana.
+
+## Ampliación del 30 de diciembre
+
+[P195Tables](../../lean/Erdos/P195Tables.lean) verifica por el núcleo las filas y excepciones para las clases interiores de [demora](demora.md) y [proyecciones](proyecciones.md), en los teoremas delay y projections. También comprueba en cone cuáles son los dos únicos tipos de parejas de distintos dígitos del prefijo interior que pueden emitir desde las tres clases relevantes. Los tres teoremas carecen de axiomas. Su interpretación para etiquetas concretas, la codificación de palabras y los órdenes auxiliares están argumentados por escrito.
+
+[P195Projection](../../lean/Erdos/P195Projection.lean) verifica projected, la obligación de la etiqueta $2y-x$ a partir de las comparaciones de la plantilla, y waiting, la cota de cardinal por encima de un conjunto F dado de etiquetas situadas antes del cero. Se aportan los testigos de cada etiqueta nueva y la disjunción. El enunciado usa una función inyectiva de tiempos en los naturales que evita las progresiones sobre todos los enteros. No se necesita sobreyectividad. La prueba para un orden auxiliar general, que puede tener otros puntos con pasado infinito, sigue siendo la escrita.
+
+Compilados ambos con `lake build Erdos.P195Tables Erdos.P195Projection`. La consulta `#print axioms` de waiting dio sólo propext, Classical.choice y Quot.sound. [Revisión de correspondencia](../review-195-proyecciones.md).
+
+En [P195Relay](../../lean/Erdos/P195Relay.lean), forcing y relay verifican el paso determinista de [relevo, §2](relevo.md). Cuatro posiciones de dobles invertidos de paso h positivo fuerzan la llegada de $e-2h$ al corte o el par de inversiones simultáneas con centro en una de las tres primeras posiciones. Se usa la misma inyección de tiempos sin cuaternas que en P195Projection. El teorema no invoca Hales–Jewett ni da las densidades, cuyo argumento es escrito. Compilado con `lake build Erdos.P195Relay` y comprobados los tres axiomas usuales para relay.
+
+[P195Mirror](../../lean/Erdos/P195Mirror.lean) comprueba la reflexión hacia la otra semirrecta en [espejo §§4–5](espejo.md). alternating da la alternativa determinista de orden a partir de la inversión, second y recover verifican las dos formas y la recuperación de ambos parámetros. ratio y strict_three_halves dan los cocientes estrictos 1.08 y 1.5 bajo las restricciones respectivas sobre h y k. No se formalizan el uso del certificado de 301 etiquetas ni el recuento. Compilado con `lake build Erdos.P195Mirror` y comprobado que los axiomas son un subconjunto de los tres usuales.
+
+[P195Overlap](../../lean/Erdos/P195Overlap.lean) verifica los signos de los dos cruces en [compresión §2](compresion.md) con los errores dados. Para [solapes §2](solapes.md) comprueba la cota estricta de la diferencia truncada, crecimiento estricto y recuperación de p y q con la diferencia fijada. En §§4–5 cubre las dos conversiones de una terna en inversión simultánea a partir de las comparaciones indicadas, la recuperación de u y v, el intercambio de residuos impares y el error temporal. Se permiten tiempos arbitrarios fuera de las cuatro etiquetas de cada exclusión. El lema triangular de Fourier, las sumas de multiplicidades y las conclusiones asintóticas permanecen en la argumentación escrita. Compilado con `lake build Erdos.P195Overlap` y comprobados los tres axiomas usuales para los diez teoremas.
+
+[P195Period](../../lean/Erdos/P195Period.lean) verifica los tres cambios de representante cíclico con la relación aritmética, signos y cota del cuarto término en [período §4](periodo.md). También el cambio de paridades al levantar dos veces el ciclo impar y el cambio de escala por residuos de §5 con signo de los índices no nulos y conservación de la ventana. Compilado con `lake build Erdos.P195Period`, los cuatro teoremas tienen un subconjunto de los tres axiomas usuales. No se formalizan la aplicación de separación cualitativa al ciclo, la construcción binaria ni la estimación asintótica.
+
+## Productos de comparadores y ventana
+
+30 de diciembre de 2026 UTC. [P195Phase](../../lean/Erdos/P195Phase.lean), compilado con lake build Erdos.P195Phase. Las consultas de axiomas de project y returns dan lista vacía, y la de shell da propext, Classical.choice y Quot.sound.
+
+* project preserva caminos de la misma longitud al repetir o descartar comparadores en un producto con primer bit común. returns transporta dos retornos desde un vértice alcanzable a partir de la tupla universal, a cualquier conjunto no vacío cerrado hacia delante de otro producto. Es el primer mecanismo de [automático §2](automatico.md).
+* shell prueba la cuaterna de [ventana §1](ventana.md) una vez dadas la preferencia de paridad para parejas con reflexión izquierda dentro del centro y la imposibilidad de continuar una terna decreciente de paso dos. La inyectividad es la de los tiempos y las comparaciones entre las tres partes corresponden a los dos cortes del enunciado.
+
+La separación de paridades, el muestreo, las propiedades asintóticas de cadenas de Markov, el bombeo, el argumento de períodos y el teorema de Montero siguen en papel.

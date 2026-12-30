@@ -347,3 +347,7 @@ For 64, see the reviews of the [factor argument](notes/review-64-factor-general.
 ## Cycle length sets, hexagon factors and games
 
 For 84 see the checks of [apex support](notes/review-84-apice.md), [heights](notes/review-84-altura.md) and [two special vertices](notes/review-84-dos.md). For 64 see [hexagonal returns](notes/review-64-hexagonos.md) and the [additional case of coincident ports](notes/review-64-hexagonos-pares.md). For 778 see the [finite check](notes/review-778-dos-calculo.md), [large extensions](notes/review-778-ampliacion.md), [column argument](notes/review-778-columnas.md) and [selection step](notes/review-778-hall.md). These reports are AI checks and give no external guarantee of priority.
+
+## Divisor sums and arithmetic progressions
+
+For 470 see the reviews of the [squarefree search](notes/review-470-ocho.md), [interval argument](notes/review-470-intervalos.md), [arbitrary exponents](notes/review-470-potencias.md), [five-prime code](notes/review-470-cinco.md) and [excess two](notes/review-470-exceso.md). For 195 see [automata](notes/review-195-automata.md), [states](notes/review-195-estados.md), [inversions](notes/review-195-espejo.md) and [windows](notes/review-195-ventana.md). These are adversarial checks by AI agents. No external referee report or assurance of priority is implied.

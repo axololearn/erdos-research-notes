@@ -32,6 +32,8 @@ Further checks are described for [64](../notes/64/lean.md), [810](../notes/810/l
 
 See the additional [hexagon checks](../notes/64/lean.md), [cycle-set calculations](../notes/84/lean.md), [two-star positions](../notes/778/dos-estrellas.md) and [column responses](../notes/778/columnas.md). These formal arguments address selected component lemmas.
 
+See [interval translations and numerical cutoffs](../notes/470/lean.md) and [order restrictions](../notes/195/lean.md). The finite searches and the complete pen-and-paper proofs are outside these Lean statements.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

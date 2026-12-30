@@ -1,0 +1,5 @@
+direct extensions 10288
+extensions with two translates 11545
+semiperfect prefixes 6463
+suffix of at most two primes 652
+All branches certified.

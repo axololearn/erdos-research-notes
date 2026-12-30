@@ -2,6 +2,13 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Odd weird numbers and orderings of the integers
+
+* Problem 470(i). We exclude odd weird numbers with [up to five distinct prime factors, allowing arbitrary exponents](notes/470/cinco.md), and [up to eight in the squarefree case](notes/470/ocho.md). There is no limit on their size in either proof. Independently, an odd squarefree integer satisfying [the equation σ(n) = 2n + 2](notes/470/exceso.md) must be larger than 10^75 and have at least 26 prime factors. These are computer-assisted results. See [prior work](notes/470/frontera.md).
+* Problem 195. The [finite-state obstruction](notes/195/automatico.md) applies to comparators with a specified aperiodicity property on one arithmetic ray, with any finite number of states. It uses the scaling result of Montero Cañete. See also [simultaneous inversions](notes/195/espejo.md), [a local test on three blocks](notes/195/ventana.md) and [further background](notes/195/frontera.md).
+
+These partial results leave the unrestricted questions open. Proofs and discussion of the assumptions are in Spanish.
+
 ## Cycle length sets, hexagon factors and two-player games
 
 * [Problem 84](notes/84/balance-0156.md). The number of distinct sets of cycle lengths realized on $n$ vertices by a forest with an added apex is at most $2^{0.615n+o(n)}$. [Proof for arbitrary forests](notes/84/apice.md) and [further families](notes/84/balance-1730.md). These upper bounds for restricted classes leave the lower bound in the original problem open.

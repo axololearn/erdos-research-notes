@@ -1,0 +1,6 @@
+boundary interval 3253
+complete cut 3383
+deficient 6551
+nodes 35755
+semiperfect 6507
+All branches certified.
