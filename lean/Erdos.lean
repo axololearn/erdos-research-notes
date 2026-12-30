@@ -1,6 +1,7 @@
 import Erdos.P107Cuts
 import Erdos.P107Shapes
 import Erdos.P1146Blocks
+import Erdos.P1146Thresholds
 import Erdos.P1192Angle
 import Erdos.P1192Cones
 import Erdos.P1192Flow
@@ -274,6 +275,8 @@ import Erdos.P84Suffix
 import Erdos.P84Triangle
 import Erdos.P963
 import Erdos.P963Charges
+import Erdos.P963Forest
+import Erdos.P963Guard
 import Erdos.P982Grid
 import Erdos.P982Intervals
 import Erdos.P982Rank

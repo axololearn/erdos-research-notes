@@ -1,0 +1,10 @@
+H 2 M 4 odd 2 min F 8 triangles 0 section incidences 0
+H 3 M 6 odd 4 min F 18 triangles 12 section incidences 0
+H 4 M 8 odd 8 min F 32 triangles 34 section incidences 16
+H 5 M 10 odd 16 min F 48 triangles 124 section incidences 62
+H 6 M 12 odd 32 min F 69 triangles 348 section incidences 198
+H 7 M 14 odd 64 min F 92 triangles 980 section incidences 570
+H 8 M 16 odd 128 min F 118 triangles 2564 section incidences 1550
+H 9 M 18 odd 256 min F 145 triangles 6564 section incidences 4090
+H 10 M 20 odd 512 min F 176 triangles 16276 section incidences 10272
+H 11 M 22 odd 1024 min F 212 triangles 39604 section incidences 25272

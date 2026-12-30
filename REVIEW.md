@@ -375,3 +375,7 @@ For 243 see [the band](notes/review-243-bandas.md), [the integral form](notes/re
 ## 30 December 2026 · 963, 667 and 1146
 
 For 963 see [the shape](notes/review-963-forma.md), [intersections](notes/review-963-interseccion.md), [independent execution](notes/review-963-cierre.md), [holes](notes/review-963-huecos.md) and [recurrence](notes/review-963-recursion.md). For 667 see [paths](notes/review-667-retorno.md), [digits](notes/review-667-digitos.md), [counting](notes/review-667-saltos.md) and [the constant](notes/review-667-limite.md). For 1146 see [the local check](notes/review-1146-abajo.md) and [the global check](notes/review-1146-arriba.md). AI checks only. External inputs and limits are given in the notes.
+
+## 30 December 2026 · 1146 and 963
+
+For 1146 see [the prerequisites and four readings](notes/1146/control.md). For 963 see [control of the matrix](notes/review-963-control.md), [uniqueness](notes/review-963-unicidad.md) and [the original family](notes/review-963-arcoiris.md). All readings are internal AI checks.

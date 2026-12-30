@@ -2,6 +2,13 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Diagonal slices and the rainbow forest obstruction
+
+* [1146](notes/1146/tasa.md). In the cyclic formulation modulo $2^k$, the expansion bound has a factor $\exp(-O(\log k\sqrt{\log\log\log k/\log\log k}))$. The proof combines [diagonal sections](notes/1146/diagonal.md), [quantitative descent](notes/1146/subespacios.md) and [summing the scales](notes/1146/escalas.md). It uses the earlier work of Davis and Javi Lopez and the quantitative Subspace Theorem of Evertse and Ferretti. The factor still tends to zero.
+* [963](notes/963/unica.md). A family of positive integer sets has a unique largest dissociated subset, yet admits no forest on its subset sums containing an edge for every required distance. The obstruction concerns a proposed proof route. The [seven-element guarantee](notes/963/siete.md) from 128 to 255 remains a separate positive result.
+
+Both questions remain open here.
+
 ## Seven elements with distinct subset sums, strict jumps and binary digits
 
 * [963](notes/963/siete.md). Every set of 128 distinct reals contains seven elements whose subset sums are all distinct. This gives the requested floor bound from 128 through 255. The proof uses the earlier affine results and the theorem of Zixuan He listed in the [comparison](notes/963/frontera.md). To reproduce the finite classifications, run the C++20 commands in the last section from experiments/963. There is also a [conditional recurrence](notes/963/diametro.md).

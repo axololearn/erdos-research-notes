@@ -52,6 +52,10 @@ See [243](../notes/243/lean.md), [635 §8](../notes/635/impuro.md) and [839](../
 
 See [963](../notes/963/lean.md), [667](../notes/667/lean.md) and [1146](../notes/1146/comprobaciones.md). Lean checks selected counting, recurrence and averaging steps. The finite classifications, graph constructions, Diophantine estimates and asymptotic conclusions are outside these modules.
 
+## Edition 49
+
+See [1146](../notes/1146/control.md) for the finite summation and separation statements and [963](../notes/963/lean.md) for selected steps in the obstruction. The Diophantine inputs, asymptotic estimates and construction of the full family remain on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.
