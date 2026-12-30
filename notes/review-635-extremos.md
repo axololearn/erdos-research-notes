@@ -1,0 +1,7 @@
+# Lectura de los extremos en el 635
+
+30 de diciembre de 2026 UTC. [Extremos](635/extremos.md). Sin objeción invalidante.
+
+* Tres factores primos de la parte impar mayores que B darían al menos $(B+1)^3>L$. Las sumas de Chebyshev son uniformes y cuando $X<B$ sólo queda la potencia de dos. Evaluar el cociente geométrico en $-\sigma$ da $l$ salvo signo, de donde se controla también cada potencia que atraviesa ambos factores.
+* El corte admite $\tau=0$. Para los otros signos, $a(m+1)\ge2L$ da el error expuesto. En cada coeficiente de Lagrange, la cancelación de la menor potencia de dos deja denominador impar. Sólo el nodo de mayor valor conserva numerador impar. El producto de diferencias puede ser par, pero sólo se necesita un entero no nulo. El coste en el exponente no supera $R/10$ y el total es $O(L^{1/3}\log^4 L)$ en esta parte.
+* Contrasté [Volokitin §3](https://github.com/jeckside/erdos-635/blob/102e7f237264d8af61888486222612282bebdc93/paper/main.tex), líneas 190–210 de la copia. La desigualdad izquierda es estricta y la derecha cerrada. Los cruces se cuentan sobre reservas potenciales antes del descarte. El factor es a lo sumo $(A+1)/(A-1)\le3$. Para diez pasos se usa $K=30T$. El recorte completo del artículo es mayor y no queda reemplazado. Dos primos distintos mayores que $\sqrt N$ tienen producto mayor que $N+1$ porque su diferencia es al menos dos para N grande. Cada último múltiplo es único y $N-(y-p)<2p$ da la otra aplicación.

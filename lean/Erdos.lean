@@ -120,6 +120,10 @@ import Erdos.P261Sweep
 import Erdos.P295
 import Erdos.P295Excess
 import Erdos.P295Packing
+import Erdos.P312
+import Erdos.P312Batches
+import Erdos.P312Powers
+import Erdos.P312Windows
 import Erdos.P44Carry
 import Erdos.P44Defect
 import Erdos.P44Fibers
@@ -171,6 +175,10 @@ import Erdos.P616Balance
 import Erdos.P616Chain
 import Erdos.P616Double
 import Erdos.P616Spread
+import Erdos.P635Parity
+import Erdos.P635Pure
+import Erdos.P635States
+import Erdos.P635Triple
 import Erdos.P64
 import Erdos.P644
 import Erdos.P644Complete

@@ -1,0 +1,7 @@
+degree 1 tested 14
+degree 2 tested 91
+degree 3 tested 364
+degree 4 tested 1001
+degree 5 tested 2002
+degree 6 tested 3003
+degree 7 tested 3432

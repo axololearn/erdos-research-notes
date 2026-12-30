@@ -2,6 +2,13 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Approximation by unit fractions and a search for maximum sets
+
+* [312](notes/312/quintos.md). For a finite list of positive integers with repetitions allowed and large reciprocal mass $K$, the best deficit from one on the lower side is at most $\exp(-c\sqrt K(\log K)^{3/2}/\sqrt{\log\log K})$. The argument builds on Davis and uses recent geometric preprints, including Chen and Yuan on Bost's conjecture. We have checked the scope of the external statements. We rely on their proofs. The target is an exponent linear in $K$.
+* [635](notes/635/estados.md). For each fixed threshold $t\ge2$ we obtain an exact deterministic search in time $\exp(O_t(\log^2(2N)))$ using the weights of Volokitin and the stability bound of López Sanz. This is an existence result with two unspecified constants. We also bound the [height of pure exchanges](notes/635/puros.md) building on Ibáñez Sánchez and study [mixed exchanges](notes/635/caminos.md). A general formula for the maximum remains open.
+
+Both results are partial. The arguments are in Spanish.
+
 ## Sidon extensions, binary expansions and local transversals
 
 * [44](notes/44/balance.md). Counting trees improves a lower bound for extensions of an arbitrary fixed Sidon prefix when the prefix is large. We also give limitations on some modular constructions.

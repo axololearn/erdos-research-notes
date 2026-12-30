@@ -1,0 +1,6 @@
+polarization and centroids: 144 tests
+prime 5 max intersection 4
+prime 7 max intersection 4
+prime 11 max intersection 4
+prime 41 max intersection 4
+prime 97 max intersection 4
