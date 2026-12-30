@@ -34,6 +34,8 @@ See the additional [hexagon checks](../notes/64/lean.md), [cycle-set calculation
 
 See [interval translations and numerical cutoffs](../notes/470/lean.md) and [order restrictions](../notes/195/lean.md). The finite searches and the complete pen-and-paper proofs are outside these Lean statements.
 
+For 461 see [the finite inversion, mixture and factorial test](../notes/461/lean.md). For 470 see [exact subset sums for 1155](../notes/470/lean.md). The asymptotic and additive arguments are on paper. For 64 the [new list lemma](../notes/64/lean.md) assumes the existence of an unavoidable list.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

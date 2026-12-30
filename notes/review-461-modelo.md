@@ -1,0 +1,31 @@
+# Lectura adversarial del modelo de una posición
+
+30 diciembre UTC. [Modelo](461/modelo.md), §§1–4. Sin objeción invalidante. Interpreto las sucesiones permitiendo una elección conjunta de ley para cada sucesión de N y A admisibles. No hay uniforme un solo crecimiento de la brecha que domine toda escala $o(\log T)$ al mismo tiempo.
+
+## Inversión y signos
+
+* La telescopía da $H(m+1)-H(m)=f(m+1)$ al compensar los integrales, y en m igual a uno la expresión con c vale exactamente uno. La cota superior de $R(m)$ resulta de la secante y la inferior de la tangente a la derecha. En esta última, $\sum_{k\ge m}\alpha(k+1)^{-\alpha-1}\ge f(m+1)$. Con la mitad correspondiente se obtiene al menos $f(m)/4$. En una celda, justo antes del extremo derecho, el límite es $R(m+1)-f(m+1)\ge-3f(m+1)/4$. El resto es decreciente y el denominador $f(v)$ no baja de $f(m+1)$, lo cual da la cota inferior uniforme incluso al acercarse a un entero. La cota superior usa $f(m)/f(v)=(v/m)^\alpha$, y cuando $v/m>3/2$ se resta un integral de longitud al menos media unidad. El salto normalizado vale uno.
+* La identidad de convolución en y da uno pues al agrupar por el producto n el sumando se vuelve $n^{-\alpha}\sum_{k\mid n}\mu(k)$. El factor $y^\beta$ en el término principal cambia $m^{-\alpha}N^{-\beta}$ a $m^{-1}$ y la corrección tiene exactamente el factor $\theta$. En el resto se tiene $k^{-\alpha}R(y/k)=y^{-\alpha}D_\beta(y/k)$, como se necesita para $y^\beta U_\beta(y)$.
+* Entre enteros $D'_\beta(v)=\alpha D_\beta(v)/v-1$. Esto da variación $O(B)$ en $[1,B]$ aun al variar $\beta$ y al restringir por composición con la sucesión monótona de argumentos $y/k$. El máximo de $|\sum_{k\le x}\mu(k)|$ para $x\le y$ es $o(y)$ por el teorema de los números primos. Ambas constantes son independientes de $\beta$. Al fijar b primero, se puede obtener $e^b|U_u(y)|<1/2$ en el tramo grande y $(3/4)y^{b/\log N}<7/8$ en el acotado. Así el supremo estricto de (3) no necesita continuidad en los cortes. La diagonal en T para aumentar b permite N repetido, pues todas las relaciones necesarias son límites en T.
+
+## Ley, escalas y barrera
+
+* La inversión en múltiplos es finita y probada agrupando cada producto de índice y multiplicador. La suma de masas atómicas es $1-\theta$ y son todas estrictamente positivas, incluido m igual a N. Los exponentes en la otra rama son geométricos finitos casi seguramente. Si un mismo resultado V se alcanza por ambas ramas se suman las masas. La igualdad requerida usa productos de potencias primas de tamaño total a lo sumo N, no sólo cada potencia separada. La proyección se hace después de usar $1/p$ para todos los primos del intervalo cerrado $[T,N]$. Mertens da una suma $o(1)$ incluso si T mismo es primo.
+* La primera cola finita se acota integrando la función decreciente $x^{-\alpha}$ desde cero, que es integrable para cada $\beta>0$. Para la segunda, $(m/N)^\beta\le1$ y eventualmente $Te^{-KA}\to\infty$ para cada K fijo. La rama no acotada puede contribuir masas arbitrariamente grandes de $\log V$, pero sólo interesa su probabilidad $o(1)$. Los tres cuantificadores en la proposición son compatibles.
+* Para $\delta>0$ se puede tomar cualquier entero $k>\max(1,1/\delta)$ y luego $1/k<a<b<\min(1,(1+\delta)/(k+1))$. La cota de momentos en §4 funciona. Un control explícito aún más directo es acortar el intervalo para que $\lambda=\log(b/a)<1$. Entonces
+$$
+ {\bf1}_{Z=k}\ \ge\ ((Z)_k-(Z)_{k+1})/k!,
+ \qquad
+ \liminf\Pr(X>T)\ge \lambda^k(1-\lambda)/k!>0.
+$$
+En $Z=k+1$ el lado derecho se anula y en valores mayores es negativo. La frontera exacta se entiende entre exceso de exponente tendente a cero y exceso fijo positivo. Si el exceso no tiende a cero, hay al menos una subsucesión de la segunda clase que impide la tercera propiedad de la proposición a lo largo de toda la sucesión.
+
+## Alcance bibliográfico
+
+Leí las conclusiones de [McKenna](https://doi.org/10.5281/zenodo.25698270), en particular teorema 1 y corolario 3, y el uso del modelo primo independiente en sus comparaciones. Allí hay un argumento de selección entre intervalos y restricciones sobre una eventual falla, con el corte primo estricto que se usa aquí. No vi en ese trabajo la ley de mezcla con frecuencias exactas hasta N y concentración en la doble escala. Las búsquedas adicionales por título y autor, «Erdős 461», «one position», «divisibility marginals», «exact frequencies», «Möbius inversion», «sieve», «Kubilius model», «smooth components» no identificaron un antecedente que contuviera esta conjunción. La rama geométrica independiente y el método de momentos son clásicos. No es una certificación de novedad. El alcance queda correctamente separado de un sistema de T posiciones enteras. Aun el requisito $1/d$ exacto con d que no divide T impide tal interpretación.
+
+## Adenda de §5
+
+La uniforme de unidades módulo D sí se proyecta a la uniforme de unidades para cada divisor, incluso si no se conservan todos los primos. Para $g\mid d$ las probabilidades $\Pr(a\mid\gcd(V,d))=1/a$ con $a\mid d$ determinan la masa de cada valor de g por inversión. Una vez dividido por g, la distribución es uniforme en unidades módulo $d/g$, también para $g=d$ por la convención de un único residuo. La ley de Z es por tanto marginalmente uniforme en cada módulo pedido y las proposiciones de residuos desplazados son funciones del residuo en el mínimo común múltiplo. En la rama finita toda valoración que se pretende conservar es estrictamente menor que el exponente de la potencia correspondiente en D.
+
+La convergencia exponencial usa correctamente el extremo inferior $m_0=N^{1-v/b_N}$ tendente a infinito para cada v fijo. En el intervalo la suma difiere de la integral del modelo por a lo sumo $O(\beta/m_0)$ además del error relativo uniforme sobre los pesos. Los intervalos con ambos extremos positivos capturan en el límite masa arbitrariamente próxima a uno. La traslación por $\beta\log(T/N)$ tiende a cero y la proyección, la rama geométrica y la posible alteración de las valoraciones en ella aportan $o(1)$ en probabilidad. En particular la adenda se sostiene para la posición Z. La observación de que una posición uniforme en un intervalo que empiece en Z requiere información adicional es esencial.

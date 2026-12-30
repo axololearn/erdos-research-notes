@@ -115,8 +115,10 @@ import Erdos.P23Variation
 import Erdos.P295
 import Erdos.P295Excess
 import Erdos.P295Packing
+import Erdos.P461Model
 import Erdos.P470Band
 import Erdos.P470Cut
+import Erdos.P470Seed
 import Erdos.P475
 import Erdos.P475Data
 import Erdos.P475Pairs
@@ -177,6 +179,7 @@ import Erdos.P64Calendar
 import Erdos.P64Charge
 import Erdos.P64Defects
 import Erdos.P64Hexagons
+import Erdos.P64List
 import Erdos.P64Packing
 import Erdos.P64Paths
 import Erdos.P64Peeling

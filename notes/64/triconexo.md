@@ -1,5 +1,7 @@
 # La pérdida de logaritmo iterado persiste en cúbicos 3-conexos
 
+**Atribución corregida el 30 de diciembre.** [Wang, §2](wang.md) ya usa ventanas de longitudes separadas para una cota inferior. El argumento de esta nota controla la cobertura cuando todas las piezas se integran en un solo cúbico 3-conexo.
+
 29 de diciembre de 2026. Refuerzo de [escalas §5](escalas.md). Para cualquier entero fijo $g_1\ge3$ existen grafos simples cúbicos 3-conexos de cintura al menos $g_1$ y órdenes N no acotados tales que, para **cualquier** longitud común p, una familia de ciclos de longitud p disjuntos por aristas cubre a lo sumo
 \[
                               O(N/\log^* N)

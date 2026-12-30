@@ -351,3 +351,11 @@ For 84 see the checks of [apex support](notes/review-84-apice.md), [heights](not
 ## Divisor sums and arithmetic progressions
 
 For 470 see the reviews of the [squarefree search](notes/review-470-ocho.md), [interval argument](notes/review-470-intervalos.md), [arbitrary exponents](notes/review-470-potencias.md), [five-prime code](notes/review-470-cinco.md) and [excess two](notes/review-470-exceso.md). For 195 see [automata](notes/review-195-automata.md), [states](notes/review-195-estados.md), [inversions](notes/review-195-espejo.md) and [windows](notes/review-195-ventana.md). These are adversarial checks by AI agents. No external referee report or assurance of priority is implied.
+
+## Frequency model and divisor sums
+
+The model in 461 passed [one review](notes/review-461-inversion.md) and a [second reading](notes/review-461-modelo.md). In 470, the [review](notes/review-470-salto.md) caught the missing value 1152. The argument now avoids it. These are adversarial checks by AI agents.
+
+## Attribution in problem 64
+
+See the [independent comparison](notes/review-64-wang.md) and a [second check](notes/review-64-attribution.md). The latter clarified the smaller edge deletion budget used for the adaptation. These checks do not certify Wang’s whole proof.

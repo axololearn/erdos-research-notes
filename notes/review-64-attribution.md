@@ -1,0 +1,8 @@
+# Verificación de atribuciones y de la adaptación
+
+Leí [atribución](64/wang.md) y los puntos 1–3 de la [comparación](review-64-wang.md) contra Wang v1, pp. 2–6 y 9, Ma v1, pp. 2–5, y [escalas](64/escalas.md). No hallé objeción invalidante bajo la reserva formulada sobre la construcción de Wang.
+Con la lista fija y aislados conservados baja la media en 2/N por arista y se pondera por aristas, sin perder otro factor por longitud. El módulo 2d puede excluir las potencias, como muestra la subdivisión de Ma.
+Para la adaptación del punto 3 hay que reducir el presupuesto del punto 1. Basta continuar mientras se hayan borrado a lo sumo N/500 aristas, pues el déficit de escalas crece hasta como máximo $(2^{-211}+.004)N<.005N$. El valor de un cuarto sólo corresponde a la aplicación inicial de media.
+La diferencia entre f en 3s/2 y 2s en la selección de Ma es $.005\log(4/3)/(\log(3es/2)\log(2es))$, suficiente para (2) de Wang con constante menor. El grado medio de al menos 2.99 y la cintura fija suficientemente alta garantizan el tamaño del núcleo.
+La frontera tras la poda cuesta a lo sumo $n/101+o(n)$ incidencias. Basta sumar esto al déficit inicial del núcleo. Quitar grados cero o uno reduce el déficit y quita a lo sumo n aristas. Aun después de restar $.06n$ aristas incidentes a grados dos queda una entre grados al menos tres, dando d igual a uno en cada uso.
+No se requiere la cintura creciente de Ma para esta selección. El resultado de potencia común con exponente 300 es una adaptación condicional, no la cota de exponente cuatro ni una validación de todos los enlaces posteriores de Wang.

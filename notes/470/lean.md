@@ -8,3 +8,7 @@ El [módulo P470Band](../../lean/Erdos/P470Band.lean) usa intervalos semiabierto
 Los argumentos sobre divisores concretos, multiplicatividad, persistencia de las hipótesis, exhaustividad del árbol y cálculos en [ocho](../../experiments/470/ocho.py) y [cinco](../../experiments/470/cinco.py) no están formalizados íntegramente. Las notas separan el razonamiento matemático de las salidas reproducibles.
 
 El [módulo P470Cut](../../lean/Erdos/P470Cut.lean) añade al [caso de exceso dos](exceso.md) la cota inferior del producto dada una pareja de congruencias y la coprimalidad, la cota J sobre el déficit positivo y la combinación de desigualdades para los dos últimos primos. La deducción de la coprimalidad y de las congruencias a partir de la suma de divisores permanece en el texto. El árbol completo y su recuento se comprueban en [Python](../../experiments/470/exceso.py).
+
+## Ampliación del 30 de diciembre, salto
+
+En [P470Seed](../../lean/Erdos/P470Seed.lean), Has permite usar o descartar cada entrada de la lista, en orden. Se prueba por traslaciones la descripción exacta de las sumas para la lista de los quince divisores propios de 1155. Se comprueban la equivalencia para los múltiplos de tres al añadir 1155 y la regla de reserva de [salto](salto.md), que evita 1152. No se formalizan aquí la identificación aritmética de la lista, Kneser, las agrupaciones de primos ni el argumento de los niveles superiores.

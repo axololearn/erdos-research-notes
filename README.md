@@ -2,6 +2,17 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Attribution for problem 64
+
+Thanks to [LittleProposition](https://github.com/axololearn/erdos-research-notes/commit/8a7238f39a6370ef2c5b1f157975f44884be4246#commitcomment-217865481) for pointing out [Xiaolin Wang’s preprint](https://aixiv.online/abs/2612.10358). [This correction](notes/64/wang.md) explains what follows from Wang’s candidate result and from adapting the argument with [Fuhong Ma’s work](https://arxiv.org/abs/2612.42014).
+
+## Divisibility frequencies and a block of nearby primes
+
+* For problem 461, [a random integer uniform modulo every d up to N](notes/461/modelo.md) can still have its smooth part typically far below T when N = T^(1+o(1)). For N ≥ T^(1+δ) with fixed δ > 0, the exact frequencies alone force positive probability of exceeding T. The model is for one random integer. The problem asks about actual intervals and remains open.
+* For problem 470, [a large first step after 1155](notes/470/salto.md) permits a semiperfectness criterion with many additional primes between P and 2P, under the stated excess condition. See the [corrected gap in the seed](notes/review-470-salto.md).
+
+The proofs and scope notes are in Spanish.
+
 ## Odd weird numbers and orderings of the integers
 
 * Problem 470(i). We exclude odd weird numbers with [up to five distinct prime factors, allowing arbitrary exponents](notes/470/cinco.md), and [up to eight in the squarefree case](notes/470/ocho.md). There is no limit on their size in either proof. Independently, an odd squarefree integer satisfying [the equation σ(n) = 2n + 2](notes/470/exceso.md) must be larger than 10^75 and have at least 26 prime factors. These are computer-assisted results. See [prior work](notes/470/frontera.md).
@@ -91,6 +102,8 @@ In degree six we obtain [45 colours in the absence of triangles and pentagons](n
 In the [weighted triangle problem](notes/107/triangulo.md) with corners of weight two and interior points of weight one, the maximum number of interior points avoiding a convex subset of weight at least seven is fourteen. The interior points can be in arbitrary general position. We use [the weighted obstruction model of Davis and Codex](https://itsdavis.com/solved-conjectures/results/erdos-szekeres-ordered-cluster-profiles/weighted-obstructions/). See also [bounds for extensions of cups](notes/107/perfil.md) and [necessary patterns for a counterexample](notes/107/lado.md). For all results, scope, proof checks and dependencies, see the [guide](notes/107/balance.md). Run [the SAT certificates](experiments/107/certificates.py) separately with CaDiCaL 3.0.1 and C++17. The [classical 32-point lower bound](notes/107/triangulo.md#4-catorce-interiores-y-ampliación-a-32-puntos) is an application. No counterexample to the Erdős–Szekeres conjecture is asserted.
 
 ## Erdős 64 and cycle lengths
+
+**Attribution update, 30 December.** We missed [Xiaolin Wang](https://hexagonmath.org/pdf/2612.07624v1) and [Fuhong Ma](https://arxiv.org/abs/2612.42014), both dated 25 December. Wang’s proposed upper bound already implies the coverage order for one unrestricted length by deletion. We withdraw any novelty claim for that consequence and for the separated scales. See [the comparison and acknowledgement](notes/64/wang.md) for the power-of-two restriction, the length bound and the 3-connected example.
 
 * In a graph of order N with sufficiently large girth and $\sum_v(3-d(v))_+\le 2^{-211}N$, [edge-disjoint cycles of a common power-of-two length](notes/64/escalas.md) cover $\Omega(N/\log^* N)$ edges, with length $O((\log N)^4)$. This argument uses [Fangtang's high-girth work](https://hexagonmath.org/pdf/2612.07229v1). The order of coverage is [sharp even on 3-connected cubic graphs](notes/64/triconexo.md) for any fixed girth requirement and even for unrestricted common lengths.
 * Suppose a graph has no power-of-two cycle. Let X consist of the vertices outside triangles whose three vertices have degree three. Delete X and contract these triangles. Then [the size of X plus the maximum number of vertex-disjoint decagons in the contraction](notes/64/nueve.md) is at least a positive absolute fraction of the original order. This uses [a transfer via terminals](notes/64/terminales.md), [contact estimates](notes/64/contactos.md), [pentagons](notes/64/pentagonos.md) and the ring metric of [Martínez](https://erdosproblemaday.com/submission/8ggnwf). The decagon case remains an obstacle.

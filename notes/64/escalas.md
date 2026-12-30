@@ -1,5 +1,7 @@
 # Escalas y cobertura por ciclos de una misma longitud
 
+**Atribución corregida el 30 de diciembre.** [Wang y Ma](wang.md) dan antecedentes directos del argumento de escala. La propuesta a evaluar aquí incluye la restricción simultánea a una potencia de dos de tamaño a lo sumo $C(\log N)^4$.
+
 Giro 1, 29 de diciembre de 2026. Esta nota refina [intervalos](intervalos.md), con las mismas dependencias de [Fangtang](https://hexagonmath.org/pdf/2612.07229v1) indicadas allí y los mismos logaritmos en base dos. Los vértices y las aristas de un ciclo simple son distintos, sin exigir que sea inducido.
 
 **Propuesta.** Existen constantes positivas absolutas $c,C$ y un entero $g_*$ tales que, en cualquier grafo simple no vacío de orden N, cintura al menos $g_*$ y

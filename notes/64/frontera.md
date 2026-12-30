@@ -1,5 +1,7 @@
 # Fuentes y límites del problema 64
 
+**Rectificación del 30 de diciembre.** [Wang y Ma, ambos del 25 de diciembre](wang.md), deben leerse antes de las comparaciones históricas de abajo. La separación de las escalas ya está en Wang. Su cota propuesta implica el orden de cobertura para una longitud común arbitraria.
+
 29 de diciembre de 2026, revisión inicial desde las 20:33 UTC. Se cotejaron la [ficha del catálogo](https://erdosproblemaday.com/problem/64) y la [base de teorth](https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml) en el registro 64, con estado informal falsifiable a 31 de agosto de 2025. El enunciado pregunta si todo grafo finito simple no vacío con grado mínimo al menos tres tiene un ciclo simple de longitud $2^k$ con $k\ge2$. Se permiten cuerdas. La existencia de un enunciado en Lean no certifica una solución. Se revisaron las 50 fichas individuales descargadas del portal y su alcance. La revisión bibliográfica no equivale a ejecutar todos los programas ni a validar todas las demostraciones.
 
 ## Comparación preliminar
