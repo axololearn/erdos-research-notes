@@ -143,6 +143,7 @@ import Erdos.P317Grid
 import Erdos.P317Margin
 import Erdos.P317Minima
 import Erdos.P317Slope
+import Erdos.P317Triple
 import Erdos.P357Cross
 import Erdos.P357Cyclic
 import Erdos.P357Exp
@@ -258,6 +259,9 @@ import Erdos.P719Order
 import Erdos.P719Priority
 import Erdos.P719Roots
 import Erdos.P719Slope
+import Erdos.P749
+import Erdos.P749Hardy
+import Erdos.P749Shift
 import Erdos.P761
 import Erdos.P761Alphabet
 import Erdos.P761Even

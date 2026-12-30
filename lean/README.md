@@ -88,6 +88,10 @@ The scope notes for [1200](../notes/1200/lean.md), [467](../notes/467/lean.md) a
 
 The [scope note](../notes/317/lean.md) records the finite steps formalized for interpolation, divisibility, grids, simultaneous row minima and correction by a pair of reciprocal terms. The probability limits, prime estimates and the complete assembly of the proofs are on paper.
 
+## Edition 58
+
+See the [three-cut scope](../notes/317/lean-ternas.md) for digit costs and algebra. P749, P749Hardy and P749Shift concern finite steps in counting, summation and transfer. The asymptotic arguments and the conditional existence implication are paper proofs.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

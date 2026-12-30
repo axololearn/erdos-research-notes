@@ -2,6 +2,11 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Three signed sums and a criterion for almost complete additive coverage
+
+* For [Problem 317](notes/317/frontera.md) write $M(n)$ for the smallest positive signed sum of reciprocals with coefficients in $\{-1,0,1\}$. A [three-cut comparison](notes/317/ternas.md) gives $\liminf(-\log M(n))/n\le 0.866767142565$ and an interval of ratio 1.0001 in every sufficiently large $[X,1.235X]$ on which the ratio is below 0.867. We also obtain [frequency bounds](notes/317/frecuencia.md) and examine the [limits of the independent local method](notes/317/dual.md). Both original questions remain open.
+* For [Problem 749](notes/749/frontera.md) the [residue and arc inequalities](notes/749/escalas.md) give necessary conditions on dense sets with bounded representation functions. A [block argument](notes/749/bloques.md) detects recurring patterns in short differences. A [sufficient criterion](notes/749/traslados.md) uses bounded representations, uniform counts in windows, control of close pairs and logarithmic Fourier decay. Existence of a set meeting all the assumptions remains open.
+
 ## Critical distribution of distinct reciprocal sums
 
 For fixed digit cap d the set of values consists of the sums of $c_j/j$ over $1\le j\le n$ with integer $0\le c_j\le d$. The case $d=2$ is a translate of the signed sums of [Problem 317](notes/317/frontera.md). Both questions on the smallest positive sum remain open in these notes.

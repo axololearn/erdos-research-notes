@@ -14,3 +14,7 @@
 Para bajar el margen a $C_d n^{-1/5}$ basta usar $\pi(\sqrt m)\ll\sqrt m/\log m$ y $\sum_{p>\sqrt m}p^{-2}\ll 1/(\sqrt m\log m)$ por tramos diádicos. Así se absorbe $H_n$. En exponentes uno la reserva parcial se utiliza con un valor elegido de $T_1(K)$ en $[1/2,1]$. El coste efectivo es entonces $\le\sum_{m<p\le\sqrt n}1/(sp)\ll1/s$ de nuevo por tramos diádicos. En §3 el coste ya es $o(n^{-1/5})$.
 
 La descripción de [P317Grid](../lean/Erdos/P317Grid.lean) coincide con [local §1](317/local.md). En binary la hipótesis es $n+d\le d2^r$, equivalente a la cota de $d(2b-1)$ cuando $2^r=2b$. Para los $t_p$ bastan cifras con potencias a lo sumo $t_p$, pues todos los sumandos son no negativos. En simultaneous, loc da el valor pedido en una coordenada y away se aplica al complemento al quitar esa coordenada de la suma. No se presupone la coprimalidad de los q dentro de ese lema pues ya se suministra away. No repetí la compilación.
+
+### Adenda P317Grid
+
+Contrasté las dos declaraciones con local §1 y lean.md por lectura. En binary la hipótesis $n+d\le d2^r$ para $2^r=2b$ incluye el extremo $d(2b-1)$ y permite poner $d=1$ para cada corrector. El parámetro n del lema es el numerador, no la longitud de la serie. En simultaneous se resta una sola vez $w_i$ y el resto suma términos divisibles por $q_i$, exactamente lo exigido para $t_iL_m/(bq_i)$. No se formaliza que los correctores satisfacen esas hipótesis. Sin objeción de alcance.

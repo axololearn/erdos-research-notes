@@ -413,3 +413,7 @@ For 85 see the separate readings of [triangle loads](notes/review-85-carga.md), 
 ## 30 December 2026 · 317
 
 See the readings of [local membership](notes/review-317-interior.md), [entropy](notes/review-317-entropia.md), [the limit laws](notes/review-317-borde.md), [lattice completion, constants and counting](notes/review-317-recuento.md), [interpolation](notes/review-317-factorial.md), [multiple polynomial cases](notes/review-317-ramas.md) and [lattice directions](notes/review-317-direccion.md). A logarithm in the entropy estimate was corrected. The asymptotic theorems are paper proofs.
+
+## 30 December 2026 · 317 and 749
+
+See the checks of [the integer product](notes/review-317-producto.md), [the cut argument and dual](notes/review-317-mitades.md), [residue counts](notes/review-749-escalas.md), [the Hardy estimate](notes/review-749-hardy.md), [block patterns](notes/review-749-bloques.md), [windows](notes/review-749-ventanas.md) and [translated bands](notes/review-749-traslados.md).

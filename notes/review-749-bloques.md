@@ -1,0 +1,7 @@
+# Revisión del argumento de diferencias
+
+No encontré fallo. El paso a los bloques exige $b/\sqrt R\le a/2$ y para H grande se tiene $X/H\ge H^\eta$ y $\sqrt X/H\le H^{-\eta/2}$. La cota de las parejas es al menos $a^2H/16-b\sqrt X/2$ y da el c indicado. Si el complemento de la primera alternativa se cumple, Cauchy en las $HJ$ entradas da la densidad expresada e incluso descarta ese complemento cuando C es demasiado pequeño.
+
+En el argumento de progresiones cada configuración creciente fija una razón de paso interna j entre 1 y $L-1$, y fijado j se determina el grupo, aun para k dos. Así se obtiene la cuenta en ambos ejes del producto por doble utilización y pérdida sólo $O(\rho J^2H^2)$ al recortar. Para deducir el último párrafo de la prueba, cada progresión de índices fija como mucho $H^2$ progresiones de diferencias y un conjunto de m diferencias produce como mucho $m^2$ de ellas al fijar dos posiciones. Cada suma de testigos distingue el bloque menor y cada par de representaciones ordenadas fija d hasta signo, recuperable por positividad.
+
+En el ejemplo $S+4p^2S$ las separaciones entre puntos de S de índices consecutivos son al menos $p+1$. La distancia entre copias de S es al menos $4p^2(p+1)-2p^2>p^3$. Todas las $p(p-1)/2$ diferencias positivas interiores a S son distintas por Sidon y se reproducen p veces. La energía normalizada es $p^2p(p-1)/(2p^3)=(p-1)/2$. El ejemplo sólo impide una deducción por bloque.
