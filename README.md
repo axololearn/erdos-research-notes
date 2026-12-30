@@ -2,6 +2,11 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Transferring small factors and sieving pairs
+
+* [51, arbitrary support up to a fixed power](notes/51/traspaso.md). For $N=\prod_{p\le y}p^{e_p}$ we get an absolute bound for the least-preimage ratio of $\varphi(N)$ under three restrictions. Up to $Z=y^\tau$ the sum of exponents is at most $\sqrt y$. In $(Z,y/2]$ the sum of reciprocals of missing primes is sufficiently small. In $(y/2,y]$ a single fixed reduced arithmetic progression has exponent one with a sufficiently small constant proportion of exceptions. The last two tolerances may depend on the progression. The argument builds on Haytoumi's carriers. It transfers all small factors by a simultaneous choice of divisors and uses [a sieve for two nearly balanced factors](notes/51/rugosos.md). Other supports and unrestricted exponents at small primes remain open.
+* [238, results and limitations](notes/238/continuidad.md). The hypothesis $c_-=0$ on sifted intervals would give an infinite limsup for the run length divided by $\log x$ for each fixed minimum gap. See [the more precise sufficient conditions](notes/238/minimos.md), [requirements in arithmetic progressions under failure](notes/238/inversa.md) and [the cost of reducing several gaps to one by affine maps](notes/238/copias.md). Neither the hypothesis nor the required conclusion at every large x is established here.
+
 ## Decomposition for all ranks from 12287 and a criterion for totient multiplicities
 
 * [719, all orders and $r\ge12287$](notes/719/pendiente.md). Building on [Javi Lopez's marked pairs supplement](https://github.com/Javilop/erdos-719/tree/55b51cc9b0588c302f566b9af46c12b8bc8e8b0b/supplements/marked-pairs), we get a face cover of size at most $(k-1.004)\nu$ for arbitrary families of k-sets when $k\ge12288$. Here $\nu$ is the packing number with no repeated face. This lowers the starting rank of the decomposition result from 16383 to 12287. The proof uses two kinds of conflict, a continuation of the tangent bound in the independence estimate and a joint calculation of the marked moments. See the [scope and instructions](notes/719/relevo.md). Small ranks remain outside the proof.

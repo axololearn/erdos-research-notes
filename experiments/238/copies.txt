@@ -1,0 +1,5 @@
+copies, excluded, retained, overlap counts 176 74 4 [(0, 10846), (1, 352), (3, 352), (4, 352)]
+gap, common difference, hits 2 176400 195
+gap, common difference, hits 4 176400 191
+gap, common difference, hits 6 176400 392
+gap, common difference, hits 8 176400 198

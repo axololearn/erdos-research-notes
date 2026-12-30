@@ -395,3 +395,7 @@ The [cutoff checks](notes/51/alcance.md) include three independent AI readings. 
 ## 30 December 2026 · 719 and 51
 
 For 719 see the readings on [Shearer's estimate and tournaments](notes/review-719-shearer.md) and [the weighted argument](notes/review-719-doble.md), including the exact checks of constants. The proof depends on earlier work as detailed [here](notes/719/frontera2.md). For 51 see [the sieve and incidences](notes/review-51-presupuesto.md) and [the second term](notes/review-51-segundo.md). These are internal AI checks.
+
+## 30 December 2026 · 51 and 238
+
+For 51 see the [review map](notes/51/control2.md). Two readings found an endpoint issue for real y and the second interval has been enlarged. For 238 see the readings on [the operator](notes/review-238-operador.md), [the marked detector](notes/review-238-esquina.md), [short intervals](notes/review-238-intervalos.md), [a positive character class](notes/review-238-positiva.md), [minima](notes/review-238-minimos.md), [two lengths](notes/review-238-ventanas.md), [the inverse implication](notes/review-238-inversa.md), [isolation](notes/review-238-aislar.md) and [translated classes](notes/review-238-traslados.md). These are internal AI checks.

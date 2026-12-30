@@ -107,6 +107,10 @@ import Erdos.P19Palette
 import Erdos.P19Polynomial
 import Erdos.P19Swap
 import Erdos.P19Triples
+import Erdos.P238Copies
+import Erdos.P238Lower
+import Erdos.P238Moments
+import Erdos.P238Rows
 import Erdos.P23Codegree
 import Erdos.P23Core
 import Erdos.P23Cover
@@ -147,6 +151,7 @@ import Erdos.P475Split
 import Erdos.P51Box
 import Erdos.P51Caps
 import Erdos.P51Cut
+import Erdos.P51Transfer
 import Erdos.P580Charges
 import Erdos.P580Cycle
 import Erdos.P580Drift

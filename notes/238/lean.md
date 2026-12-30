@@ -1,0 +1,19 @@
+# 238 · Alcance de Lean
+
+[**Erdos.P238Lower**](../../lean/Erdos/P238Lower.lean) verifica el paso de la cota de las potencias al obstáculo en [descenso §2](descenso.md), con la versión de parámetro libre sugerida en [la lectura](../review-238-operador.md). Para un endomorfismo aditivo D de un grupo abeliano normado y un x con $D^kx=0$, si $\|D^iy\|^2\le a^i\|y\|^2/i!$ para todo y y todo $0\le i<k$, entonces para $0<q<1$ y $a\ge0$
+$$
+ (1-q)\|x\|^2\le e^{a/q}\|x+Dx\|^2 .
+$$
+El lema principal es `lower`. La prueba usa telescopaje de las normas, Cauchy y la serie exponencial. En §2 se aplica con $a=\tau^2/\lambda$ y $q=1/2$. En §5 se cambia $a$ a $\Delta\tau^2/\beta$.
+
+La construcción del espacio cociente, la estimación de las potencias mediante integración y todos los argumentos aritméticos quedan en papel.
+
+Para evitar la coincidencia de símbolos, al aplicar el lema abstracto a una lista de grado máximo K se toma $k=K+1$. Comprobados el build y los tres axiomas estándar de la declaración principal.
+
+El mismo módulo prueba la optimización final de [detector §5](detector.md) en `ceiling`. Se usan $a=\rho+\epsilon$, $b=\mu$, $c=\sqrt{v_\epsilon/w}$, $t=\sqrt{\mu}$. Las estimaciones que desembocan en esa desigualdad siguen en papel.
+
+[**Erdos.P238Rows**](../../lean/Erdos/P238Rows.lean) prueba el paso combinatorio de [pendientes §1](pendientes.md) utilizado también en [mínimos](minimos.md). Para cada fila no vacía, ordenar todos sus primos y representar los huecos por una lista de booleanos con valor verdadero cuando el hueco supera H. Las funciones first y longest cuentan vértices. En una lista sin aristas dan uno. La fila vacía se representa con lista vacía pero masa cero. En cut se controla el número de vértices con el de cortes y el máximo de los tramos. En row se toman como datos de una ley finita pesos no negativos, masas a lo sumo uno más la longitud y costes al menos el número de valores falsos. Por ello se permite contar todas las parejas cortas en vez de sólo las consecutivas. Si la suma ponderada de masas supera A veces la suma ponderada de costes incrementados en uno, existe una fila de masa positiva con más de A vértices en un tramo. Las estimaciones de ambos promedios, la construcción de las filas y el paso del dato aritmético a la lista siguen en papel.
+
+[**Erdos.P238Moments**](../../lean/Erdos/P238Moments.lean) trata la versión de soporte finito de [duplicar §5](duplicar.md). El lema single comprueba la inversión binomial que da la ortogonalidad final. La función mask es la suma alternada hasta K de los coeficientes de j, y para K par y $j>0$ es $\binom{j-1}K$ por mask_succ. En cumulate se prueba la identidad de la suma de $c_n$ hasta K a partir de los momentos binomiales con signo de la medida real sobre $0,\ldots,N$. Finalmente compare deduce que dicha suma es al menos la masa total si los momentos con signo de órdenes superiores a K son no negativos. El paso a las colas infinitas no se sigue de truncar sin más los $c_n$, pues se podrían perder los signos. La continuación analítica, el paso al límite y las estimaciones de criba se presentan sólo en papel.
+
+[**Erdos.P238Copies**](../../lean/Erdos/P238Copies.lean) prueba la suma de exponenciales de [copias §2](copias.md). Las cantidades son $r_p=1/p$, $v_{ip}=|I_{ip}|/(2p)$ y la etiqueta de i es el tipo de su pareja. El lema copies supone las dos restricciones locales sobre las intersecciones, el presupuesto total por primo y el presupuesto para dos tipos distintos. Acota la suma de las exponenciales positivas tras excluir una etiqueta, usando la cuerda en chord y la identificación de una posible excepción en ceiling. La prueba de los presupuestos por reducción de fracciones, la eliminación de los determinantes y los argumentos de criba y construcción se mantienen en papel. Ejecutado el build y comprobados los tres axiomas usuales para copies.
