@@ -166,6 +166,10 @@ import Erdos.P44Carry
 import Erdos.P44Defect
 import Erdos.P44Fibers
 import Erdos.P44Recover
+import Erdos.P454Flat
+import Erdos.P454Marks
+import Erdos.P454Profiles
+import Erdos.P454Sieve
 import Erdos.P461Model
 import Erdos.P467
 import Erdos.P467Clock
@@ -266,6 +270,13 @@ import Erdos.P667Digits
 import Erdos.P667Harris
 import Erdos.P667Lines
 import Erdos.P667Return
+import Erdos.P677Critical
+import Erdos.P677Energy
+import Erdos.P677Jet
+import Erdos.P677Local
+import Erdos.P677Minor
+import Erdos.P677Symbols
+import Erdos.P677Tail
 import Erdos.P719Cycle
 import Erdos.P719Links
 import Erdos.P719Order

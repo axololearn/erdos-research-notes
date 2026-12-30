@@ -1,0 +1,19 @@
+# Revisión de la rama real y el recuento
+
+30 de diciembre de 2026 UTC. Lectura de [cónicas](677/conicas.md) con el §8 del texto original de Cheung y Perplexity Computer fijado en la nota, y el teorema 3.1 de Evertse y Ferretti. No localizo una objeción invalidante. El teorema A y las cotas (62) del original se toman como entradas para el recuento final.
+
+**Rama.** El promedio de los logaritmos de los desplazamientos divididos por la altura contiene sólo los términos pares con signo negativo. Al restar los del denominador queda el signo positivo de (3). La desigualdad para el término con potencia negativa sale de $(1-b^i)/d\le i$ y de retirar d en cada potencia estrictamente positiva de la serie binomial de $(1-dY)^{-2i}$. Las dos razones geométricas de las mayorantes son $1/4$ y $4/9$. El resto de logaritmo cuesta $\sum_{j\ge2}(1/4)^j/2=1/24$. Rouché cuenta con multiplicidad y la raíz simple pega en todo el disco por unicidad. En el intervalo real de interés, hasta el extremo superior, $b/(1-dY)^2\le1$, de modo que la derivada en Y conserva el signo negativo y no se pierde la solución de los productos. La cota de Cauchy sobre discos de radio $1/8$ basta incluso en el extremo k=7.
+
+**Coeficientes.** Recalculé con Sympy los cuatro niveles de la serie, extrayendo en el paso k el coeficiente de $t^k$ del miembro izquierdo de (3) dividido por d al sustituir la suma de los términos conocidos de Y. El nuevo coeficiente entra con multiplicador $-1$. Obtuve
+$$
+  B=(h-1)(27bh-3b+37h-13)/360,
+$$
+que justifica $|B|<1$.
+
+Al dividir las dos expresiones por sus factores de h recuperé exactamente los F,G del manuscrito. La división euclídea en b de $u^2G$ por F dio el Q indicado y el resto $-36(9h-1)L(567bh-63b-713h+17)$, que tiene el signo de (5). Repetí también `python3 experiments/677/conicas.py`, 361 productos y $L=35168/50625,-80865/65536$ en los dos enteros de transición.
+
+**Ceros.** Un hiperplano propio da una relación no trivial ya que el cambio de v en Y tiene pendiente no nula y la última coordenada pasa a $t/k^2$. En cinco alturas distintas las Y son distintas porque la variación de $a_1$ a partir de A se acota por $32t$. Tres derivaciones por Rolle en Y dejan dos ceros distintos. Al diferenciar en t usando $a'_j=(j+1)a_{j+1}$ se obtiene $K''$ con el coeficiente $8-40=-32$. Las cotas para $K',K''$ se verifican con $2,16,128,1024,8192$ para los $a_i$. El término $AK'(0)/4$ queda acotado por $2^{-41}/24$ y el otro por $10\cdot2^{-47}/4$, dentro del presupuesto. El lado izquierdo de (5) es menor que $289\cdot10^{-5}+10^{-2}$ y del derecho sale la contradicción por $w-r=u$ incluso sin exigir que b se separe de uno.
+
+**Menor y comparación.** Al factorizar las filas, el bloque de grado dos en la pendiente paga en módulo $(\lambda d)^3$ y la última columna $k^{-2}$. Para los restos de Taylor las cotas en todo el intervalo real evitan añadir una cola. El coste de las 24 permutaciones es $24\cdot8192\cdot4^3<2^{24}$ antes de las potencias en k. Con los $t_i$ ordenados, se cancela $X_3$ y los exponentes de $X_1,X_2$ en el denominador son cuatro y dos. El paso al primer, segundo y quinto de los cinco originales debilita la desigualdad en el sentido correcto.
+
+Las formas, la altura, los cuatro exponentes y el factor de determinante coinciden con las líneas 2103 a 2203 de la versión consultada. El término de alturas en las plazas finitas cuesta sólo tres además de la altura al cuadrado de $\lambda$, y en las infinitas $2k^2$ además de ese mismo factor local. Los exponentes suman $-4-1/5$ y el determinante favorece la aplicación de (3.7). El término $2kT_k$ sólo entraba al final, por Bézout, y se puede sustituir por $4T_k$ para k al menos siete. Separamos el caso de k menor en que sigue rigiendo el texto anterior. El uso final de A es asintótico en k y deja un factor potencialmente creciente al sumar sobre los cocientes.

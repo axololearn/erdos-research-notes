@@ -1,0 +1,2 @@
+242 polynomial parts and denominator bounds checked
+1210 exact tests of strict sign, first derivative and upper bound

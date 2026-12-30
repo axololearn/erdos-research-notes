@@ -1,0 +1,10 @@
+5 0 5 local fractions 100 nonintegral 4 terms 5000
+5 5 10 local fractions 100 nonintegral 8 terms 5000
+6 0 6 local fractions 144 nonintegral 4 terms 10368
+6 6 12 local fractions 144 nonintegral 16 terms 10368
+7 0 7 local fractions 196 nonintegral 8 terms 19208
+7 7 14 local fractions 196 nonintegral 4 terms 19208
+8 0 8 local fractions 256 nonintegral 4 terms 32768
+8 8 16 local fractions 256 nonintegral 8 terms 32768
+9 0 9 local fractions 324 nonintegral 4 terms 52488
+9 9 18 local fractions 324 nonintegral 12 terms 52488

@@ -1,0 +1,4 @@
+361 truncated products verified exactly
+L at k = 15, 16
+15 35168/50625
+16 -80865/65536

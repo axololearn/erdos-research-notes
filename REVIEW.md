@@ -425,3 +425,7 @@ For 749 see [the circle reduction and coverage certificate](notes/review-749-cor
 ## 30 December 2026 · 158 and 1056
 
 For 158 see [the rounded construction](notes/review-158-bohr.md), [its parameters](notes/review-158-parametros.md), [the four pairs](notes/review-158-cuatro.md) and [the orbit](notes/review-158-orbita.md). For 1056 see [groups](notes/review-1056-jacobi.md), [the incidence argument](notes/review-1056-grado.md), [the surface](notes/review-1056-superficie.md), [the level sets](notes/review-1056-nivel.md) and [the tensors](notes/review-1056-tensores.md).
+
+## 30 December 2026 · 454 and 677
+
+For 454 see [density and entropy](notes/review-454-exterior.md), [the second review](notes/review-454-roth.md), [both signs](notes/review-454-oscilacion.md), [the sieve](notes/review-454-paquetes.md), [the probabilistic argument](notes/review-454-azar.md) and [the comparison of sequences](notes/review-454-saltos.md). For 677 see [the radical estimate](notes/review-677-criticos.md), [another check of heights](notes/review-677-belyi.md), [analytic continuation](notes/review-677-gamma.md), [the direct route and finite tests](notes/review-677-pesos.md), [uniformity and geometry](notes/review-677-extremos.md), [energy](notes/review-677-contactos.md), [the minor method](notes/review-677-menores.md), [local conditions](notes/review-677-local.md) and [quadratic reciprocity](notes/review-677-jacobi.md). These are AI reviews.

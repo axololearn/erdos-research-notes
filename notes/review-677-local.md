@@ -1,0 +1,13 @@
+# Lectura adversarial de las aproximaciones locales
+
+30 de diciembre de 2026 UTC. Contrasté [local §§1–3](677/local.md) con la definición de admisibilidad y las orientaciones de [frontera](677/frontera.md). No veo objeción a la aproximación simultánea, con la condición escrita de que para cada p se prescriban posiciones compatibles con §2. La nota de reciprocidad enlazada al final aún no estaba disponible en esta lectura y no se usa en la prueba.
+
+En §1 si $s=e$ no hay préstamos, incluso cuando $k=p^e$ y $k-1$ pierde el dígito superior. Si $s<e$, la salida de s es libre y el dígito e permite absorber cualquier llegada. En una posición intermedia la elección cero para salida cero sólo falla con llegada uno y dígito cero, combinación excluida por la primera desigualdad. La elección $p-1$ para salida uno sólo falla con llegada cero y dígito $p-1$, excluida por la segunda. Así toda secuencia que satisfaga esas desigualdades corresponde a un entero en $[0,k-1]$, y los prefijos de un orden topológico inverso construyen todas las cuentas. El máximo de la diferencia absoluta $e-s$ coincide con $v_p(L_k/k)$.
+
+En §2 el producto local para n es exactamente $p^{l+c_i}uC_i(u)$. La elección de índices deja unidad a la derecha porque $c_j-c_i=v_p(R)$. La reducción del miembro izquierdo es lineal de coeficiente no nulo, incluido p dos. El levantamiento no modifica la unidad del parámetro ni introduce otros máximos porque $v_p(h-i)<l$ en todas las posiciones restantes. Por ello la elección de posiciones es válida con la condición de valoración señalada, libre para $p>k$.
+
+En §3 la precisión $l_p+b_p$ deja la razón entre cada término y el valor local en $1+p^{b_p}\mathbb Z_p$, y el máximo término de valoración aporta $l_p$ en el mcm. La razón de D tiene para todo p de S la valoración correcta, y fuera ninguna por ser $p>k$. La igualdad racional se sigue por positividad. Para X e Y, dos convergentes sucesivos constituyen una base unimodular, por tanto las dos variables A y B pueden tomarse independientemente en sendos intervalos completos de residuos, incluso si el módulo es par. No hace falta que las dos clases sean primitivas. El término de B domina estrictamente al de A para cualquiera de las dos paridades de r. En particular
+$$
+ |Y-\lambda X|\ge (B-A)|\epsilon_{r-1}|>(W-2Q)/(2q_r)
+$$
+y $q_r\le X\le(W+4Q)q_r$, dando ambos extremos escritos. La cancelación de grado $k-1$ es exacta por simetría de los desplazamientos centrados, incluso con k par. El término de error del cociente es uniforme en la banda angular fija, y el término principal tiene magnitud $\gg_{k,R}(W-2Q)/X^2$ por el teorema del valor medio. Fijar W grande antes de pasar a los dos límites evita una dependencia circular. La separación deseada sigue de $\lambda>1$.

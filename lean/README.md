@@ -100,6 +100,10 @@ See the [three-cut scope](../notes/317/lean-ternas.md) for digit costs and algeb
 
 See the exact scope for [158](../notes/158/lean.md) and [1056](../notes/1056/lean.md). Selected identities and combinatorial steps were formalized. The incidence estimates, distribution of phases and asymptotic conclusions use paper proofs.
 
+## Edition 61
+
+See [454](../notes/454/lean.md) for local counting, contraction and sequence lemmas. For 677 [P677Critical](Erdos/P677Critical.lean) proves the degree loss given two unmatched roots, double multiplicity from critical factors, radical inequalities and exponent arithmetic. [P677Local](Erdos/P677Local.lean) and [P677Symbols](Erdos/P677Symbols.lean) treat local permutations, matrix extension and symbol identities. The [other notes](../notes/677/balance.md) specify the scope of the remaining four modules. The abc theorem is an external input. The global arguments on densities, heights, local signs and critical values are paper proofs.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

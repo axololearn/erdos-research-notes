@@ -2,6 +2,11 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Density questions on primes and effective height bounds for block LCMs
+
+* The work on [454](notes/454/balance.md) gives a proposed answer to both parts of [McNew's Question 5.1](https://www.nathanmcnew.com/Convex.pdf#page=14). His midpoint convex primes and Selfridge's good primes both have relative density zero among primes, with [a common rate](notes/454/tasa.md). For almost all indices there are [many symmetric second differences of either sign](notes/454/bilateral.md) in arbitrarily slowly growing windows. Erdős asks for an unbounded limsup of the **minimum over all shifts**. The density result allows an infinite exceptional set. A [Cramér model theorem](notes/454/cramer.md) concerns the independent model only.
+* For [677](notes/677/balance.md) we give [a computable upper bound](notes/677/criticos.md) on starts for each fixed length, using the [effective integer abc theorem checked by Sutherland](https://math.mit.edu/~drew/abc/index.html). It is too large to bridge the gap to lower exclusions. See also [direct bounds from finite differences](notes/677/pesos.md), [critical-value intersections uniform in real dilations](notes/677/extremos.md), [the genus computation](notes/677/genero.md), [estimates for shared factors](notes/677/energia.md) and [limitations of local tests](notes/677/local.md). No general proof or counterexample for either Erdős question is claimed.
+
 ## Quadratic sequences and factorial residues
 
 * For [158](notes/158/frontera.md), [quadratic floors](notes/158/cuadratica.md) restricted to a nonempty open condition on finitely many linear phases give $\gg X^{1/3}$ distinct sums with at least three unordered representations each, from indices in $[X,2X]$. This excludes a class of constructions. [Pell orbits](notes/158/pell.md) place four disjoint pairs in arbitrarily thin shifted annuli, before rounding.

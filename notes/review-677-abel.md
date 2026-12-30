@@ -1,0 +1,16 @@
+# Signo de la cola y exclusión de potencias
+
+30 de diciembre de 2026 UTC. [Resto §§1–3](677/resto.md) y [frontera](677/frontera.md). Sin objeción invalidante. En el [original de Cheung y Perplexity Computer, §§5.1–2](https://github.com/Ethan-prog-netizen/erdos-677-partial-results-2026-12/blob/d99f88b116363d7368f333fd7855248c8886ad88/ep677/Erdos_677_Partial_Results.tex#L1272-L1336) el error se define con signo opuesto y se usa valor absoluto y dominación desde $k^{6k}$. La [representación para la media geométrica](https://arxiv.org/abs/1301.6848) corresponde al caso $j=1$. Busqué además por *complete monotonicity*, *polynomial part*, *Pochhammer*, *consecutive integers*, *Runge* y *geometric mean*. No hallé en esa búsqueda la conclusión para todos los j. Esto no demuestra prioridad.
+
+El producto de raíces pega en el semieje izquierdo porque $k/d$ es entero. En el borde superior el número de factores negativos es $\lfloor v\rfloor$. La frontera interior tiene sentido horario, por lo que en la cara superior se integra de $-k$ a $-1$. El salto con signo es $2iW\sin(\pi\lfloor v\rfloor/d)$ y el denominador $-v-x$ pone signo menos para $f-Q$. Así para $Q-f$ queda (3). Las singularidades de los extremos están acotadas y en $x\ge0$ hay separación uniforme de los denominadores para cada derivada fija.
+
+Para $v=l+z$ el reflejo tiene parte entera $k-l$. En la mitad izquierda ambas posibilidades de signo del paréntesis dan función positiva decreciente. En el cociente de W telescopan todos los factores salvo el primero y el último. Cuando cabe el paso siguiente se tiene $v<(k-1)/2<k/2$, suficiente para la desigualdad estricta. Para cada z con al menos un término, la suma por partes da positividad ya por el primer salto, interpretando el peso siguiente al último como cero. Esto incluye $k=2$, con primer término en $0<z<1/2$. En el primer peso, $z\le1$ y $i-1-z\le i-1$ para $i\ge2$, y en la diferencia al restar las fracciones el numerador $k+1-2v$ está entre cero y k. Los factores $2/\pi$ y $1/\pi$ se descartan en la dirección válida.
+
+Para los primos ajenos a d se compensa por completo el factorial por conteo de residuos. Para los divisores de d basta la suma de las valoraciones de los factoriales, que no supera la de $j!$. Entonces $D\le d^j \operatorname{rad}(d)^j\le d^{2j}$. La integralidad tras multiplicar por D y la monotonía estricta dan el límite inferior uno y superior estricto $DBE(n)$ incluso con n cero. Para la segunda desigualdad hace falta la propiedad de la coincidencia que garantiza $B^d\mid L_k/k$. Se usa $((k-1)!)^{1/d}\le k^j$. En la derivada de $\log(4kd^2)/d$ el numerador es $2-\log(4kd^2)<0$. Con $s=2$ basta extraer raíz y aplicar $\sqrt{dk}\le k$. Si k primo un numerador no trivial elevado a k no divide a $L_k$, pues todos sus exponentes son menores que k.
+
+**Refinamiento opcional.** Poner $y=2x+k+1$ y agrupar factores simétricos. Se tiene
+$$
+ f=2^{-j}y^j\prod_{i=1}^{\lfloor k/2\rfloor}
+       (1-(k+1-2i)^2/y^2)^{1/d}.
+$$
+El cambio afín conserva la separación entre parte polinómica y cola. Con $h=\lfloor j/2\rfloor$ basta por el mismo argumento $D'=2^j d^h\prod_{p\mid d}p^{v_p(h!)}\le(2d)^j$. Cabe tomar el mínimo o el mcd con D. Para k impar se puede dividir también y entre dos desde el inicio pues el centro ya es entero y omitir el factor $2^j$.

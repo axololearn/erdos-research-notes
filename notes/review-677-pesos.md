@@ -1,0 +1,12 @@
+# Control de pesos y del cálculo de críticos
+
+30 de diciembre UTC. [Pesos](677/pesos.md) pasa la lectura, usando [energía](677/energia.md) (1) y el enunciado externo contrastado en [la revisión de críticos](review-677-criticos.md).
+
+* En el numerador sin simplificar de $\exp(h(m)-h(n))$ se toma para cada i un solo factor elevado a $|w_i|$. Así la cota sobre A utiliza una vez la norma, con coste unitario $2\log n$. El signo estricto, el signo de $h(m)$ y $1-e^{-t}\le t$ dan (3). En particular $A\ge n^r/(2k!)\ge n$ en el rango.
+* Un primo mayor que k sólo entra en una posición de cada producto y con la misma valoración en ambas. Para los primos menores o iguales a k basta pagar su radical mediante $L_k$. Aunque un primo pequeño divida un exceso retirado, subsiste su pago en $L_k$. Por ello la partición en todas las celdas de peso común funciona simultáneamente.
+* El coste de energía es $64k\sqrt{sX}\le64k^2\sqrt X$, a lo sumo $X/(32k)$ en el umbral dado. Los costes de $2^k$ y $2k!$ en escala k juntos no exceden $3k$. La ganancia entera de (2) es de al menos $X/k$ y $\eta\log_k A\le X/(8k)$, lo que contradice la cota externa cuando procede. En la alternativa $\log A<H(\eta)$ basta $e<3$.
+* La diferencia par integrada tiene el signo negativo de la derivada de orden r. El caso de k par suma dos traslaciones y cada peso es la diferencia de dos binomiales consecutivos, con signo alternante. Al sustituir $2i=k+1-d$ en la ecuación para la repetición adicional se obtiene $(k-1)((d-2)^2-k-1)$. Con $d=l+2$ se anula y $1\le i<i+2\le k/2$ incluso para $k=8$. Son posiciones diferentes de sus reflejadas, y $s>2k$.
+
+## Certificados de críticos §5
+
+Repetí `python3 experiments/677/criticos.py` con verificaciones activas, salida idéntica a [criticos.txt](../experiments/677/criticos.txt). Revisé divisiones para $k=3$, escalado de $J(P/2)$ por 512 y valor $16414949376$. La enumeración de razones recorre por primo todos los exponentes de $-v_p(L_k/k)$ hasta el opuesto, sin repeticiones. En el cálculo de trazas, row representa $X^i P^h$ módulo $P'$ al comenzar el paso i. El coeficiente i da exactamente la diagonal en la base monomial. Newton admite todos los denominadores módulo 1000003. La matriz tiene reducción definida por ser k unidad y ambos característicos transformados mantienen grado. El mcd modular constante implica resultante racional no nulo. Las 12864 parejas pasan ya en el primer primo. No demuestra el caso de k variable.
