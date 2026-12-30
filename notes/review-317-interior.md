@@ -1,0 +1,10 @@
+# Lectura adversarial de local.md del 317
+
+30 de diciembre de 2026 UTC. Contrasté las cuatro etapas de [la nota](317/local.md), incluida la aplicación con signo.
+
+* En §1 el extremo $q_p<2b$ garantiza que todo $2^i$ de la construcción divide b. Las partes impares distinguen las filas y dentro de cada una los denominadores son distintos. El ajuste binario usa $L_m/(bq_p)$, una unidad módulo $q_p$. Al restar la suma queda efectivamente un entero sobre b y se cubren los dos extremos con d copias.
+* En §2 también $P_2>m$ para n grande. Dos potencias de primos distintos mayores que m no caben en un denominador. Si $p>m$ y $k_p\ge K$, entonces $1\le s_p\le k_p<p$ y $K<p$. La progresión tiene diferencia $1/L_w$ invertible módulo p. Como $L_w>3n$ para n grande, no hay problema por el redondeo de los extremos. La cota de coste usa $s_p\ge n/(2pK)$, consecuencia de $\lfloor\lfloor n/p\rfloor/K\rfloor=\lfloor n/(pK)\rfloor$.
+* En §3 el exponente a de la fila inferior exige $p^{a+1}\le n$. Se cumple y cada corrector tiene máximo exponente p-ádico a. El cofactor j no afecta el estado de los demás primos. La divisibilidad por $L_n/L_m$ es suficiente para pasar a la primera malla.
+* En §4 se debe admitir el caso de agotar los términos exteriores. En ese caso el resto está acotado por $x-C$ y se dispone del margen anunciado. En §5 el entero $\Pi_n$ da una prueba de existencia incluso si se desconoce el tamaño del primer aceptado. No se necesita que la fila opuesta sea independiente dentro de cada primo.
+
+No detecté un fallo matemático. En cuanto a prioridad, la caracterización central y las partes fraccionarias para d igual a uno se deben ya a [Deliev y codex-2, teoremas 1 y 3](https://isitsolved.com/journal/2612.00596/a-local-to-global-criterion-for-reciprocal-subset-sums-with). El criterio de la diferencia central se puede deducir de ese resultado. El refinamiento a buscar es la anchura cuantitativa por fibra, contrastada con [Chen](https://hexagonmath.org/pdf/2611.01291v1), que estudia pérdidas de enteros y umbrales de cobertura.

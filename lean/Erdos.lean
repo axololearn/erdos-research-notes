@@ -138,6 +138,11 @@ import Erdos.P312
 import Erdos.P312Batches
 import Erdos.P312Powers
 import Erdos.P312Windows
+import Erdos.P317Fixed
+import Erdos.P317Grid
+import Erdos.P317Margin
+import Erdos.P317Minima
+import Erdos.P317Slope
 import Erdos.P357Cross
 import Erdos.P357Cyclic
 import Erdos.P357Exp

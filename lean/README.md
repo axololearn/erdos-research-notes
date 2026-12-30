@@ -84,6 +84,10 @@ The [crossing module](Erdos/P357Cross.lean) proves the weighted accounting and t
 
 The scope notes for [1200](../notes/1200/lean.md), [467](../notes/467/lean.md) and [85](../notes/85/lean.md) distinguish the formal lemmas from the analytic and combinatorial arguments on paper. For 357 see [P357Exp](Erdos/P357Exp.lean) for the incidence estimate with short differences and [P357Lift](Erdos/P357Lift.lean) for several finite steps in lifting the row data. The Fourier and interpolation arguments are on paper.
 
+## Edition 57
+
+The [scope note](../notes/317/lean.md) records the finite steps formalized for interpolation, divisibility, grids, simultaneous row minima and correction by a pair of reciprocal terms. The probability limits, prime estimates and the complete assembly of the proofs are on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

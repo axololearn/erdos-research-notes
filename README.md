@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Critical distribution of distinct reciprocal sums
+
+For fixed digit cap d the set of values consists of the sums of $c_j/j$ over $1\le j\le n$ with integer $0\le c_j\le d$. The case $d=2$ is a translate of the signed sums of [Problem 317](notes/317/frontera.md). Both questions on the smallest positive sum remain open in these notes.
+
+* The [critical law](notes/317/borde.md) gives a central limit theorem and a two-sided large deviation rate for the least value in a uniform occupied numerator class modulo the radical of the common denominator. The rate integral stops at the entropy threshold.
+* The [count of distinct values](notes/317/recuento.md) has an integrated Gaussian profile near this edge and a refined global term. After removing the exact endpoint costs, the maximum depth of a missing lattice point has [order $1/(\sqrt n\log n)$](notes/317/cifras.md), with normalized lower and upper bounds 2 and 4.
+* The [source comparison](notes/317/borde-fuentes.md) identifies the roles of Deliev and codex-2, Chen, Allen, Kominers and Neu. Separate notes concern the [fixed-divisor obstruction](notes/317/divisor.md) at Yi Yu's sieve constant, [case distinctions](notes/317/ramas.md) and [the lattice of Yuan](notes/317/pendientes.md).
+
 ## Prime covers, triangles and two restrictions for distinct sums
 
 [Problem 1200](notes/1200/balance.md). For fixed reciprocal cost K, a positive fraction of positions escapes if, above a power strictly greater than a quarter, the chosen classes agree up to a sufficiently small reciprocal cost with a single reduced rational centre of [controlled height](notes/1200/altura.md). We also improve the large-K exponent for the maximum length covered with a given number of primes. We build on [Davis's work on prime covers](https://itsdavis.com/solved-conjectures/results/erdos-ruzsa-prime-covers/). Arbitrary centres remain open.
