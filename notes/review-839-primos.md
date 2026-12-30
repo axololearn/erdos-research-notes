@@ -1,0 +1,11 @@
+# 839 · Lectura del conjunto de longitudes de gran densidad
+
+30 de diciembre UTC. [Primos y todas las longitudes pares](839/primos.md). Comprobé las dos construcciones, incluidos el inicio en uno y el paso de primos a compuestos.
+
+Para k impar grande se tiene $y=k(i+(k+1)/2)$, y $w>z$ incluso con $i=0$. Si $x\ge Ck$, z es positivo y cada perturbación relativa de z y w cuesta a lo sumo $2/C$ en el logaritmo. Compartir celda implicaría $\|\log k\|\le5/C$. Si $x<Ck$, tres primos admisibles distintos que dividen un mismo entero w o $w+1$ tienen producto mayor que $10w$, imposible. Esto justifica los cinco colores para la primera versión.
+
+En §4, para $k^{1/4}\le z\le(C+1)k$ la diferencia de logaritmos dobles está entre $\log(1.5)>1/4$ y $\log 9<4-1/4$, aun al reducir módulo cuatro. En el caso pequeño $z=i$ y el error al cuadrado es positivo y menor que el salto al cuadrado anterior. La identidad recupera primero $2k+2i+1$ y luego $2i+1$, con ambos signos positivos. Se evita a lo sumo un z por cada posible y. Las tres coordenadas dan $48C$ colores. Para k par la diferencia de dos colores pares tiene módulo a lo sumo $R-1$ y dos ceros impares tampoco dan el término de corrección. El espaciado $10R$ excluye otro índice.
+
+Para m fijo el error relativo de la cuenta de primos en progresiones tiende uniformemente a cero en los argumentos mayores que una constante por $\sqrt X$, con C fijo. Los centros menores suman $O_C(\sqrt X)$ aun contando todos los enteros. Para todo entero el redondeo acumulado es $O(\log X)$. Las cotas finales no dependen de m. No encontré defecto en la afirmación restringida. Se elige una lista por tolerancia, con densidad que puede tender a cero.
+
+**Conteo de longitudes.** Leí además [P839Lengths](../lean/Erdos/P839Lengths.lean) con [su nota de alcance](839/lean.md). El índice cero en la progresión es legítimo. La monotonía estricta en naturales da a(i+j) al menos i. El límite por división entera es correcto porque k y m son positivos, incluso si X vale cero. La unión finita de imágenes permite coincidencias, y las longitudes sin testigo no generan ningún problema. Las dos declaraciones están incluidas en la auditoría Lean. No se deduce del módulo la existencia de la sucesión infinita.

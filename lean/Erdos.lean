@@ -112,6 +112,7 @@ import Erdos.P23Rates
 import Erdos.P23Sharp
 import Erdos.P23Signs
 import Erdos.P23Variation
+import Erdos.P243Runs
 import Erdos.P261
 import Erdos.P261Blocks
 import Erdos.P261Levels
@@ -175,6 +176,7 @@ import Erdos.P616Balance
 import Erdos.P616Chain
 import Erdos.P616Double
 import Erdos.P616Spread
+import Erdos.P635Mixed
 import Erdos.P635Parity
 import Erdos.P635Pure
 import Erdos.P635States
@@ -244,6 +246,11 @@ import Erdos.P835Shears
 import Erdos.P835Short
 import Erdos.P835Slice
 import Erdos.P835Weights
+import Erdos.P839Carry
+import Erdos.P839Centers
+import Erdos.P839Lengths
+import Erdos.P839Mesh
+import Erdos.P839Phase
 import Erdos.P84Apex
 import Erdos.P84Bias
 import Erdos.P84Blocks

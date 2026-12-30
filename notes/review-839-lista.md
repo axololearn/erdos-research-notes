@@ -1,0 +1,11 @@
+# 839 · Longitudes primas por clases
+
+30 diciembre UTC. Lectura de [primos §§1–3](839/primos.md). No encontré fallo.
+
+Para cada $k>10C$, $w\ge kx-1>i+k$ usa $x=i+(k+1)/2$ y $k\ge3$. Cuando $x\ge Ck$ se tiene $z>0$, y $|z-x|\le(k+1)/2$, $|w-y|\le1$, lo que da la separación por fase circular incluso al pasar por cero. En el caso corto, si tres primos posibles dividen el mismo número entre w y $w+1$, dos exceden $\sqrt{w/C}$ y el tercero excede $10C$, imposible. Un mismo k determina la elección de y por coprimalidad de los consecutivos y de ahí el índice z. El coloreo codifica las dos restricciones, en orden creciente y sin depender de una decisión futura.
+
+El desplazamiento en la lista está entre $-5C$ y $5C$. Por tanto se conservan positividad y crecimiento estricto, y los intervalos de posiciones diferentes son disjuntos. La telescopía produce exactamente los dos módulos de error descritos para k impar. El índice y queda en el dominio incluso en la primera suma. Para cada progresión reducida fija, el error del teorema de números primos puede tomarse uniforme sobre todas las ventanas con extremo inferior mayor que $e^{-5/C}\sqrt X$, y la serie de sus centros tiene razón geométrica. La elección estricta de C evita perder la desigualdad en el límite inferior. Se obtiene la densidad natural positiva de la lista y la proporción exigida en cada clase, sin excluir el conjunto de todos los primos.
+
+## Adenda §4
+
+La ampliación a compuestas pasa. El intervalo entre $\log(1.5)$ y $\log(9)$ está a distancia superior a $1/4$ de $4\mathbf Z$, así que bastan las dieciséis celdas. Si $z<k^{1/4}$, el cuadrado superior determina $2k+2i+1$ y su diferencia respecto a $8y$ determina $2i+1$ por la raíz positiva. No hay interferencia entre las restricciones de los tres colores, que caben en R valores. Para longitud par tanto el desplazamiento de la suma como el del término de índice y tienen tamaño inferior a $2R$ y la separación de $10R$ impide acertar otro índice. Sus módulos quedan a lados distintos de R. El error de redondeo en cada ventana de una progresión de paso fijo es $O(1)$ y hay $O(\log X)$ ventanas. La densidad reclamada vale para todas las clases, incluso las enteramente pares.

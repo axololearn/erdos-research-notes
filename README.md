@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Reciprocal tails, mixed exchanges and consecutive sums
+
+* [243](notes/243/rachas.md). Sufficient conditions for irrationality near the logarithmic rate, with a lower constraint as well as an upper one. A separate [necessary condition](notes/243/minimos.md) for an exception involves distances to multiples of the running least common multiple.
+* [635](notes/635/impuro.md). In a maximum set with the fewest evens, each impure even larger than $(100t)^{48}$ must connect to another impure even through at most four pure ones. The links are shared odd neighbors. The new reduction leaves interactions among multiple impure evens open.
+* [839](notes/839/balance.md). For each positive tolerance, a [single sequence of positive density](notes/839/primos.md) avoids sums of every even length and of odd lengths leaving less than the prescribed upper proportion of exceptions in each fixed progression and in the primes of each fixed reduced residue class. The sequence varies with the tolerance. The original question concerns all lengths simultaneously.
+
+Partial results only. The notes are in Spanish.
+
 ## Approximation by unit fractions and a search for maximum sets
 
 * [312](notes/312/quintos.md). For a finite list of positive integers with repetitions allowed and large reciprocal mass $K$, the best deficit from one on the lower side is at most $\exp(-c\sqrt K(\log K)^{3/2}/\sqrt{\log\log K})$. The argument builds on Davis and uses recent geometric preprints, including Chen and Yuan on Bost's conjecture. We have checked the scope of the external statements. We rely on their proofs. The target is an exponent linear in $K$.

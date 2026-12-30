@@ -44,6 +44,10 @@ See [44](../notes/44/lean.md), [261](../notes/261/lean.md) and [616](../notes/61
 
 The [312 guide](../notes/312/lean.md) describes the algebraic and finite parts, including growth under multiplication of subspaces. For 635 see [height §5](../notes/635/puros.md), [endpoints §4](../notes/635/extremos.md), [search §4](../notes/635/estados.md) and [triples](../notes/635/triples.md). Lean checks selected steps and finite certificates. Neither asymptotic result is fully formalized.
 
+## Edition 47
+
+See [243](../notes/243/lean.md), [635 §8](../notes/635/impuro.md) and [839](../notes/839/lean.md). Verification covers selected algebraic, counting and finite statements. The tail estimates, path classification and infinite constructions remain on paper.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

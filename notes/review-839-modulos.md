@@ -1,0 +1,14 @@
+# 839 · Control de las fases de prefijos
+
+30 diciembre UTC. Lectura adversarial de [fases §§1–4](839/fases.md). No hallé fallo.
+
+1. Para palabra fija el segundo momento de X usa $q\ge H$ y carácter primitivo. En la potencia de la suma los índices repetidos usan el mismo residuo. El producto de módulos distintos de cada monomio es a lo sumo N y cada clase aparece con frecuencia relativa a lo sumo dos veces la uniforme. El factor dos se paga una vez. La exponencial se aplica al modelo de variables independientes sólo después de comparar momentos hasta orden m.
+2. La suma de las potencias ponderadas permite palabras distintas según cada a. Se calcula primero la media sobre todos los a con g fijo y se intercambia con la suma numerable no negativa. El recuento por bandas sigue siendo válido para $H=1$ con la palabra vacía. El coste geométrico de la banda l cae como $2^{-lH}$. Tras la raíz de orden $4H$ queda una constante absoluta.
+3. Todas las fases de una ventana tienen el mismo factor de prefijo anterior. El déficit de peso $H-1$ es total, incluso con solapamiento de extremos, pues el peso máximo es uno y la suma de pesos es $n-H+1$. Los dos factores de Cauchy cuentan cada hueco a lo sumo H veces y cada valor inicial sólo una. Para $n<H$, $r\le N<H/\delta$ basta. Cada subfamilia sigue admitiendo su orden de momentos. Se cumple $4\lceil l^{2/3}\rceil\log Y\le\log N$ y $\pi(Y)(\log Y/\log N)^2=O(1)$.
+4. Las sumas de longitud al menos dos corresponden a parejas de prefijos entre 0 y n separados al menos dos. El número que quedan es $\gg n^2$ incluso para $n=2$. La parte real permite olvidar la orientación. Se absorbe el coste por $\sqrt r/n=O_\delta(1)$.
+
+## Adenda a §§5–6
+
+Sin objeción. Condicionada la clase módulo d en la ley uniforme de residuos, para h fijo la suma sobre los índices compañeros con diferencia múltiplo de $q_j$ tiene módulo a lo sumo $1+H/q_j$, incluso con los factores de $\psi$. Por coprimalidad la independencia condicional se mantiene en cada producto de exponenciales. La pérdida de dos en el paso a los a reales de la muestra se cobra tras reunirlos en un solo período. La suma geométrica de pesos vale uno para cada H, y la parte de ventanas que dan la vuelta se controla usando $r\le N$, incluso si todas dan la vuelta.
+
+Al comparar las dos escalas, primero se aumenta el umbral y se cobra el exceso en la misma ventana. Después se parte por la mitad utilizando convexidad, sin requerir alineación de las ventanas periódicas. El último umbral vale uno. El coste $O_\delta(\sqrt r\log(2r))$ es uniforme en cada subfamilia, por lo que la suma de cuadrados admite el logaritmo cúbico. En §6, fijar la fila j deja el factor común $\chi_j$ y las dos familias requeridas con los otros módulos. Las diferencias independientes producen los cuadrados anunciados aun cuando un sesgo complejo no sea real. El prefijo cero cuesta $O(r/n)$ por fila, y la fracción de parejas final es válida para $n\ge2$.

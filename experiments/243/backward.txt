@@ -1,0 +1,10 @@
+depth witnesses surviving_roots
+1 12373 21221
+2 4450 10905
+3 1474 4430
+4 408 1447
+5 108 429
+6 19 83
+7 2 13
+8 1 4
+second tests 194

@@ -367,3 +367,7 @@ For 44 see the independent readings of [tree counts](notes/review-44-arboles.md)
 ## 30 December 2026 · 312 and 635
 
 For 312 see [projections](notes/review-312-volumen.md), [power growth](notes/review-312-potencias.md), [the range of parameters](notes/review-312-rango.md) and [second reading](notes/review-312-local.md). For 635 see [the weight comparison](notes/review-635-dominacion.md), [probability and deterministic pruning](notes/review-635-estados.md), [height](notes/review-635-puros.md), [paths](notes/review-635-caminos.md), [endpoints](notes/review-635-extremos.md) and [finite checks](notes/review-635-codigo.md). AI reviews check the arguments against the cited inputs. They do not certify the external preprints, establish priority or replace human peer review.
+
+## 30 December 2026 · 243, 635 and 839
+
+For 243 see [the band](notes/review-243-bandas.md), [the integral form](notes/review-243-pivotes.md) and [the jumps](notes/review-243-cadena.md). For 635 see [initial cases](notes/review-635-dos-lados.md), [two vertices and contraction](notes/review-635-dos.md) and [longer paths](notes/review-635-largos.md). The twelve relaxed histograms also have a separate C++ reproduction. For 839 see [automatic sequences](notes/review-839-automaticos.md), [lengths](notes/review-839-primos.md) and [another check of the construction](notes/review-839-lista.md). These are AI readings, with the external inputs indicated in each note. No human review or priority certification is implied.

@@ -1,0 +1,24 @@
+
+N=360 t=2 histogram0123+ 0 0 0 83 repeats=0
+
+N=360 t=6 histogram0123+ 0 0 6 65 repeats=0
+ y=252 u=63 missing=273 y=306 u=153 missing=0 y=324 u=81 missing=351
+N=360 t=20 histogram0123+ 1 2 14 14 repeats=0
+
+N=4096 t=2 histogram0123+ 0 0 0 1342 repeats=0
+
+N=4096 t=6 histogram0123+ 0 0 41 1278 repeats=0
+
+N=4096 t=20 histogram0123+ 0 0 51 1134 repeats=0
+
+N=65536 t=2 histogram0123+ 0 0 2 25056 repeats=0
+
+N=65536 t=6 histogram0123+ 0 0 431 24592 repeats=0
+
+N=65536 t=20 histogram0123+ 0 0 564 24217 repeats=0
+
+N=1000000 t=2 histogram0123+ 0 0 0 411016 repeats=0
+
+N=1000000 t=6 histogram0123+ 0 0 5044 405925 repeats=0
+
+N=1000000 t=20 histogram0123+ 0 0 6597 404023 repeats=0
