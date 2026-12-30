@@ -2,6 +2,18 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 1192 and the mean square of additive bases
+
+Let $H=r!$ and $L=\lceil r/2\rceil!\lfloor r/2\rfloor!$. For an asymptotic basis A of order r write $R_r(n)$ for the number of ordered representations, allowing repeated summands, and $K=\limsup_{X\to\infty} X^{-1}\sum_{n\le X} R_r(n)^2$. We obtain
+
+$$
+ K\ge 2H^2-(1/2+o(1))HL\quad (r\to\infty)
+$$
+
+uniformly in the choice of A. [The proof](notes/1192/mitad.md) compares angular increments under a high power weight with a Gaussian field, proves cancellation of phases, and uses the oscillation of Laguerre polynomials. Read the [guide](notes/1192/balance.md) for the order of the supporting arguments. A separate [explicit bound](notes/1192/flujo.md) gives $K>H(2H-L)+10^{-12}HL$ at every order. For small orders stronger constants appear in the guide.
+
+These bounds build on [Hong's signed-sum and Abel estimates](https://hexagonmath.org/pdf/2612.07887v1). They leave open whether K can be finite at every order. The [comparison with prior work](notes/1192/frontera.md) also covers the accompanying finite models, including overlap with earlier results and scope limits. See [the exact checks](experiments/1192/laguerre.py) for the polynomial identities.
+
 ## Erdős 23 and triangle-free cuts
 
 * If every two distinct nonadjacent vertices have common neighbours of total mass **strictly above 2/17**, the [complete list](notes/23/diecisiete.md) for positive masses of total one is a single vertex or a complete blow-up of an edge, the pentagon, the eight-vertex Möbius ladder or the Clebsch graph. All satisfy the required cut bound. The weighted Grötzsch graph shows sharpness for the list. Read [the 1/8 case](notes/23/octavo.md), [the intermediate estimates](notes/23/holgura.md) and the final argument in that order. We use the method of [Wang, Yang and Zhao](https://arxiv.org/abs/2408.05547).

@@ -323,3 +323,7 @@ The reviews are by AI agents. They are independent readings of the indicated par
 * For 580 see the [initial guide](notes/580/balance.md), [stars](notes/review-580-estrellas.md), [reserve](notes/review-580-reserva.md), [restart](notes/review-580-reinicio.md), [three positions](notes/review-580-giro.md) and [simultaneous moves](notes/review-580-sitios.md).
 
 The readings are by AI agents. They are not external referee reports.
+
+## Additional reviews for 1192
+
+The three parts of the main argument have readings on [Gaussian approximation](notes/review-1192-gauss.md), [phase cancellation](notes/review-1192-fases.md) and [the last limit](notes/review-1192-mitad.md). For the effective bound see [the distributional identity](notes/review-1192-flujo.md) and [the neighbourhoods of zeros](notes/review-1192-laguerre.md). These are independent AI readings. External mathematical review remains necessary.
