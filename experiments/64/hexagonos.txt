@@ -1,0 +1,8 @@
+Allow zero: False
+Single return, no allowed failure
+[4, 10] [3, 4, 10] 24
+[4, 10] [2, 3, 4, 9, 21] 40
+Allow zero: True
+Single return, no allowed failure
+[4, 10] [3, 4, 5, 10] 32
+[4, 10] [2, 3, 4, 9, 21] 40

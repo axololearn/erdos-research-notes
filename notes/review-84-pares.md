@@ -1,0 +1,13 @@
+# Lectura de cuerdas y parejas para un hueco par
+
+30 de diciembre de 2026 UTC. [Cuerdas](84/cuerdas.md). No veo defecto invalidante en §§1–4. La conclusión de momento positivo pequeño no decide por sí sola el problema 84.
+
+Para §2, $|W|=O(r)$ y $|W\pm W|=O(r)$ incluso si $m/r$ no se acota. La extracción conserva al menos $(\epsilon r-L)/L^2$ pruebas disjuntas y el factor exponencial de $2^{-Lt}$ supera $\binom{|W|}t$ para L fijo bastante grande. La tolerancia de una segunda aplicación puede elegirse después de conocer la cota constante de extremos en la primera. La salvedad simultánea no depende del número de realizaciones.
+
+En §3.1 el desvío entre extremos derechos se apoya sólo en el exterior del arco j, incluidas las izquierdas coincidentes, y modifica un ciclo simple. Para izquierdas decrecientes y suma fija, usar pares disjuntos ordenados da tramos exteriores disjuntos además de interiores. Para el argumento invertido, tras retener los j cerca de un mismo extremo, los desplazamientos de los índices i son en módulo a lo sumo $1+2r$, dentro del margen de W. El ciclo final tiene longitud $n-(2i+2j-p)+p+2$ y su índice es $m+1-i-j+p$. En §3.2 el corte común conserva al menos un tercio de las parejas y los rangos empatados admiten un desempate por lista según la comparación que se quiera retener.
+
+En (4), $m-d=r$ garantiza $j\le m-1$ para r suficientemente grande y $i,j$ son distintos. El índice $r+1-2i$ sólo puede coincidir con j, para a lo sumo un i. Las condiciones de tres bits tienen grado de dependencia acotado. La diferencia de los dos arcos anidados da un ciclo de longitud $2d+2$ aun si comparten un extremo. No pueden cubrir C porque $2i+2j=2d+4i<n$.
+
+En §4.1, con la orientación fijada quedan al menos $\gamma r/2$ parejas. Si cada intervalo de longitud $r/8$ recoge menos de t de los comienzos, los t consecutivos dejan al menos $\gamma r/2-3t$ comienzos a distancia circular mayor que $r/8$ de todos los retenidos. Esto genera un número cuadrático de pares disjuntos. Tras la concentración, el primer caso de mitades usa estrictamente $1/1000+1/90<2/100$ y el segundo $1/100>1/1000$. Los finales j rebasan a todos los finales i y no envuelven el tramo elegido por el margen complementario dado.
+
+En §4.2 cada índice aparece en a lo sumo dos pares seleccionados y $j<r/6$. Se consigue por promedio un único par cuyo tramo unido está en todos salvo $o(r)$ arcos h. Al cambiar el tramo se pierden $2(b-a)+2d-2$ unidades. El ciclo sigue siendo simple incluso si $a$ o $b'$ es extremo de h. Como $1\le b-a<2i$, se tiene $1\le z< 2r/90+r/8<r/6$. Las pruebas para h y $h-z$ son no degeneradas y la unión sobre z cuesta sólo O(r) veces una cola exponencial uniforme.

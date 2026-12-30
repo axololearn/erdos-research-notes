@@ -1,0 +1,15 @@
+# Revisión de las dos respuestas en el 778
+
+30 de diciembre de 2026 UTC. Leí [dos-respuestas](778/dos-respuestas.md) con las desigualdades (1)–(3) de [intervalos](778/intervalos.md). No hallé un caso omitido.
+
+## 1. Intercalación y formas
+
+Tras la cuarta arista en la estrella el centro lleva $1$, la hoja azul $-1$ y las otras dos hojas $0$ cada una. Las aristas libres dentro de los cuatro puntos son las dos de la hoja azul a las otras hojas. En el ciclo quedan dos diagonales y todos llevan $0$. En cada caso las dos aristas libres cobran una incidencia a cada grupo. Las dos de un par exterior cobran ambas al mismo vértice externo y ambas al mismo grupo. Luego en cada par basta una azul, sin exigir que cada vértice de los grupos termine individualmente no positivo.
+
+Al iniciarse la parte residual juega Alice. Hasta agotar el completo menor, cada turno de Alice empieza sólo con pares intactos o cerrados. Si abre un par, Bob lo cierra, y si inicia o continúa la partida pequeña Bob responde ahí mientras quede arista pequeña. Así la partida pequeña sigue exactamente su alternancia y su estrategia, incluida la posibilidad de acabar con una roja aislada. Si esto último ocurre Bob abre un par. Después de cada turno suyo todos los pares que contienen roja contienen también azul. Para conservarlo responde a una roja en un par intacto por su gemela y si no, toma cualquier libre. Si el tablero se agota en turno rojo la nueva roja era segunda en su par y la propiedad sigue cierta. En los puntos exteriores el vector final queda por debajo, coordenada por coordenada, del de la partida pequeña terminada. Si el máximo global está fuera se puede usar el mínimo exterior y si está dentro se puede usar su compañero de grupo. En ambos casos el pago no supera cero.
+
+Con dos rojas incidentes, la azul puede tocar el centro con un vértice nuevo, unir las dos puntas, prolongar una sola punta o ser disjunta. Con rojas disjuntas, puede unirlas, prolongar una sola o ser disjunta. Son siete posibilidades, dos excluidas por la defensa y dos reutilizables en ambas aperturas azules al cambiar el orden de las rojas. La reutilización sólo requiere que el estado posterior admita continuación, sin adelantar información en la estrategia.
+
+## 2. Ancho y puntuaciones
+
+En el camino, al cerrar azul el cuadrado la puntuación es $2\delta_a-2\delta_b$ y toca a rojo. La garantía positiva en el prefijo da al menos dos por paridad en los finales reales. La simetría invierte el signo y cambia V por el opuesto de W. La cota cuatro obliga a la igualdad indicada. En el mixto con roja aislada, antes de tomar $uv$ la simetría que permuta $a,b$ deja fija esa arista y cambia el signo de los puntos. Rojo obtiene al menos dos al jugarla y azul a lo sumo menos dos si fuese su turno. El ancho fuerza V y W y prueba también que $uv$ es óptima para ambos, justo la hipótesis de (3). El vector libre de la última aplicación admite la diferencia dos entre $u,v$ pues la prueba sólo restringe las comparaciones con los restantes índices. Estas son condiciones necesarias bajo las hipótesis de la nota.

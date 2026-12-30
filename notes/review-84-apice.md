@@ -1,0 +1,16 @@
+# Lectura independiente del ápice sobre bosques
+
+30 de diciembre de 2026 UTC. Texto de [ápice](84/apice.md) con exponente .63. No encuentro defecto en §§1–3. Fijar primero la escala, la estructura y el contenedor determina F y h sin consultar las marcas reales. Cada distancia no obligada contribuye todas sus parejas de las listas simultáneamente al recuento de ternas del contenedor. Por ello el umbral $n^{7/8}$ vale para todos los rayos sumados, también tras abandonar la paridad. En §3 se recortan soportes del contenedor, identificables por el lector. Las excepciones son sublineales uniformemente porque hay $O(n^{7/4}/n^{7/8})$ posiciones eliminadas de cualquiera de los lados. Un intervalo de radio r que toque a otro elegido de radio R con $r\le R$ está incluido en el de radio $3R$ con el mismo centro que el elegido, incluso en la recta entera. La inyectividad $g\mapsto x\pm g$ por centro basta fuera de esa unión. Se codifican ambas proyecciones de las marcas afectadas, sin necesidad de indicar su centro, pues las separaciones de intervalos de [rayos §3](84/rayos.md) cuestan adicionalmente $o(n)$. Las marcas no afectadas de altura cero usan posiciones de ambos soportes recortados. La restricción por el extremo de la otra lista es válida por $s\le t$. Para altura positiva se paga su máximo con la longitud de los ramales en el mismo sitio, sin solaparse los pagos. Los exponentes de §4 se sostienen y la suma sublineal de errores para §5 se sigue de un error uniforme para tamaños crecientes.
+
+## Refuerzo propuesto
+
+En (3) codificar aparte las excepciones como en el presupuesto (2). Para cada $g\ge1$ fijo hay a lo sumo $j+o(n)$ sitios x que admiten un máximo positivo g en las marcas restantes. En efecto $x-g$ debe pertenecer al primer soporte recortado del diámetro, y los sitios para ese g dan valores distintos. Los errores son uniformes en g. Si $D_x$ denota los máximos positivos permitidos por esa condición, el factor de las alturas positivas se acota por
+$$
+ z^{-q}\prod_x\left(1+\sum_{g\in D_x}2^{g-1}z^g\right)
+ \le z^{-q}\exp((j+o(n))z/(1-2z)).
+$$
+No se descuenta de q el gasto de las excepciones. Tomar $z=1/8$ y usar $1/(6\ln 2)<.241$. Resulta $R+1.241j+3q+o(n)$. Si $q\ge.0775n$, combinar (1) y (2) como en el original da $.615n$. Si no, sumar 1.241 veces (1) y el nuevo (3), dividir por 2.241 y usar $(1.241+1.759\cdot .0775)/2.241<.615$. El mismo argumento de bosques hereda el refuerzo.
+
+## Adenda sobre la versión .615 y Lean
+
+La nueva cuenta por parejas $(s,g)$ permite la clave tanto en sitios diferentes para g distintos como en un mismo sitio con máximos ficticios distintos. Es una sobrecuenta válida y la convergencia y el exponente se mantienen. Leído `P84Apex`, `endpoint` tiene la hipótesis $x\le T$ necesaria por la resta truncada y formaliza la cota del primer soporte. El segundo se obtiene reflejando posiciones en d. `combine` verifica exactamente la combinación con coeficientes en milésimas. El coste principal puede tomarse entero en esa unidad como el mínimo de los tres presupuestos redondeados al alza en el coeficiente .241 y separados de sus errores sublineales. La existencia de los contenedores, la transmisión de las excepciones y la cuenta por alturas se argumentan en papel.

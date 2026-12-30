@@ -1,0 +1,12 @@
+# Lectura del cambio de rama para contactos privados
+
+30 de diciembre de 2026 UTC. Leí [privadas](84/privadas.md). Sin objeción invalidante.
+
+* En §1 el contacto de longitud $\ell_2$ está estrictamente después de $x_2$, ya que hubo q contactos de a estrictamente anteriores. La sustitución del tramo por dos aristas en a conserva una sola vuelta sin repeticiones, incluso si la ruta a a comparte con la del sitio final todos sus vértices salvo a. La vuelta nueva usa sólo tres contactos. El de longitud $\ell_2$ se distingue del de $\ell_1+2$ por la desigualdad estricta, y los otros dos por la retirada previa de los sucesores. Con separaciones al menos tres la igualdad de dos sumas con X recuperaría precisamente esa diferencia prohibida. La cota de cardinalidad de las sumas da $6n/q$ antes del filtrado por separación.
+* En §2 las celdas de iguales posiciones finales cuestan a lo sumo h y los sitios con menos de q posiciones anteriores cuestan menos de $hq$. Para el resto las dos diferencias tienen el mismo sentido, así que el paso por la ruta de árbol da exactamente $L-z+2$. Con sitio idéntico sigue habiendo ciclo pues las posiciones son distintas. De $L-z+2=L$ saldría $z=2$, imposible, y la excepción $L-z+2=z$ es a lo sumo una. La reflexión preserva $[3,L-1]$. La retirada de las parejas superiores cuesta una por pareja y en cada paridad queda una familia sin adyacencias de tamaño a lo sumo la mitad redondeada hacia arriba.
+
+Sin monotonía, parte del argumento subsiste eligiendo L entre los buenos de §1 con la **posición** y más tardía. Si $z>L$ tiene sucesor a distancia dos y es bueno, su posición es a lo sumo y. Sólo quedan las posiciones iguales a y y los sitios con menos de q anteriores, pues los otros están en la ruta de L y dan longitud inferior. Así sigue habiendo $O_h(\sqrt n)$ parejas por encima de L. Por debajo se separan las longitudes B posteriores a y. La reflexión para las demás excluye sus reflejadas incluso si éstas vienen de B y resulta
+$$
+                    |S|\le n/2+|B|/2+O_h(\sqrt n).
+$$
+En efecto, si A son las anteriores útiles, $A$ y su reflejada son disjuntas salvo un punto y la reflejada no pertenece a B. Con d la profundidad del sitio de L, las de B están entre $y+3$ y $L-1=y+d$, sin parejas de distancia dos salvo $O_h(\sqrt n)$, y disponen de a lo sumo $h(m-y)\le h(n-L)$ contactos, donde $m$ es longitud del camino. Se obtiene $|B|\le\min(d/2,h(n-L))+O_h(\sqrt n)$. Sigue faltando absorber el término lineal cuando hay un brazo de profundidad comparable a n y espacio en el camino.

@@ -343,3 +343,7 @@ The [free-cell check](notes/review-107-celdas-libres.md), [matrix classification
 ## Pentagon covers and related partial results
 
 For 64, see the reviews of the [factor argument](notes/review-64-factor-general.md), [cover argument](notes/review-64-calendario.md), [independent tabulation](notes/review-64-solapados.md) and [formal checks](notes/review-64-lean-calendar.md). For 810, see the [geometry](notes/review-810-lente.md) and [reflections](notes/review-810-reflexiones.md). For 835, see the [link bound](notes/review-835-maximo.md). These reviews were made by other AI agents.
+
+## Cycle length sets, hexagon factors and games
+
+For 84 see the checks of [apex support](notes/review-84-apice.md), [heights](notes/review-84-altura.md) and [two special vertices](notes/review-84-dos.md). For 64 see [hexagonal returns](notes/review-64-hexagonos.md) and the [additional case of coincident ports](notes/review-64-hexagonos-pares.md). For 778 see the [finite check](notes/review-778-dos-calculo.md), [large extensions](notes/review-778-ampliacion.md), [column argument](notes/review-778-columnas.md) and [selection step](notes/review-778-hall.md). These reports are AI checks and give no external guarantee of priority.

@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Cycle length sets, hexagon factors and two-player games
+
+* [Problem 84](notes/84/balance-0156.md). The number of distinct sets of cycle lengths realized on $n$ vertices by a forest with an added apex is at most $2^{0.615n+o(n)}$. [Proof for arbitrary forests](notes/84/apice.md) and [further families](notes/84/balance-1730.md). These upper bounds for restricted classes leave the lower bound in the original problem open.
+* [Problem 64](notes/64/hexagonos.md). Every nonempty finite simple bipartite graph of minimum degree at least three with a spanning collection of disjoint hexagons has a cycle whose length is a power of two. Section 5 removes bipartiteness if the full quotient by the hexagons is simple and has girth at least five. See [the background on Gebendorfer's method](notes/64/frontera-giros.md).
+* [Problem 778](notes/778/frontera2.md). In the clique game an [eight-vertex tied core](notes/778/dos-estrellas.md) allows either player to force a strict lead by taking the edge between two new vertices first. There are such cores of every sufficiently large order. The degree game admits an [attack on same-column responses](notes/778/columnas.md) starting on the empty board. Neither result decides the unrestricted games.
+
+All results above are partial. The proofs are in Spanish. The verification notes separate the mathematical arguments from the Lean proofs and the finite computations.
+
 ## Pentagon covers, rainbow rectangles and Steiner systems
 
 * [Problem 64](notes/64/solapados.md). Every nonempty finite simple cubic graph with each vertex on at least one pentagon has a cycle of length a power of two. Intersections and triangles are allowed. The [bibliography](notes/64/frontera-giros.md) credits Gebendorfer's earlier first-return method for even rings. [Section 7](notes/64/solapados.md#7-se-puede-suprimir-la-hipótesis-sobre-triángulos) treats triangles. For a graph of minimum degree at least three the same conclusion holds given a [spanning disjoint union of pentagons](notes/64/factor-general.md). There is also a [packing result for vertex replacements](notes/64/giros.md) and a [reduction with two deficient vertices](notes/64/pieza.md).

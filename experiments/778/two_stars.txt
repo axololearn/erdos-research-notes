@@ -1,0 +1,6 @@
+2 cores=2 ties=0 wins=0 both=0 balanced=0
+3 cores=4 ties=2 wins=1 both=0 balanced=0
+4 cores=16 ties=8 wins=3 both=0 balanced=0
+5 cores=84 ties=20 wins=0 both=0 balanced=0
+6 cores=936 ties=352 wins=19 both=0 balanced=0
+7 cores=16758 ties=9174 wins=1502 both=0 balanced=0
