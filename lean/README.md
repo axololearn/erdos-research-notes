@@ -18,6 +18,8 @@ For [64](../notes/64/lean.md) the formal checks include graph and packing lemmas
 
 For [982](../notes/982/lean.md) P982Grid contains an interpolation bound, the two-to-one counting step, a finite-order automorphism argument and inequalities for the angular grid. For [149](../notes/149/estrellas.md) P149Cut verifies numerical bounds for Hall obstructions, lists and exceptional colors. These are partial checks. The graph constructions, geometry, C++ search and interval programs have no complete Lean verification here.
 
+For [23](../notes/23/lean.md) the checks include the table of sixteen independent sets with distinct indices and the weighted Grötzsch example. For [167](../notes/167/lean.md) they include combinatorial and arithmetic lemmas for triangles, block states and Cayley labels. For [580](../notes/580/lean.md) they include the choice of a second position, simultaneous moves of independent blockers and the last incidence bounds. These checks do not formalize the full notes.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

@@ -1,0 +1,16 @@
+h 1 total 1 core 1 search 1 pair 1 fail 0
+h 2 total 1 core 1 search 1 pair 1 fail 0
+D~{ nu 2 tau> 3
+h 1 total 3 core 2 search 1 pair 1 fail 1
+h 2 total 3 core 1 search 1 pair 1 fail 0
+h 1 total 19 core 8 search 0 pair 0 fail 0
+h 2 total 19 core 5 search 1 pair 1 fail 0
+h 1 total 150 core 37 search 1 pair 1 fail 0
+h 2 total 150 core 20 search 2 pair 1 fail 0
+h 1 total 2589 core 325 search 9 pair 1 fail 0
+h 2 total 2589 core 160 search 13 pair 3 fail 0
+HQhTQj~ nu 4 tau> 7
+h 1 total 84242 core 5402 search 66 pair 1 fail 1
+h 2 total 84242 core 2200 search 53 pair 2 fail 0
+h 1 total 5203110 core 209840 search 435 pair 2 fail 0
+h 2 total 5203110 core 70556 search 661 pair 4 fail 0

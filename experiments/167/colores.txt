@@ -1,0 +1,7 @@
+graphs 2 failures 0
+graphs 6 failures 0
+graphs 21 failures 0
+graphs 112 failures 0
+graphs 853 failures 0
+graphs 11117 failures 0
+graphs 261080 failures 0

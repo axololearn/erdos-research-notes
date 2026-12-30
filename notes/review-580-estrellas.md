@@ -1,0 +1,9 @@
+# Contraste de las estrellas en O
+
+29 de diciembre de 2026 UTC. [Argumento examinado](580/estrellas.md). Las cuentas y la prueba se sostienen.
+
+Al quitar las hojas de B no se pierde ningún camino entre puntos de A. Cada centro de C conserva el grado que tenía en T y la suma de grados menos uno en C es a−1. En la primera estrella la posible falta de vecinos de U en la columna más poblada de H se salva porque cada vecino que continúa hacia otro centro exige otro punto de A, en componentes disjuntas del árbol al retirar el centro inicial. Usar primero las posiciones de U para esas continuaciones deja a todos los padres futuros dentro de U. No se exige que los otros vecinos de la columna estén fuera de U.
+
+El término up de las aristas entre las dos partes altas es un límite superior válido aunque los grados interiores de U consuman parte de él. Con p≤k/4+1 se obtiene la expresión cuadrática de la nota. Su mínimo en u entre 5k/8 y 3k/4 usa el extremo 5k/8 para el producto y el contrario para el término lineal. El margen sobre k(k/2−1) queda al menos k(3k−16)/64. La otra diferencia tras dividir por k es al menos (3k−20)/32. Para 4, 5 y 6 los primeros límites inferiores son respectivamente 10, 9 y 18, mayores que 4, 5 y 12.
+
+Antes de cada estrella posterior la suma gastada es al menos t_*+j−1. La no gastada incluye t. De ahí j≤a−2t. Hay al menos t puntos aún no usados de A y en particular al menos u−a+t lugares libres en U. El conjunto de vecinos disponibles del padre está en O y el único gasto allí ha sido j centros. Puede contarse sobre un subconjunto de exactamente R+t−1 lugares de U. Cobrar R faltas por columna da la segunda expresión de (2). Para k igual a 0, 1, 2, 3 módulo cuatro, k−2p−piso(k/2) es respectivamente 0, −1, −1, 0, y 2R≥k/4+2>p. No hay caso límite con t=1. Finalmente cada padre de hoja está en H, donde el grado total basta para extender incluso si se utilizaron posiciones de ambas partes.

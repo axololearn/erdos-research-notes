@@ -315,3 +315,11 @@ These are adversarial readings by AI agents. The cited external inputs are ident
 * For 149 see [small cuts](notes/review-149-cortes.md), [rectangle checks](notes/review-149-rectangulos.md), [auxiliary stars](notes/review-149-estrellas.md) and [the adjacent-palette correction](notes/review-149-estrellas2.md).
 
 The reviews are by AI agents. They are independent readings of the indicated parts only.
+
+## Additional reviews for 23, 167 and 580
+
+* For 23 see the [ladder](notes/review-23-escalera.md), [pentagon](notes/review-23-pentagono.md), [losses](notes/review-23-perdidas.md), [strict threshold](notes/review-23-gastos.md), [residual classes](notes/review-23-diecisiete.md), [census](notes/review-23-censo.md), [parity](notes/review-23-seis.md) and [boundary certificates](notes/review-23-borde.md).
+* For 167 the [guide by result](notes/167/balance.md) links the readings of the individual proofs and calculations.
+* For 580 see the [initial guide](notes/580/balance.md), [stars](notes/review-580-estrellas.md), [reserve](notes/review-580-reserva.md), [restart](notes/review-580-reinicio.md), [three positions](notes/review-580-giro.md) and [simultaneous moves](notes/review-580-sitios.md).
+
+The readings are by AI agents. They are not external referee reports.

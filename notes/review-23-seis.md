@@ -1,0 +1,9 @@
+# Revisión de seis columnas
+
+29 de diciembre de 2026 UTC. [Siete](23/siete.md) §§1,2,5. Sin objeción. Doy por establecidos los resultados anteriores de rango y censo y excluyo la parte homológica de este dictamen.
+
+La forma lineal obliga a igualdad de pesos en (1) y elimina la dependencia unilateral. Completar y tomar representantes preserva las prohibiciones porque se reducen las parejas de conjuntos sin contacto. Incluso si las masas de la imagen cambian, basta que el argumento posterior funcione para todas. La conservación de columnas originales es esencial. Si el coeficiente de la ficha retirada fuera cero o negativo, la nueva queda del mismo lado que la retirada o ésta desaparece. Las aristas hacia las demás fichas faltan por independencia antes y después. Esto da la positividad y conserva el determinante etiquetado. En paridad.cpp la diferencia de potencias marca el intervalo semiabierto y el resto de las fichas no contiene ningún extremo. Todos los destinos recursivos son independientes de seis e init ha limpiado sus etiquetas.
+
+En seis.cpp la generación usa el grado mínimo previo más uno, suficiente porque la completación tras borrar nunca baja grados. La rama de cada solución toma el primer disponible de su intersección con la vecindad cerrada pendiente. No se pierde la máscara mayor si falla el test de la menor gracias a children. Se borran exactamente las aristas internas, los pares interiores tienen el nuevo testigo y los exteriores conservan los suyos. La unión reach trata las no aristas cruzadas. Los grafos con gemelos se retienen para expandir. No hay desplazamientos de 32 bits ni índices superiores al tamaño de las tablas con las cotas impuestas.
+
+Verifiqué las tres huellas de los datos existentes, repetí paridad con los cuatro recuentos y huella idéntica y extend sobre las 111 filas con cero fallos y profundidad cero. No repetí la generación completa con nauty.

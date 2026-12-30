@@ -2,6 +2,21 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Erdős 23 and triangle-free cuts
+
+* If every two distinct nonadjacent vertices have common neighbours of total mass **strictly above 2/17**, the [complete list](notes/23/diecisiete.md) for positive masses of total one is a single vertex or a complete blow-up of an edge, the pentagon, the eight-vertex Möbius ladder or the Clebsch graph. All satisfy the required cut bound. The weighted Grötzsch graph shows sharpness for the list. Read [the 1/8 case](notes/23/octavo.md), [the intermediate estimates](notes/23/holgura.md) and the final argument in that order. We use the method of [Wang, Yang and Zhao](https://arxiv.org/abs/2408.05547).
+* With no common-neighbour restriction, [templates up to 18 vertices](notes/23/censo.md) are covered by a separate computer-assisted argument with external inputs. We also obtain [a rank constraint](notes/23/siete.md) at a putative maximum. See [sources and limitations](notes/23/frontera.md) and the [arbitrary edge-weight variant](notes/23/cuarto.md).
+
+## Erdős 167 and Tuza's conjecture
+
+We prove the conjectured inequality if the [triangle packing number exceeds the edge-disjoint tetrahedron packing number by at most two](notes/167/diferencia.md), or if [the fractional cover number is strictly above twice the packing number minus two thirds](notes/167/tercios.md). Another [rounding result](notes/167/dual.md) treats tetrahedron-free graphs with a half-integral fractional triangle decomposition. Any counterexample would imply [diameter-two Cayley counterexamples](notes/167/cayley.md) of order N with gap at least $N^2\exp(-C\sqrt{\log N})$. See the [guide](notes/167/balance.md) and [prior work](notes/167/frontera.md).
+
+## Erdős 580 and trees in half-dense graphs
+
+For the vertex version, take k vertices of degree at least k in a graph of order 2k. All trees on k vertices embed if these vertices induce minimum degree [at least 9k/13](notes/580/varios-libres.md), or maximum degree [at most 3k/10](notes/580/reinicio.md). The first result follows by [a three-position switch](notes/580/tres-sitios.md), [a move to a free edge](notes/580/dos-libres.md) and a simultaneous move of several neighbours. See also [small separators and further criteria](notes/580/balance.md), [many low internal degrees](notes/580/estrellas.md) and [prior work](notes/580/frontera.md).
+
+All three results are partial. The proof notes in Spanish include separate reproduction instructions. The finite censuses, including those that use nauty, do not run as part of check.py.
+
 ## Erdős 982 and pinned distances
 
 In a strictly convex n-gon with $n\ge22$, some vertex sees $\lfloor n/2\rfloor$ distinct distances if a circle misses at most $\lfloor(n+3)/5\rfloor$ vertices. The [uniform bound](notes/982/quintos.md) uses reflections, an automorphism acting through a Chebyshev polynomial, and a [finite grid check](experiments/982/grid.py). At 22 and 23 vertices [six exceptions are also allowed](notes/982/dieciseis.md). The latter proof uses 9,301 ordered gap patterns and rational enclosures. We build on [Ecam70's 17-on-a-circle argument](https://github.com/Ecam70/erdos-982-notes/blob/main/pinned22.tex). See [prior work](notes/982/frontera.md) and the [scope of Lean](notes/982/lean.md). Run the separate programs in §5 of each proof with C++20 and Python. The question for arbitrary strictly convex polygons remains open here.
