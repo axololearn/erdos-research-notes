@@ -19,3 +19,17 @@ Comprobé `lake build Erdos.P107Cuts` y las dependencias con `#print axioms`. Lo
 La fórmula cerrada para m general y el criterio geométrico de prolongación no están formalizados. Tampoco se han formalizado los argumentos de dos polígonos, celdas, cuentas por cortes, triángulo ponderado o pares de soporte. El verificador RUP y los ensayos de coordenadas son controles externos. Ningún módulo establece aquí la conjetura general de Erdős y Szekeres.
 
 La equivalencia proyectiva de una oreja, la exclusión SAT con una y dos orejas y el resultado para el patrón de una sola recta que evita el lado están fuera de Lean. Las dos trazas RUP se han comprobado con un lector externo.
+
+## Turno de mutaciones y simetría de orden tres
+
+Los barridos de cambio, las trazas de reemplazo y tres, y las búsquedas de coordenadas son controles externos. No incorporan nuevos lemas formales ni modifican el alcance de los módulos anteriores.
+
+## Etiquetas de las dos orejas
+
+30 de diciembre de 2026 UTC. [P107Shapes](../../lean/Erdos/P107Shapes.lean) comprueba tres pasos de [tres bloques](tres-bloques.md). Un ideal se da por una terna no creciente con cotas tres, dos y uno. Los lemas bounds, unique y unique_small numeran inyectivamente los catorce ideales y los seis de ancho y alto a lo sumo dos. Los de altura uno reciben índices menores que cuatro y los de altura hasta dos, menores que nueve.
+
+* two_before acepta una familia finita con ideales válidos, la condición de que dos iguales vengan de una pareja X si son puntos distintos, el rango A entre uno y dos que domina la altura y el decrecimiento estricto del rango a lo largo de X. Prueba que hay a lo sumo trece elementos.
+* one_before hace lo mismo con A entre uno y tres y da la cota inicial de 27 etiquetas de §5, previa a la búsqueda SAT.
+* central toma la misma condición de los ideales y una etiqueta booleana que separa los dos extremos de cada X con la anchura acotada en el primero y la altura en el segundo. Comprueba la cota de veinte tipos. La prueba usa la numeración de catorce más seis para identificar una eventual segunda copia del mismo ideal.
+
+Ejecuté `lake build Erdos.P107Shapes` y `#print axioms` sobre los tres teoremas finales. Aparecen únicamente propext, Classical.choice y Quot.sound. La obtención de los rangos desde la figura, las restricciones SAT y la exclusión hasta dieciocho interiores centrales se mantienen fuera de Lean.

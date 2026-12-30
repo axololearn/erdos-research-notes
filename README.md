@@ -2,6 +2,14 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Convex heptagons, sparse halves and distances
+
+* [Problem 107](notes/107/balance-0030.md). Eight specified order types have maximum ordered expansion size 32 under the stated sign constraints. The [cell tests](notes/107/celdas-libres.md) exclude local replacements of size two through eleven in the tabulated examples even when the new points have no prescribed common slope. See [reproduction instructions](notes/107/reproduccion.md). A general configuration on 33 points need not arise this way.
+* [Problem 128](notes/128/relevo-dual.md). For each side of a partition, measure the minimum internal degree a and the minimum degree into it from the opposite side b as fractions of the receiving side. Positive a and $a+4b\ge2$ on both sides give a [classification](notes/128/extremo.md), and the sparse half follows if either a exceeds $1/8$. The finite formulation uses the floor when the order is odd.
+* [Problem 982](notes/982/rotacion.md). A strictly convex polygon on $ht$ vertices invariant under a rotation of order $h\ge24t$ has a vertex determining at least $\lfloor ht/2\rfloor$ positive distances. The case of two radii uses Zhou's result. An independent [rank estimate](notes/982/rango.md) applies under a deletion hypothesis.
+
+All three results are partial.
+
 ## Three partial results on finite graphs and cyclic orders
 
 * [Problem 23](notes/23/estratos.md). If B is the supremal normalized cost of making a triangle-free graph bipartite, the optimum on n vertices is $Bn^2-o(n^{3/2})$. The proof samples independent layers of one extremal graphon. It leaves B undetermined. See also [sparse exceptional pairs](notes/23/raras.md).

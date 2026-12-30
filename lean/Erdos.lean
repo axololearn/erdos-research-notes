@@ -1,4 +1,5 @@
 import Erdos.P107Cuts
+import Erdos.P107Shapes
 import Erdos.P1192Angle
 import Erdos.P1192Cones
 import Erdos.P1192Flow
@@ -8,11 +9,17 @@ import Erdos.P1192Powers
 import Erdos.P1192Quadratic
 import Erdos.P1192Radial
 import Erdos.P1192Repair
+import Erdos.P128Colors
 import Erdos.P128Double
 import Erdos.P128Edge
 import Erdos.P128Five
 import Erdos.P128Half
+import Erdos.P128Local
+import Erdos.P128Mean
+import Erdos.P128Region
+import Erdos.P128Regular
 import Erdos.P128Seven
+import Erdos.P128Sides
 import Erdos.P149Cut
 import Erdos.P149Three
 import Erdos.P149Tournament
@@ -183,3 +190,6 @@ import Erdos.P835Short
 import Erdos.P835Slice
 import Erdos.P835Weights
 import Erdos.P982Grid
+import Erdos.P982Intervals
+import Erdos.P982Rank
+import Erdos.P982Rotation

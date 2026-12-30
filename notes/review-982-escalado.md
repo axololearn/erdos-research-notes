@@ -1,0 +1,9 @@
+# Revisión del escalado por puntos del 982
+
+29 de diciembre de 2026 UTC. Leí [rango](982/rango.md) de forma independiente. Sin objeciones al argumento, incluida la existencia de un escalado común aproximado.
+
+Una dirección concentra a lo sumo $\lfloor(n-1)/2\rfloor+1$ filas seleccionadas, luego al menos $\lfloor n/2\rfloor$ quedan fuera de ella en ambas paridades. Las comparaciones añadidas tienen centros distintos y cada una aporta como dirección la de la recta por el centro y p. El emparejamiento es independiente en cada p. Una misma fila puede contribuir en tres puntos y sólo una vez por punto, que es precisamente lo que explica la cota de $3/h$.
+
+Cada matriz interior del determinante es definida positiva para todo x finito por cualquiera de los pares de ese punto. La media de los logaritmos de los términos individuales de Cauchy–Binet contribuye con coeficiente $1/h$ por fila seleccionada, incluso si queda fuera de otros puntos o si el peso de otra fila es cero. Por tanto hay constante inferior L. En el mínimo regularizado se obtiene $\|\nabla f\|\le 2\sqrt{\epsilon(f(0)-L)}$. La derivada de la parte de p en la coordenada i es $e^{x_i}m_{ip}(M_p^\top XM_p)^{-1}m_{ip}^\top$, con $m_{ip}$ fila de dos entradas, y coincide con la norma al cuadrado declarada. Esto no necesita que los escalados converjan ni que los determinantes estén acotados uniformemente en el camino.
+
+El límite del cálculo de traza se justifica con n fijo y rango preservado para cada escalado finito. El factor 12 viene de contar dos veces los bloques simétricos y sumar a lo sumo seis productos por bloque. El último paso usa $\sum w_i^2\le(3/h)2n$ y da $t(h+12)\le24n$. La normalización por semejanzas quita cuatro grados distintos, pues el movimiento de dos puntos determina sus cuatro parámetros infinitesimales.

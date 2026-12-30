@@ -335,3 +335,7 @@ The interpolation proof accounts for intersections in [its review](notes/review-
 ## Stratification, cyclic orderings and tree embeddings
 
 The reviews for [stratification](notes/review-23-tasa.md), [finite cyclic orderings](notes/review-475-seis.md), [the large core](notes/review-580-tercio.md) and [oriented paths in the embedding argument](notes/review-580-desbalance.md) are internal AI checks. The proof with opposite omitted elements overlaps Kapre's Corollary 2 as explained in [the scope note](notes/475/balance.md).
+
+## Vertex replacements and geometric estimates
+
+The [free-cell check](notes/review-107-celdas-libres.md), [matrix classification](notes/review-128-matriz.md) and [rotational estimate](notes/review-982-rotacion.md) have separate internal AI reviews. The SAT certificate checks run outside Lean. The references in each note distinguish external results from the claims considered here.

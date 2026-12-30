@@ -1,0 +1,14 @@
+# Segundo turno del problema 107
+
+30 de diciembre de 2026 UTC. Se sigue sin tener un ejemplo de 33 sin heptágonos ni una prueba universal. Este turno cubrió 23:10 a 00:30. Consultar [la frontera](frontera.md) para las fuentes previas. Las lecturas de control fueron realizadas por agentes de IA.
+
+## Resultados comprobados
+
+* **23:10.** [Mutaciones](mutaciones.md) da 33 puntos con un único heptágono y 626 ternas cambiadas respecto de la semilla. [Reemplazo](reemplazo.md) excluye todo conjunto que conserve los signos de alguna supresión de una etiqueta de la tabla 2 de Grenfell y colaboradores. [Revisión de orientaciones](../review-107-orientaciones.md).
+* **23:30.** [Órbitas](orbitas.md) produce 30 y 31 en la red triangular sin heptágono. [Cambio](cambio.md) da dos realizaciones con el mismo tipo de orden en 30 donde añadir un punto exige como mínimo cero y al menos nueve heptágonos respectivamente. Las realizaciones pueden elegirse arbitrariamente cercanas. [Tres](tres.md) fuerza al menos tres heptágonos al añadir dos puntos en cualquier realización de ese tipo. [Control de saturación](../review-107-saturacion.md) y [de la transición](../review-107-cambio.md).
+* **23:50.** En la situación de dos orejas adyacentes, [tres bloques](tres-bloques.md) da como máximo 18 interiores entre dos testigos X y como máximo 23 ante un solo testigo. Hay ejemplos con 18 y 22. Si los 27 interiores necesarios para 33 forman un grafo Y desconectado, sólo pueden tener dos componentes, de tamaños 4 y 23, la pequeña completa. [Revisiones](../review-107-centro.md) y [alcance del módulo P107Shapes](lean.md). La instancia de un testigo con 23 interiores no terminó con respuesta concluyente.
+* **00:10.** [Grupos](grupos.md) da el máximo exacto 32 para las sustituciones con signos mixtos uniformes sobre ocho bases. [Celdas libres](celdas-libres.md) elimina la restricción de signo para un bloque de hasta 16 puntos en ocho tipos de 32. [Reproducción](reproduccion.md) incluye 185 fórmulas y certificación de que las ocho expansiones elegidas tampoco admiten la supresión de una etiqueta y la inserción de dos, aun deformando los demás puntos. [Control de grupos](../review-107-grupos.md), [de celdas libres](../review-107-celdas-libres.md) y [del caso de doce](../review-107-clones.md). Ninguna de las búsquedas dio una tabla realizable de 33.
+
+## Próximo paso
+
+En las tablas de 32 conviene cambiar signos que impliquen varios puntos de grupos distintos, en especial en los dos cocientes de 19, donde aparecen bloques grandes susceptibles de deformación. Una vía es elegir dos celdas, retirar un bloque de cada una y permitir que algunas parejas nuevas crucen rectas de ambas. La búsqueda tendría que dejar sin fijar las ternas transversales que definían la sustitución. Para una cota superior en las orejas falta excluir el caso conexo y decidir si un único testigo permite 23 interiores. Las dos preguntas son independientes.

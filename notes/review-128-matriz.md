@@ -1,0 +1,9 @@
+# Control de signos y paso desde los codegrados
+
+30 de diciembre de 2026 UTC. No veo defecto en signos §§1–3. Las mitades son fraccionarias, con redondeo habitual al piso si se parte de vértices de igual masa.
+
+En (3), si ambos signos en U son menores que medio, de cada lado se puede quitar $u-1/2$. Promediar con sus masas relativas descuenta en cada extremo de cada arista esa cantidad dividida por u. Al tocar sólo un signo en cada realización no hay un término de duplicación. Queda un factor $1-2(u-1/2)/u=v/u$. En (4) la columna puede elegirse tras observar todas las filas. La suma con signo tiene la misma distribución para cada columna por independencia y simetría, aunque las columnas dependan entre sí. La forma usada de Khintchine es la cota de primer momento con constante $1/\sqrt2$. El conjunto de pares admitidos por la matriz es idéntico en ambas partes. Por ello el control de cada producto individual sí permite elegir después la parte mayor, sin suponer que la que minimiza el coste tenga masa suficiente.
+
+El cruce $k/4=(1-\sqrt{k/2})/8$ da $k/4=(9-\sqrt{17})/64$. Para k mayor que .32, en el otro caso $1-\sqrt{k/2}<.6$, dando el .08 requerido. También bastaría $(1+\eta_U)(1+\eta_V)\le16/15$ con márgenes propios por lado.
+
+En lados §2 no se usa el límite sobre el número de componentes hasta la afirmación que lo cuenta. Para una arista de V la masa omitida en U es menor que $a_U$, y ambas clases en toda componente de U tienen al menos esa masa por positividad del mínimo. Esto fuerza palabras opuestas y completas a través de cada arista de V, dando la bipartición porque hay al menos un grupo de U. Los aislados pueden verse como grupos con una parte vacía al construir la plantilla. Quedan excluidos de la aplicación por regularidad positiva, en la que cada componente tiene dos masas iguales por recuento de su peso de aristas. Los cambios a escala total para una bisección son exactos.
