@@ -1,0 +1,19 @@
+# Varianza de los incrementos de la criba
+
+30 diciembre UTC. [Varianza](1210/varianza.md) §§1–4. Sin objeción a la estimación ni al alcance condicional.
+
+La derivada logarítmica de z respecto de d, multiplicada por d, es $1/b-20/\log(2d)>0$ desde el corte. Si $q\le z(d)$ entonces $d\ge q^b\log^{20b}(2d)\ge q\log^{20}(2q)$. El cociente $V(z(d))/V(p)$ sólo cobra los primos posteriores y el factor $1/p$ es la diferencia entre haber promediado también p y haber fijado una clase distinta de la de d. Así el signo en (1) es correcto.
+
+En la escala P los dos indicadores forman en conjunto un prefijo, aun si un d no tiene ninguna opción. Se puede tomar la familia de grupos una vez fijada una historia completa. Aunque su orden depende de toda la historia de la escala, la criba grande se usa de forma determinista sobre cada nodo, no como esperanza condicional respecto al orden de los grupos. Parseval cuesta $1/p$ y la definición de varianza otro $1/p$. Hay dos factores logarítmicos por los prefijos y dos por Cauchy entre escalas de d. La suma geométrica en los recíprocos de D aporta $P^{-b}\log^{-20}P$ y da la potencia −16 anunciada.
+
+La [fórmula (4)](https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/) con nivel raíz de D se puede aplicar a cada prefijo con la misma cota de error. Las clases anteriores cambian por una transformación invertible al parametrizar la progresión. El error de redondear la longitud en ella se absorbe en el resto. La cola exponencial lleva un factor $O(\log P)$ al sumar y por eso basta escoger C amplio. En la variante desde $p^{10}$ ese mismo factor se paga con $V(p-)$.
+
+Cada opción marcada aporta más de $\epsilon^2 p^{b-3}$, por lo que el límite de número por escala y el promedio tras dividir por $\asymp P/\log P$ son correctos. Cada incremento efectivamente realizado aporta a lo sumo $\epsilon/p$ o bien $C_1/p$ según la pertenencia. Al sumar para $n-1$ se recupera $cb\log\log n+O(1)$ más el coste de ambos tipos. El margen estricto respecto de 1 absorbe las pérdidas. Esta cuenta exige uniformidad en la suma recíproca de las elecciones de la trayectoria, que no se deduce de la varianza ni de la media de tamaños anteriores.
+
+## Máximo y trayectoria prescrita
+
+§§5–6, segunda lectura. Los prefijos en la escala de revelado y en el intervalo natural de d se pueden cruzar, aunque el corte en Y lo determine una clase a concreta. Tras Cauchy se suman todos los nodos padre de cada d en cada árbol, con multiplicidad producto de alturas. El coste adicional es el cuadrado de la altura del segundo árbol. Se conservan doce potencias y la cola ya era uniforme. El límite máximo sólo depende del pasado en p porque el indicador en (1) ignora clases posteriores. La lista de grupos de §2 puede usar clases del resto del bloque para demostrar la cota sobre la trayectoria completa sin alterar esta medibilidad.
+
+La multiplicación por p para pasar de varianza a suma de clases da $p^{b-1}$ en la cota por primo de la media de cuadrados. El factor restante tras Cauchy en el bloque es de orden a lo sumo $\log^{7/2}P$, luego las medias absolutas son sumables. El telescopado es una identidad puntual respecto a Haar y se domina su suma bajo la nueva ley con una variable integrable. El número de opciones con techo da (4) con $K=1$ para el valor crítico de b.
+
+En la obstrucción del primorial menos uno, para $d=r-1$ y r primo sobre el corte, ningún primo hasta $z(d)<r$ elimina esa posición. De X a su décima potencia se sacrifica para la cota inferior sólo la media inicial acotada, por integración de $1/(t\log t)$. Después ya $z(d)>X$ para X grande. En la criba de los prefijos el factor $V(X)$ acompaña al término exponencial y paga el número efectivo de escalas. El coste total es acotado. Cauchy con los pesos recíprocos transforma el excedente de primer orden en el cuadrático anunciado, incluido el error acotado. No hallé fallo.

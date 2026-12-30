@@ -379,3 +379,7 @@ For 963 see [the shape](notes/review-963-forma.md), [intersections](notes/review
 ## 30 December 2026 · 1146 and 963
 
 For 1146 see [the prerequisites and four readings](notes/1146/control.md). For 963 see [control of the matrix](notes/review-963-control.md), [uniqueness](notes/review-963-unicidad.md) and [the original family](notes/review-963-arcoiris.md). All readings are internal AI checks.
+
+## 30 December 2026 · 1146 and 1210
+
+See the [coupling review](notes/review-1146-acoplamiento.md) and the eight readings linked from the [1210 overview](notes/1210/frontera.md). These are internal AI reviews. In particular, the fixed family in the result for 1210 cannot vary with n.

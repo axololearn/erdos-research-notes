@@ -2,6 +2,13 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Adaptive bit intervals and the shifted reciprocal sum
+
+* [1146, §5](notes/1146/acoplamiento.md). For density one half, a decision tree reading intervals of at most $c\log_2 k$ bits has mean conditional bias at most $C\epsilon$ times its expected number of queries. Intervals may overlap and be chosen in any order. Here $\epsilon$ is the directed vertex boundary measure for the truncated 3-smooth shifts. The argument uses the prior expansion estimate of Davis. This does not rule out sets requiring many queries.
+* [1210, §3](notes/1210/altura.md). Restrict the distances $d=n-a$ to those for which at least one of a fixed nonempty family of primitive integer linear forms of positive slope is prime. The maximum over $N<n\le2N$ of the sum for pairwise coprime a is $\log\log\log N+O(1)$, with the implied constant depending on the family. The [parity construction](notes/1210/paridad.md) and [congruence model](notes/1210/alineacion.md) explain why some relaxations lose the required coefficient. In the model d need not equal the actual distance. See [sources and scope](notes/1210/frontera.md).
+
+Neither argument settles the unrestricted question.
+
 ## Diagonal slices and the rainbow forest obstruction
 
 * [1146](notes/1146/tasa.md). In the cyclic formulation modulo $2^k$, the expansion bound has a factor $\exp(-O(\log k\sqrt{\log\log\log k/\log\log k}))$. The proof combines [diagonal sections](notes/1146/diagonal.md), [quantitative descent](notes/1146/subespacios.md) and [summing the scales](notes/1146/escalas.md). It uses the earlier work of Davis and Javi Lopez and the quantitative Subspace Theorem of Evertse and Ferretti. The factor still tends to zero.
