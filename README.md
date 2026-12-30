@@ -2,6 +2,11 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Quadratic sequences and factorial residues
+
+* For [158](notes/158/frontera.md), [quadratic floors](notes/158/cuadratica.md) restricted to a nonempty open condition on finitely many linear phases give $\gg X^{1/3}$ distinct sums with at least three unordered representations each, from indices in $[X,2X]$. This excludes a class of constructions. [Pell orbits](notes/158/pell.md) place four disjoint pairs in arbitrarily thin shifted annuli, before rounding.
+* For [1056](notes/1056/frontera.md), let $r_y$ count indices with $n!=y$ modulo a prime p in any length N interval in $[0,p)$. For an arbitrary set A of m nonzero residues we obtain $\sum_{y\in A}r_y\ll N^{3/4}m^{11/24}$ in [the three-index argument, §8](notes/1056/saltos.md). This controls concentration from above. Unbounded maximum multiplicity remains open here. A related [incidence estimate](notes/1056/cartesiano.md) addresses dependence on the degree in a non-Cartesian polynomial relation, building on [Lewko](https://arxiv.org/abs/2609.27023) and [Le Quang-Ham](https://arxiv.org/abs/2609.33327).
+
 ## Shifted circles, distinct covering moduli and sums of two cubes
 
 * The [shifted circle criterion for 749](notes/749/coronas.md) reduces a sufficient condition to finding one diagonal shift with bounded counts in positive lattice annuli of unit squared width. Bounded counts would force finite Diophantine type. [Lean proves](lean/Erdos/P749Cover.lean) that every shift in $[0,1]$ has such an annulus containing at least 12 ordered positive pairs. Finiteness of the supremum for even one shift remains unsettled here.

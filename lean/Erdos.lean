@@ -1,3 +1,4 @@
+import Erdos.P1056Groups
 import Erdos.P107Cuts
 import Erdos.P107Shapes
 import Erdos.P1146Blocks
@@ -62,6 +63,11 @@ import Erdos.P153Slopes
 import Erdos.P153Spread
 import Erdos.P153Travel
 import Erdos.P153Witness
+import Erdos.P158Cells
+import Erdos.P158Curve
+import Erdos.P158Norm
+import Erdos.P158Pell
+import Erdos.P158Shift
 import Erdos.P167
 import Erdos.P167Cayley
 import Erdos.P167Dual
