@@ -1,0 +1,21 @@
+# Control de un máximo con memoria limitada
+
+30 de diciembre UTC. Leí [memoria](467/memoria.md) junto con [fijos §2](467/fijos.md), [mixta §2](467/mixta.md) y [perfil §3](467/perfil.md). No hallé objeción.
+
+El límite por la izquierda en $\log\log p$ está disponible para todo p de R porque se excluye el extremo inferior de esa banda. El coste de retirar el margen satisface $1-\lambda\le2\epsilon+10ae^{-a}\le\tau/4$. El conjunto E es una condición de exclusión que se conserva al pasar a los índices al ser coprimos los módulos retirados y los de E.
+
+En §3 se extiende uniformemente (2) de fijos. Para $h_0=\log(1/\tau)$ el conjunto de índices j llega a lo sumo a $\tau T$, con $\tau T\ge L$. La suma recíproca por banda cuesta $O(1/T)$ uniformemente pues se está por encima de $Y^{1-\tau}$. El último tramo en la integral de la función H se absorbe por longitud acotada y la variación del exponente en una unidad también es acotada por Mertens. El cociente del producto para P en el resto del tramo corto se controla en la ventana del máximo pues $\tau\log Y\ge L$ para a grande. En la parte larga el uso de la longitud Y redondeada es correcto porque $Y+1>e^T$. El cambio de variable en la integral usa $F-1$ y ambos límites inferiores distan $O(\tau)$ de uno, donde la singularidad es integrable con coste $O(\sqrt\tau)$.
+
+Para $A\le5$ la pérdida $(1-\lambda)w^2$ es a lo sumo $25\tau/4<\delta/8$. Para $A>5$ la condición $A\sqrt\tau$ pequeña asegura $7/A^2\gg\tau$ con margen suficiente para no entrar en el tramo inicial, y el extremo superior de v es inferior a 1.3. El producto B solicitado puede superar el corte W del primer desarrollo, pues cada G real vuelve a contar todas las clases anteriores en su progresión. La segunda extracción puede por ello comenzar en $B'$ aunque $B'>W$. El margen HL se reserva una sola vez. El logaritmo de la segunda longitud más uno pierde a lo sumo $\log q$ respecto del de la primera y $2D'-r=(2(w/B')^2-rw^2/D)D/w^2$, suficiente para la ganancia indicada. La extensión a unos sólo requiere $f<1$ y en el tramo de la mejora permite comparar con el valor mejorado de f. Finalmente el factor $B'/W_p$ da una ganancia puntual de orden $A\delta^2$ en una banda de longitud comparable con $A^{-2}$, que es la escala necesaria.
+
+## Adenda. Propagación
+
+[Propagación](467/propagacion.md) §§1–4 se sostiene. Para una subida del supremo sólo se necesitan tiempos aproximantes en el tramo siguiente porque la subida es estricta. El punto una unidad anterior está en el intervalo previo y el pasado permitido mide al menos $(l+j)/2$, o $l+j/2$ cuando $l\le v$. Las cotas se suman uniformemente en el extremo futuro U incluso si no es finito. Los mínimos quedan controlados por la suma de ambos B y los máximos del color opuesto.
+
+La pareja de tramos de §3 sale por telescopaje de $m-1$ diferencias. No es preciso que éstas sean no negativas. En sus dos tramos la pérdida de altura es a lo sumo $\epsilon$, y $ae^{-a}=2N^{-2}\log N$ cabe en A incluso si la oscilación anterior es nula. Se cumple $l\le\log N$ por $A\ge N^{-2}\log N$. La elección de l iguala los dos órdenes $(A\log N)^{1/8}$ y $(\log N)^{1/4}e^{-l/4}$. La elevación a la octava y la división por $b_N^8$ dejan el cociente anterior con factor a lo sumo dos. Una constante bastante grande cierra la inducción directamente en longitudes reales, empezando en un intervalo compacto.
+
+Finalmente la cola de orden superior en $\log V$ es $O(1/X)$. El valor de $H/\log H$ es creciente y de incremento inferior a uno para H grande, lo que legitima usar todos los enteros en el límite inferior. Para las ventanas finitas (9) de fijos se mantiene en el tramo extendido porque su prueba por integral y supremo sólo necesita cobertura en ese mismo intervalo. Así $(2+\eta)c>1$ absorbe la dependencia inicial.
+
+## Correspondencia con P467Spread
+
+Leí las cuatro declaraciones compiladas por el autor. El telescopio usa descensos estrictos y n positivo, su contraposición da choice sin exigir monotonía. En pair se tiene x' ≥ C−f−b−e, y por tanto x−x' ≤ a+b−C+2e+f ≤ 2e+2f. En scale se multiplica por C y la séptima potencia de b con los dos signos exigidos y se cierra la octava potencia sin extraer raíces. La identificación de parámetros de lean.md es correcta. No formaliza la construcción de los máximos ni (6), que sigue siendo entrada. Sin objeciones.

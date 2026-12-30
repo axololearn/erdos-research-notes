@@ -1,0 +1,11 @@
+4495
+primitive 3928
+sign 112
+('remaining', 2, 64, 2) 392
+('remaining', 2, 64, 4) 16
+('remaining', 2, 64, 8) 8
+('remaining', 2, 32, 2) 4
+('remaining', 4, 64, 4) 28
+('remaining', 4, 64, 8) 4
+('remaining', 4, 32, 4) 2
+cliques 1

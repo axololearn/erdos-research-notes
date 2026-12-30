@@ -1,0 +1,2 @@
+starts [5352, 3300, 4] differences [417911, 417911, 417911]
+distinct values per triple and frequency [(1, 1432), (2, 1980), (3, 39)]

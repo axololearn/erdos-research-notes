@@ -1,0 +1,19 @@
+# Lectura independiente del circulante del 85
+
+30 de diciembre de 2026 UTC. Sin objeción invalidante en circulante §§1–4 con la exclusión de $r=q$ tomada de cortes.
+
+Al proyectar S sobre T todas las fibras ocupadas están completas. Si $r<q$, la simetría con tamaño par y cero fuerza también la involución, y los elementos no emparejados quedan fuera de los cuatro múltiplos de N/4. Para k impar los pares se anulan y el índice de menor valuación binaria entre los términos restantes tiene valuación exactamente la de h incluso tras reducir exponentes. La frecuencia par no puede producir ese coeficiente impar. En el estabilizador de la suma reducida al cuerpo de orden M, cualquier unidad distinta de los dos signos da, salvo signo y por potencias de dos sucesivas, $1+M/2$ porque en el producto $(z-1)(z+1)$ el segundo factor tiene valuación uno si $z\equiv1\bmod4$. Esto niega al menos un coeficiente impar de la base, de modo que la separación es completa.
+
+La proyección antisimétrica de clases aplicada al indicador de b da la mitad de la diferencia de indicadores y la conmutación transfiere a A constancia por clase de entrada. Entre las dos clases de salida no caben dos vecinos pues impedirían una arista de B. Luego el grado a b es precisamente la parte positiva de la diferencia. Los tamaños de las clases son iguales, D es simétrica y al restringir $A^2$ se ganan los dos factores r en (2). Fuera del subespacio de clases el cuadrado es $qI$ y la traza es entera como diferencia con la traza de D. Para q no cuadrado esto fuerza traza cero allí y diagonal nula en D.
+
+Para h igual a uno cada bloque de dos frecuencias tiene diagonal real común por conjugación y el término fuera de diagonal se dobla al cuadrar salvo diagonal nula. Se puede usar la base sin normalizar para que el cambio de Galois sea literal. Distinguir la preservación o el intercambio en todo el conjunto impar basta, pues E pierde las frecuencias pares. En el caso suma y $r=1$, la ausencia de lazos garantiza bipartición por paridad. En diferencia dos desplazamientos distintos no opuestos de un conjunto simétrico dan un cuadrado. Si $r>1$, la autocorrelación nula en característica dos implica orden al menos N/2 del primer polinomio en uno aun para fórmula con suma, pues las intersecciones siempre son autocorrelaciones. Su grado menor que N obliga a coincidir las mitades y contradice la restricción sobre parejas.
+
+En §4 no es necesario escoger una orientación única global entre suma y diferencia. La restricción sobre una sola clase colapsa cada frecuencia a su reducción módulo M, y en la subtabla de igual paridad se puede variar s y t independientemente dentro de los pares, con núcleo de talla dos. Cambiar t por su antípoda excluye otros denominadores. Si hay fracciones, el conteo da grado medio interno $M/8$. En el caso integral, dos términos no nulos admitirían elección de signos con suma dos, imposible. Sobrevive como máximo uno y cada parte por paridad da grado a lo sumo dos.
+
+Se puede fortalecer el cierre aplicando Cauchy a los dos vectores conjuntamente. Escribir $u_0$ para u sin su proyección constante. Por (2),
+$$
+ \|Au_0\|^2+\|Av\|^2=2q-2|T\cap 2h\mathbb Z|\le 2q-4 .
+$$
+Se usaron cero y el antípoda. Por tanto $q/h\le4+\sqrt{(2-1/h)(2q-4)}$. Cuando $M\le8q$ ya basta $q/h\le8$, pues $2-1/h\ge3/2$ y $q\ge8$.
+
+En la ampliación, §§5–6 se sostienen. Los desplazamientos impares vienen en órbitas de tamaño cuatro ya al reducir módulo N y conservan paridad en todos los levantamientos. Si hay alguno, el autoespacio de valor $2o$ de L no incluye las constantes y su dimensión es impar. La traza de A en ese espacio es racional porque el núcleo de $L-2oI$ es racional, y el cuadrado escalar obliga a que $\sqrt{2o}$ sea entero. La conclusión $8\mid o$ con cociente cuadrado es exacta. Cuando $q=8$ se usan cero y la involución para excluir $o=8$. El §6 coincide con el argumento de arriba.

@@ -1,0 +1,2 @@
+vertices by triangular degree [(2, 8), (4, 8)]
+oriented edges checked 48 at equality 32

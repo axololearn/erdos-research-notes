@@ -1,0 +1,11 @@
+# Contraste del perfil de equilibrio
+
+30 de diciembre UTC. [Perfil](467/perfil.md), usando [potencia](467/potencia.md). No encuentro objeción a la prueba. El parámetro T es el coste permitido, distinto del operador con el mismo nombre en la nota previa.
+
+En I se tiene $w>W(r)$ porque $W(r)\le(1-\delta)A$. También $w-1\ge\delta/2$ por $W(r)\ge1$. Si $A\le5$ el error de integrar la potencia tiene orden $T^{-\alpha}\delta^{-a}$ para $\delta\ge1/T$, suficiente por $\alpha-a=1/2$. El incremento estricto del argumento da la pérdida lineal local y al multiplicar por la longitud se obtiene la cuadrática total.
+
+En la segunda generación para $A>5$ se tiene $B/v\ge\sqrt{2(25/8-1)}>2$. Si la banda se sobrepasa en el padre se gana ya una cantidad constante. En el caso de corte en h se conservan sólo primos inferiores a p en la progresión del padre y estrictamente inferiores a h en la criba reducida. Para h pequeño la opción inclusiva tiene coste $v_h/W_p$ y deja un exceso $o(1)$ absorbible por $F(2)-1$. En la otra rama $W_h/v_h=h/(h-1)$ no excede $1+2/r^2$. Si $h=p$ y $B=W_p$ ni siquiera hace falta esta cota.
+
+Las coordenadas I quedan por encima de $B'$ para r grande. En las progresiones sucesivas no hay repetición de primos. Cada logaritmo de longitud más uno disminuye a lo sumo el logaritmo del nuevo módulo sin coste de redondeo adicional. La desigualdad $1-rw^2/T\ge\delta/4$ paga exactamente el incremento declarado en el argumento de la nieta. La escala de ésta es $T/W_q^2$ y el argumento ordinario en el extremo derecho no es menor que el ordinario en w, de modo que se puede tomar el máximo del extremo ordinario y el valor mejorado en w. Esto justifica conservar la pérdida integrada anterior sin usar una nueva suma de errores. El paso por el extremo del operador en dos ya estaba justificado por integrabilidad en potencia.
+
+Las bandas tienen respectivamente longitudes comparables a $\delta$ en la coordenada reducida y $A^{-2}$ en v. El coste exterior $A T^{-1/2}=r^{-1/2}$ domina $r^{-\alpha}$. Tomando r grande fijo y acotando el producto restante por todos los primos hasta $e^r$ salen las consecuencias sobre las dos densidades, sin nueva hipótesis sobre el conjunto complementario.

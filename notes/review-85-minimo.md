@@ -1,0 +1,11 @@
+# Lectura de cortes del 85
+
+30 de diciembre. En [cortes](85/cortes.md) verifiqué las identidades con $A^2=J+L$, la masa positiva de $Aw$ al ser r cero y el coste de la coincidencia entre p y m. En (2), h igual a dos no permite igualdad y la integralidad de ambos vectores de incidencias fuerza valores unitarios donde coinciden. Con r igual a uno el movimiento de un sitio sólo se invalida si se aísla su componente y entonces el corte ya era trivial en el sentido previsto. En el emparejamiento, cada $z_{ij}$ ve exactamente un X y un Y. Por ello $(L1_S)_{z_{ij}}=0$ y ningún $z_{ij}$ tiene vecino en S en el grafo B. La restricción de s y la exclusión de $u=q-1$ pasan, incluyendo paridad en $G[S]$.
+
+## Caso $u=q-3,s=1$
+
+El único punto w en $C\cap S$ comparte vecino con exactamente $q-2$ de los otros de S, por tener sólo $q-2$ vecinos en C y ser todos los testigos parte de X. Queda un par de B cruzado, por lo que $w\in X$. Sus $q-2$ vecinos de G en C son todos los restantes de X. Cada uno es un $z_{ij}$ porque es vecino exterior a S de w. Por tanto todas esas aristas que parten de w están en triángulos. Pero $X\setminus\{w\}$ es independiente en G, al tener cada uno de esos vértices exactamente un vecino en X, el propio w. Sólo quedan otros dos vecinos de w para los $q-2$ triángulos requeridos, imposible al no haber cuadrados.
+
+## Eliminación §6 y Lean
+
+Para $s=q-1$ el resto del cierre pasa. Una arista de $G[T]$ pertenece a B porque la única pareja excepcional tiene a ambos extremos de grado uno en T y ya ve el centro $x_0$. Cada vecino solicitado $z_t$ consume una unidad y satisface $d_X^G=0$ por estar unido a S en B. No se puede usar un mismo $z_t$ dos veces. Se dispone de q unidades en total en $C\setminus T$, pues la contribución de $y_0$ al borde allí es nula y de T sólo cruza la arista de corte a $y_0$. Las dos unidades adicionales pueden elevar una unidad a tres y ocasionan a lo sumo tres pares. El corte positivo menor que (2) queda descartado en $F\setminus Y$, de donde Y es clique y no queda otra pareja disponible para $y_i$. El módulo P85Cuts da la cancelación, el intervalo prohibido por energía y el paso a partir de las masas para una matriz de incidencia con hipótesis, sin formalizar el grafo ni la clasificación completa.

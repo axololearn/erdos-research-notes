@@ -2,6 +2,16 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Prime covers, triangles and two restrictions for distinct sums
+
+[Problem 1200](notes/1200/balance.md). For fixed reciprocal cost K, a positive fraction of positions escapes if, above a power strictly greater than a quarter, the chosen classes agree up to a sufficiently small reciprocal cost with a single reduced rational centre of [controlled height](notes/1200/altura.md). We also improve the large-K exponent for the maximum length covered with a given number of primes. We build on [Davis's work on prime covers](https://itsdavis.com/solved-conjectures/results/erdos-ruzsa-prime-covers/). Arbitrary centres remain open.
+
+[Problem 467](notes/467/balance.md). For the two-colour question we extend [Davis's middle-interval result](https://itsdavis.com/solved-conjectures/results/erdos-467-two-prime-covers/middle-interval/) to every fixed lower cutoff exponent below $1/4$. In a different direction, if a fixed partition of the primes works at every large size, even with varying classes, [the discrepancy](notes/467/propagacion.md) of the reciprocal mass in each colour from half of $\log\log X$ converges. The original question allows the partition to vary.
+
+[Problem 85](notes/85/relevo.md). In a simple four-cycle-free q-regular graph on $q^2$ vertices for even q, the fraction of edges in triangles is [at least](notes/85/triangulos.md) $1/2-(\sqrt5-2)(5/2-\sqrt5)-O(q^{-1/2})$. There is a stronger bound in the absence of expansion of the graph of pairs with no common neighbour. We obtain necessary conditions for the relevant graphs. Their existence in infinitely many of the required orders is unsettled here.
+
+[Problem 357](notes/357/frontera.md). [Most exponential scales](notes/357/exponencial.md) already force repetitions for short differences, even on arbitrary positive-density subsets of the index interval with bounded perturbations. The exceptional parameters include those selected by [Davis](https://itsdavis.com/solved-conjectures/results/erdos-357-distinct-consecutive-sums/short-lengths/). For full runs the [density-zero conclusion](notes/357/perturbacion.md) persists when a polynomial of bounded degree and bounded normalized coefficients can be chosen separately at each scale. We also give [a bound on joining rows](notes/357/grados.md) with modular polynomial data of bounded degree. Neither result resolves sublinearity.
+
 ## Distinct consecutive sums
 
 For [Erdős and Harzheim's problem 357](https://erdosproblemaday.com/problem/357) we obtain the unconditional upper bound $f(N)\le (341/720)N+O(\sqrt N)$, where $341/720=0.473611\ldots$. It improves the coefficient $35/72$ of [grigiq and Claude](https://github.com/grigiq/erdos-357-upper-bound/blob/bf336abb9434f28649ef922381d65a3dc0f10f58/EXPLANATION.md), whose earlier automaton already considered the same three scales, and the coefficient $44273/90000$ of [Snively, Theorem 1.1](https://aixiv.online/pdf/2610.02761#page=1). Our [proof](notes/357/cruces.md) uses his suffix crossings, charges two thresholds with different weights, and excludes dense prefixes jointly in three bands at scales 3, 4 and 6. A [shorter check](experiments/357/bandas_ind.py) gives $23/48$. For the strongest bound run both C++17 checks in the proof, which are separate from the default Python suite.

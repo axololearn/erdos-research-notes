@@ -403,3 +403,9 @@ For 51 see the [review map](notes/51/control2.md). Two readings found an endpoin
 ## 30 December 2026 · 357
 
 [Two crossing levels](notes/review-357-cruces.md) and [the small tables](notes/review-357-bandas.md) were checked separately. See the readings of [the prefix search](notes/review-357-prefijos.md) and [the digit search](notes/review-357-digitos.md) for the longer bound. Both C++ programs produced the same [43 counts](experiments/357/prefix42.txt). The intersection results have a [control note](notes/357/control.md) and reports for [polynomial windows](notes/review-357-ventanas.md), [interpolation](notes/review-357-graficas.md), [projective curves](notes/review-357-curvas.md) and [cyclic models](notes/review-357-sidon.md).
+
+## 30 December 2026 · 1200, 467, 85 and 357
+
+For 1200 see [the sieve bounds](notes/review-1200-proceso.md), [rational centres](notes/review-1200-altura.md), [cofactors](notes/review-1200-selberg.md), [the analytic estimate](notes/review-1200-mellin.md) and [the list of related checks](notes/1200/balance.md). For 467 see [products](notes/review-467-producto.md), [exceptional primes](notes/review-467-criba.md), [mass propagation](notes/review-467-desfase.md) and [the recurrence](notes/review-467-cotas.md). These arguments use external analytic results as cited.
+
+For 85 see the separate readings of [triangle loads](notes/review-85-carga.md), [thresholds](notes/review-85-umbrales.md), [cuts](notes/review-85-rectangulo.md) and [lattice constraints](notes/review-85-red.md). For 357 see the checks on [phases](notes/review-357-fases.md), [index subsets](notes/review-357-exponencial.md), [row joins](notes/review-357-filas.md), [polynomial degree](notes/review-357-grados.md) and [lifting](notes/review-357-levantar.md). The additional paper argument was checked for [inverse functions](notes/review-357-inversas.md) and [the exceptional set](notes/review-357-perturbacion.md).

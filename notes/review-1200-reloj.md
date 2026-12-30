@@ -1,0 +1,43 @@
+# Lectura de reloj del 1200
+
+30 de diciembre. En [reloj](1200/reloj.md) §§1–3 no encuentro defecto. La selección vacía y la compleción aleatoria conservan el cociente en esperanza. La ecuación de la diferencia comienza en u=2, y el dato inicial constante para $u(F-f)$ en $1\le u\le2$ da el factor exacto $\rho(u-1)$. El cierre por divisores sí da $|\lambda_j|\le j/\varphi(j)$ extrayendo $1/\varphi(j)$ en la suma sobre m. El paso a probabilidad usa independencia con cociente de posibilidades $1/(p-1)$, de modo que la selección tiene probabilidad $1/p$. Los intervalos del proceso de Poisson aparecen en orden inverso a los de §3. El exceso de activar un intervalo no ocupado cuesta $\le t_p/(2p^2)$ en esperanza y desaparece por convergencia dominada, incluso en los primos acotados. La única discontinuidad del límite de la suma está en cero. Al derivar G, la densidad recíproca cancelada en cada coordenada aporta la misma integral después de intercambiar la coordenada eliminada. El factor k se compensa con el factorial y $G(w)=(w+1)\omega(w+1)$ concuerda con el tramo inicial.
+
+En §3 el peso incluye el propio p. Por ello la masa anterior no supera $\log(1/(av))+o(1)$ aun si quedan muchos primos tras p. El tamaño mínimo dividido por log X aún tiene exponente $uv-1>0$ y asegura que el resto pese $o(1)$. Para cada elección de subintervalos extremos vale la cota de límite en el parámetro fijo. La integración posterior no precisa convergencia uniforme de h y l, pues los integrandos escalonados están acotados y Fatou aplica en ambas direcciones. La extensión al parámetro $1/a$ conserva los signos. No usé monotonía en u.
+
+## Adenda de umbral §§1–4
+
+El término de extremo al integrar (1) es $(1-\tilde f(u/a))/a$ en la primera ecuación y $(F(u/a)-1)/a$ en la segunda. Ambos son no negativos. Extender sólo la cota inferior por la expresión logarítmica evita derivar la función f en dos al pasar a (4). En (3) Fatou admite directamente el parámetro móvil porque se postula la inducción para toda sucesión con límite fijo y $av\to0$ para v fijo. El signo del término inicial de $H^{-1}$ es negativo y la magnitud $4e^\gamma/u^2$.
+
+La derivada de $2u^2 f'(u)$ vale $2u F'(u-1)$, y la otra ecuación es análoga. Las discontinuidades en 2 de la derivada de f afectan sólo a un punto de cada integral. Los restos son integrables con la ponderación propuesta, pues están dominados por los límites fijos en el semieje $(2,\infty)$. La integración inversa en el resto da $3(w+1)(e^{(w+1)/3}-e^{2/3})$. La separación es correcta, desde $38/27>7/5$ y la derivada en tres positiva. El paso final fija j antes de a y éste antes de N, con $V(P)\gg a$ absoluto. La traducción de exponentes tiene coeficiente $(2-\eta)/4$ en primer orden al invertir u, y en la consecuencia escasa $r\ge cN^{1/u}$ por la capacidad de los primos mayores. No detecto fallo invalidante.
+
+## Uniforme en el presupuesto
+
+El miembro izquierdo de (2) vale $E-t$ en $[1,2]$. La concavidad del tramo siguiente permite interpolar valores extremos, y la pérdida sobre $[3,5]$ está acotada por $2-E$. Compruebo $1.776\cdot1.69>3$ y $1.9/24<2-1.9$. La desigualdad del trapecio da la cota inferior de $\gamma$ con pérdida exactamente $1/20$. Al multiplicar (2) por a y sumar $at$, la constante que acompaña a a queda en $E-1$, de acuerdo con $\delta$.
+
+La comparación en $0<u\le2$ es válida aun si $u+\delta a>3$, pues $sF(s)$ es no decreciente. El término de punto final en la comparación por derivadas para $s>2$ tiene el signo correcto en ambas integrales. Si $1<u\le2$ no se recurre nunca hacia la cota inferior en el cálculo del error superior. Si $u>2$ los argumentos inferiores $uv-1$ son siempre mayores que uno. El máximo o mínimo de las cotas anteriores sólo disminuye el error positivo. Para el cierre se consume un solo factor $1/a$ por la sustitución $av$ en el factor exterior, quedando $dv/v$, por lo que la iteración da realmente el factorial indicado. El límite es por cada K fijo y sólo entonces se compara la proporción de supervivientes. Sin objeción a (1).
+
+## Resto uniforme para el desplazamiento 2a
+
+En resto §2 la suma inicial de errores es a lo sumo $F(w)-f(w)$ por el orden intermedio $f(w+2a)\le F(w+2a)$. Para $a<.005$ se anula el primer término cuando $w<1.99$, y el error de la cota de Selberg en $[.99,2]$ es uniforme de orden $a^2$ a partir de la identidad de Buchstab anterior. El límite en el número de iteraciones conserva ambos signos y basta el peso exponencial al tratar $a\ge.005$.
+
+La inversión de las integrales recorre $U\le w\le t+1$ y produce exactamente el factor 10 y las dos exponenciales. En tres $A=.3(3/4)^{4/3}$ y $B=e^{-.101}$, con suma mayor que 1.1083 y pendiente positiva menor que .0006, de modo que la tangente basta incluso a la izquierda de tres. La continuidad y el límite cero del multiplicador dan contracción estricta uniforme. Los mayorantes mantienen el parámetro $av\ge b$ y la masa inicial es finita por la caída factorial. La estimación puntual del operador usa sólo la masa, así que se pierde cualquier dependencia de b al pasar al límite superior. En (1) se elige $C'$ después de C y para a pequeño el término lineal de f lo absorbe porque $f'(2+)=e^\gamma$. No detecto objeción al resto ni a sus consecuencias.
+
+## P1200Clock
+
+Cotejé la lectura con el último párrafo de lean.md. Al multiplicar weight por $10(t+1)^{4/3}/t^{7/3}>0$ queda el factor de resto §3 estrictamente menor que uno para $t\ge1.99$. La constante $.299$ traslada del punto de tangencia $-.1$ al argumento de la segunda exponencial. La sustitución de la potencia por la recta en tangent se hace después de comprobar los signos necesarios para cubos. Coincide el alcance, con la uniformidad de la constante de contracción y la integración aún en papel. No repetí compilación.
+
+## Exponente 73/50
+
+Volví a ejecutar retardo.py con optimización y obtuve 4150065110, 3664502518 y 20001 valores. La proposición decimal de d sólo afecta a la posibilidad de hallar el certificado, pues tanto su positividad como la relación de potencias y la cota estricta por $Y_i$ se verifican de forma íntegra. Para $w_i\le w\le w_{i+1}$ ambos factores del lado derecho de (2) decrecen, basta el valor izquierdo. Al integrar la derivada se recupera exactamente (1) mediante el traslado de una unidad.
+
+En el primer tramo de cola $2\lambda Z(W)W^2/(W+1)^3$ en enteros tiene numerador $2LY_{10H}T^2$ y denominador $(T+D)^3$. Desde $W+1$ el cociente de potencias exige $2\lambda\ge(w/(w-1))^{3+p}$, cubierto por el último control. El paso a P y la iteración de mayorantes sólo emplean el cociente uniforme de las dos funciones iniciales respecto de P tras fijar los parámetros. El cambio a $U=1.9999$ deja el mismo arranque al usar $a<.00005$. Sin objeción.
+
+## Sucesos
+
+Se suman errores sobre productos en la hipótesis (1), así que el recorte de los pesos antes de tomar el cuadrado es esencial. Para dos índices retenidos hay a lo sumo $3^{2B}$ parejas con el mismo mcm. Cada pareja suprimida al menos una vez implica más de B factores en ese mcm. La cola positiva del modelo se acota con $2^{-B}\prod_{p\in P}(1+6/p)$ y las dos cotas $j/\varphi(j)\le e^{2K+o(1)}$, lo cual da el exponente 10 indicado antes de normalizar. El recorte funciona con B fijo antes del límite de X. En Bonferroni los productos de hasta k primos satisfacen el nivel por su margen y las dos leyes difieren en las dos truncaciones en $o(1)$.
+
+En la recursión, $\sum R_p$ no repite ningún término, y $pR_p=o(1)$ uniforme implica tanto $\Pr(A_p)\sim1/p$ como el control condicional, incluido el gasto de dividir por la probabilidad de $A_p$. Las excepciones se quitan con peso total recíproco $o(1)$ gracias a (1), y en (4) $V_{<p}/V(P)$ y $g_p$ son acotados en función de K. La reducción de nivel adoptada admite incluso primos mucho menores que la cota de Mertens. En la partición en intervalos v, cada punto fijo que se aproxime por primos conservados fuerza las cotas del parámetro límite por la hipótesis para todas las sucesiones. Esto permite Fatou sin suponer continuidad en estos parámetros. Las colas de Bonferroni dan decaimiento exponencial en w a b fijo y desaparece su constante al iterar la contracción. Sin objeción al cierre.
+
+## P1200Events
+
+La estimación conditional supone el control puntual del primer error por la suma completa y sólo usa positividad de x y no negatividad de los pesos b. Esto coincide con la inclusión del término de producto uno. En mass cada cambio puntual ponderado paga el valor absoluto del error por la cota uniforme del multiplicador. La interpretación de ambas sumas en la criba y el paso a límites siguen en sucesos §3. Leído sin recompilar, conforme al alcance de lean.md.

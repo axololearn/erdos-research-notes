@@ -1,0 +1,22 @@
+# Balance del 1200
+
+30 de diciembre de 2026 UTC. [La pregunta general permanece abierta](frontera.md). El centro de traslación producido por el teorema chino en una cobertura de coste K fijo puede tener altura exponencial en N. No se ha encontrado una construcción con ese grado de libertad ni una exclusión que valga para toda altura.
+
+## Resultados para cualquier elección
+
+- En [perfil](perfil.md) se fuerzan $\gg N^{2-3/e}$ incidencias repetidas en una cubierta. [Diferencias](diferencias.md) localiza progresiones dentro de las posiciones repetidas, y [grandes](grandes.md) trata las correlaciones por encima de la raíz cuando el coste tiende a uno. El recuento de incidencias en exceso no da un margen constante en la masa recíproca.
+- Para K fijo grande, con r primos distintos de coste recíproco total a lo sumo K, la longitud máxima de un intervalo cubierto es $O_K(r^{2-2a+Ca^{1.46}})$, $a=e^{-K}$, con C absoluta. La secuencia de prueba es [reloj](reloj.md), [umbral](umbral.md), [uniforme](uniforme.md), [resto](resto.md) y [retardo](retardo.md). El umbral de [Davis](https://itsdavis.com/solved-conjectures/results/erdos-ruzsa-prime-covers/missing-primes/) para primos hasta $N^{1/2+ca}$ se obtiene aquí con cualquier $c<1/2$ para K suficientemente grande según c. La formulación uniforme conserva un desplazamiento simultáneo para cualquier K fijo.
+- La versión [con sucesos](sucesos.md) conserva la comparación inferior y superior de criba con error de distribución acumulado sin peso. Se necesitan sólo los productos de primos distintos hasta el nivel especificado.
+- [Listas](listas.md) da una condición de entropía, y [muestra](muestra.md) produce una regla que predice listas para clases ocultas usando una porción pequeña de los símbolos mayores y ninguno de los pequeños. [Proyecciones](proyecciones.md) excluye con probabilidad alta la cobertura en leyes con sólo independencia de orden $N^\sigma$ para cierto $\sigma<\theta$, si se observan los primos por encima de $N^\theta$. No se puede aplicar a una asignación determinista arbitraria.
+
+## Resultado sobre el centro
+
+La conclusión más fuerte está en [altura](altura.md). Para cada K fijo se dan $\theta>1/4$ y $\delta,\kappa>0$ tales que, frente a toda fracción reducida $h/q$ con $1\le q\le N^\delta$ y $|h|\le qN^{1+\delta}$, una cubierta necesita coste mayor que $\kappa$ de primos por encima de $N^\theta$ en los que $qb_p\not\equiv h\bmod p$. Si no, una proporción al menos $\kappa$ queda sin cubrir. Para K grande sirve $\theta=1/4+ce^{-K}$ con todo $c<1/4$ fijado previamente. [Davis](https://itsdavis.com/solved-conjectures/docs/erdos-ruzsa-research/) excluye el centro entero de altura lineal para $\theta<1/4$.
+
+Entradas de la prueba en [centro](centro.md), [racional](racional.md) y [franjas](franjas.md). La versión de [dos factores comparables](productos.md) registra una alternativa con pérdida logarítmica. Para retomar conviene intentar perfilar varias direcciones racionales a la vez, teniendo en cuenta la [obstrucción de Davis con dos traslaciones de diferencia fija](https://itsdavis.com/solved-conjectures/docs/research-results/erdos-ruzsa-prime-covers/two-shifts/) y la pérdida de la estructura multiplicativa para dos formas simultáneas.
+
+## Verificación y límites
+
+Se compiló conjuntamente el contenido de [Lean](lean.md) con los cuatro módulos P1200Profile, P1200Clock, P1200Events y P1200Height. Los lemas comprobados usan sólo propext, Classical.choice y Quot.sound. El último módulo formaliza la separación de cofactores y la desigualdad de sumas armónicas, no la estimación completa de Mellin. El [programa](../../experiments/1200/retardo.py) ejecutado con python3 -O da los tres enteros 4150065110, 3664502518 y 20001. La derivación de la cota integral a partir del certificado es en papel.
+
+Revisiones independientes por etapa en [perfiles](../review-1200-colas.md), [reloj](../review-1200-reloj.md), [recursión](../review-1200-proceso.md), [centro](../review-1200-centro.md), [racional](../review-1200-fraccion.md), [entropía](../review-1200-entropia.md), [muestra y proyecciones](../review-1200-muestra.md), [submuestra](../review-1200-submuestra.md), [altura](../review-1200-altura.md), [Selberg](../review-1200-selberg.md) y [Mellin](../review-1200-mellin.md). Son verificaciones de argumentos locales bajo las entradas bibliográficas indicadas. No equivalen a una verificación formal del enunciado final ni a una certificación de prioridad.
