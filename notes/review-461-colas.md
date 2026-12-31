@@ -1,0 +1,7 @@
+# Control de saltos y formalización, 31 de diciembre UTC
+
+[Saltos](461/saltos.md) §§1–3 pasa. La derivada de Taylor inmediatamente posterior al corte par es no positiva en el intervalo relevante. El coste de los productos distintos está acotado por z^m/N con logaritmo ≤100h/log h+O(h/log² h)−h/2 y la cola factorial es menor que h^{-100}. Stirling con el redondeo inferior de ℓ deja el exponente −I(u) y ambos errores son uniformes. La suma diádica conserva los exponentes porque son fijos y estrictamente positivos, y el descarte de bordes deja margen para el piso en D.
+
+Los primos ya presentes hasta z dividen x por z<T. Si bastan ellos, toda llegada conserva la marca. Si no bastan, excluir los que dividen 2ax cuesta sólo O(log log h) de suma recíproca por comparación armónica. Los a negativos también inducen una clase por cada primo restante y el largo efectivo en k cumple el mínimo. El paso 2k es menor que T por H→∞. Los términos consecutivos son coprimos por reducción módulo ese paso independientemente del signo de a, y para los dos simétricos la imparidad descarta la única pérdida posible.
+
+En [P461Jump](../lean/Erdos/P461Jump.lean), por lectura, endpoints usa h divisor de k² y symmetric usa la divisibilidad de 4k en (2k)². consecutive cubre ambos signos por las dos alternativas de step con paso 2k en la aplicación. rows intercambia las sumas con la identidad de pesos como dato y deviation da la desigualdad L¹ por minorante común. El [alcance](461/lean.md) indicado concuerda, sin verificar en Lean la criba ni los límites. No repetí compilación.

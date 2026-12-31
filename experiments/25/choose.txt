@@ -1,0 +1,2 @@
+grid (2, 2) values (1, 3, 101) pairs 20736
+grid (2, 3) values (1, 10001) pairs 262144

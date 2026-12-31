@@ -108,6 +108,10 @@ See [454](../notes/454/lean.md) for local counting, contraction and sequence lem
 
 See [963](../notes/963/lean.md), [635](../notes/635/raiz.md), [25](../notes/25/lean.md) and [719](../notes/719/lean3.md) for scope. In particular [P963Profile](Erdos/P963Profile.lean) refutes a list of 1869 explicit clauses of the profile formula. Its automatically generated projections for those clauses and 59 blocks count in the declaration audit. The proof that every mathematical counterexample produces such a valuation uses the paper arguments and separate calculations. None of the general Erdős statements is claimed here.
 
+## Edition 63
+
+See the scope notes for [616](../notes/616/lean2.md), [839](../notes/839/lean.md), [461](../notes/461/lean.md) and [25](../notes/25/lean.md). [P839Types](Erdos/P839Types.lean) covers the four residue conditions and running rounding. [P839Gaps](Erdos/P839Gaps.lean) covers an internal gap bound and phase separation in §7. The new modules verify selected finite and algebraic steps only. In particular the extra omission argument, the construction avoiding polylogarithmic lengths, the estimates by Jordan weights and the asymptotic statements on congruences are paper proofs.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

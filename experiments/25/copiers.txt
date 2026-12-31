@@ -1,0 +1,2 @@
+(2, 3, 4, 6) systems per test 2 list multisets 136 distinct intersections per multiset summed 11243 strict comparisons 21
+(3, 5, 15) systems per test 3 list multisets 120 distinct intersections per multiset summed 8965 strict comparisons 0

@@ -1,0 +1,13 @@
+# Control de quitar
+
+31 diciembre UTC. §§1–3 se sostienen bajo las hipótesis de fallo normalizado. La exclusión del primer salto de potencia superior se cobra por la serie de Mertens para las potencias repetidas, y elegir P con sus multiplicidades o quedarse sólo con una aparición da un coste total despreciable. En la contribución al reloj, con g truncado el coste de reemplazar el denominador por L es a lo sumo $h/L$.
+
+La suma en §1 de cada intervalo de logaritmos cuesta su longitud más constante, incluso en un intervalo reducido a un punto. Cada etiqueta con diámetro pequeño admite el descuento por flujo §7 antes de sumar. La criba en la localización es aplicable porque un primo de (2) supera la raíz de M, lo que también da unicidad por posición dado d.
+
+En §3 la masa de cada p no excede el número de posiciones en su progresión dividido por T. Parseval discreto suministra $1/q$ y Cauchy suministra $q$, sin perder otra potencia. La gran criba usa la separación en el círculo y la ley uniforme de primos paga $O(L/Q)$. Después de sumar raíces se usa $\sum_{d\le T}1/d=O(L)$ y el máximo de $e^h$ marcas, quedando $O(Le^{-h/2})$. El predictor de una banda de reales puede variar con el residuo y con q. El suceso se agranda a las casillas enteras que cortan el intervalo y se transfiere entero antes de deshacer el recorte. Con el residuo reemplazado, dado d sólo queda aleatorización independiente y el coste de agrandar los extremos es $O(1/a)$ uniforme, incluyendo los de longitud cero. No encuentro una fuga por elegir umbrales no enteros.
+
+### Proyecciones y P461Project
+
+El corte grande de a indicado en §4 permite $P<q$ y $q>e^h$. Para d fijo cada posición en el soporte determina p y dos distintas con el mismo p tienen diferencia en Z de la forma $mp$, con $0<|m|\le e^h$. La diferencia no es cero módulo q. Para dos p distintos, una sola elección de t da colisión en cada una de las dos familias de proyecciones. Por ello se puede usar el peso máximo por posición $1/T$, aun con repeticiones de una etiqueta. Al sumar el error en norma uno, $\sum q/T\ll\sum 1/(dL^6)$ por valor de marca, y se paga sólo el número de valores de la marca. La última aseveración sobre t fijo es una identificación algebraica del cociente y no una conclusión de independencia.
+
+Los teoremas cross y energy de P461Project corresponden al alcance de lean.md. El primero permite coste diagonal q y coste uno por pareja ordenada distinta, con peso $b=1/T$. El segundo usa el centro $b=A/q$ por residuo y el excedente $e=qA/T$ en la suma sobre q ensayos. Ni la identificación de los pares de proyección ni la transferencia desde la ley inicial se deducen de esos dos enunciados. Lectura sin recompilar.

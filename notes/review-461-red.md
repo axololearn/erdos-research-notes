@@ -1,0 +1,7 @@
+# Saltos de una etiqueta
+
+31 de diciembre UTC. [Saltos](461/saltos.md) §§1–3. Lectura positiva. En (3) truncar a grado par cuesta a lo sumo $z^m/N$ pues cada subconjunto determina su producto y los coeficientes son acotados. La cola independiente tiene razón menor que 1/40 desde el corte y su primer término es a lo sumo $(2e/100)^{100\log h}$, suficiente. Para $u>1$, Stirling con $ell=(u-1)\log h+O(1)$ en el cociente da $(u-1)-u\log u=-I(u)$. Los márgenes son fijos en cada ε al sumar por escalas.
+
+El recorte de bordes absorbe el suelo en D y la pérdida 4H para todo G bastante grande. Omitir divisores de 2ax quita como máximo O(log h) primos hasta z al estar fuera de B y tener a acotado por H. Los dos recuentos de factores aportan por separado más de $(1-ε)\log h$ salvo las pérdidas indicadas. La unión en a sólo cuesta H y subsiste la ganancia elegida por b. Para G=(log log T)² vale la sustitución en las posiciones usuales de McKenna. Los saltos están en rango y $2k<T$ da la coprimalidad también para los dos extremos mediante la imparidad. En el salto uniforme se permiten enteros k negativos sin cambiar la cuenta.
+
+En work/pr46111489.txt la abundancia de posiciones compartiendo la etiqueta lisa y la divergencia en probabilidad están ya indicadas en la introducción y corolarios. No identifiqué allí el conjunto pequeño común de llegada obtenido reteniendo dos familias disjuntas de primos ni las progresiones simultáneas con las cotas de la nota. No concluye por sí solo la cota lineal.
