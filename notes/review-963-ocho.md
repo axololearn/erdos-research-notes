@@ -1,0 +1,9 @@
+# Revisión de la rama terminal
+
+[Terminal](963/terminal.md), 31 de diciembre UTC. El [certificado de L270](https://erdosproblems.ai/wiki/theory/number_theory/L270_recentered_pivot_obstruction) necesita todas las valoraciones distintas frente al pivote. El conjunto de cinco del padre V procede del [lema afín anterior](https://erdosproblems.ai/wiki/research/erdos_963/proof_sketch) y no requiere esas cinco posiciones en forma de estrella. La selección por seis cifras o el árbol comprimido completo no se han supuesto. En efecto al restar a, aun si a no aparece en los cinco, cada acompañante que aparece tiene valoración única entre las seleccionadas y menor que cualquiera procedente de V. Una relación equilibrada queda descartada y la cuenta de distancias excluye las demás.
+
+Los C no elegibles están a profundidad a lo sumo D, luego por Kraft hay a lo sumo $2^D$ de ellos. Quedan al menos $2^D$ elementos elegibles. En el árbol de terminales presentes en I sólo se pierde la bifurcación de V, y se conservan los k hermanos útiles salvo ése. Esto basta para (3) aun con un único terminal. El cálculo final se sostiene. Con $d\le3$ y razón $32/27$ toda relación corta necesariamente es equilibrada y la ruta binaria de profundidad máxima da al menos $1+\lceil\log_2|P|\rceil$ puntos afínmente disociados.
+
+## Ajuste
+
+Puede usarse $5q/49$ con $J_a=1_{\{x_a\ge r\}}$. Se gana $qx_a$ en (2) conservando $qa/L$ en la cota de distancias. Sea $m=|R|/2^D\ge1$. Tras multiplicar por un medio los intervalos a partir del segundo y por $2^D$ toda la suma, cada no elegible consume al menos una unidad por tener $h_a(r)\le D-1$. Con ellos descontados y normalizando, la media sobre R de $2^{D-h_a(r)-J_a}$ es a lo sumo $(7(K+1)-8+m)/m\le7K$. Basta la recta con $j=3+\lfloor\log_2K\rfloor$ y la integral del coste de J es $x_a$.

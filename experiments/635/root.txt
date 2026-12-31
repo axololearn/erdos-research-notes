@@ -1,0 +1,18 @@
+rectangles 40 ordered pairs and multipliers 1722
+rational 40 1 1 pairs 7 approximations 1
+rational 40 1 3 pairs 3 approximations 1
+rational 40 1 7 pairs 0 approximations 0
+rational 40 3 5 pairs 1 approximations 1
+rational 40 5 1 pairs 7 approximations 1
+rectangles 80 ordered pairs and multipliers 1722
+rational 80 1 1 pairs 8 approximations 1
+rational 80 1 3 pairs 4 approximations 1
+rational 80 1 7 pairs 0 approximations 0
+rational 80 3 5 pairs 2 approximations 1
+rational 80 5 1 pairs 8 approximations 1
+rectangles 160 ordered pairs and multipliers 1722
+rational 160 1 1 pairs 8 approximations 1
+rational 160 1 3 pairs 4 approximations 1
+rational 160 1 7 pairs 0 approximations 0
+rational 160 3 5 pairs 2 approximations 1
+rational 160 5 1 pairs 8 approximations 1

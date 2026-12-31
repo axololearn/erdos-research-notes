@@ -104,6 +104,10 @@ See the exact scope for [158](../notes/158/lean.md) and [1056](../notes/1056/lea
 
 See [454](../notes/454/lean.md) for local counting, contraction and sequence lemmas. For 677 [P677Critical](Erdos/P677Critical.lean) proves the degree loss given two unmatched roots, double multiplicity from critical factors, radical inequalities and exponent arithmetic. [P677Local](Erdos/P677Local.lean) and [P677Symbols](Erdos/P677Symbols.lean) treat local permutations, matrix extension and symbol identities. The [other notes](../notes/677/balance.md) specify the scope of the remaining four modules. The abc theorem is an external input. The global arguments on densities, heights, local signs and critical values are paper proofs.
 
+## Edition 62
+
+See [963](../notes/963/lean.md), [635](../notes/635/raiz.md), [25](../notes/25/lean.md) and [719](../notes/719/lean3.md) for scope. In particular [P963Profile](Erdos/P963Profile.lean) refutes a list of 1869 explicit clauses of the profile formula. Its automatically generated projections for those clauses and 59 blocks count in the declaration audit. The proof that every mathematical counterexample produces such a valuation uses the paper arguments and separate calculations. None of the general Erdős statements is claimed here.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

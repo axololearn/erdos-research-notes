@@ -1,0 +1,7 @@
+# Control independiente de P963Profile
+
+31 de diciembre UTC. Regeneré [la fórmula](../experiments/963/bloqueos.py) y cotejé byte a byte con bloqueos.cnf. Leí el [módulo](../lean/Erdos/P963Profile.lean) como texto con un analizador independiente de [leanproof.py](../experiments/963/leanproof.py). Para cada campo cJ separé las flechas, convertí x i en −i, ¬x i en i, exigí final False y comparé literalmente con la fila J (cabecera en fila cero) sin su cero terminal. Los 1869 campos en 59 bloques coinciden, están todos los bloques en Constraints y cada acceso h.bI.cJ refiere a su bloque. Hay 511 teoremas privados. La contradicción final usa −106,220,350 de c51493 con x 106, ¬x 220, ¬x 350.
+
+La polaridad es la debida. Se refuta una cláusula negando en paralelo cada literal. Si queda i positivo sin resolver, el término condicional da ¬¬x i y se emplea contradicción clásica. Si queda −i se obtiene ¬x i directamente. No se precisa que los pasos perdidos por poda sigan siendo propagaciones tras la poda, pues se conservan todas las referencias transitivas a las hipótesis y pasos previos efectivamente invocados. La omisión de líneas de borrado no cambia la validez de una implicación lógica entre cláusulas.
+
+No vi defecto en esta traducción. inconsistent prueba que ninguna valoración proposicional satisface este subconjunto de cláusulas. La codificación de cardinales, las podas geométricas y la reducción del problema de disociación a esas cláusulas siguen fuera del alcance formal. Control de correspondencia sin recompilar Lean.

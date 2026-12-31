@@ -1,0 +1,9 @@
+# Verificación adversarial del tiempo de cobertura del 719
+
+30 de diciembre de 2026 UTC. [Reloj, §4](719/reloj.md), con (1) y (2) de §§2–3 como entradas, y [programa](../experiments/719/reloj.py). No encuentro objeción al paso a los márgenes.
+
+Para $T=\min(1,U/q)$ el denominador $qT$ es $\min(q,U)$. En $q\ge U$ se agranda el intervalo al tomar sólo el primer término del mínimo para A y se disminuye la disponibilidad al tomar $y=s$ para $0<s<1$. Las dos operaciones acotan por arriba el tiempo normalizado porque R es creciente en y. En $q<U$ el código recorre todos los enteros desde dos y conserva ambos términos. El ancho de cada rectángulo es el objetivo dividido por 256. El inverso de R es decreciente como función de s, así que el extremo izquierdo es el que se necesita.
+
+Con $b=10^6$, el entero w calculado por bisección es el mayor que satisface $w^q\le b^q s^{q-1}$. Todos los nodos evaluados son estrictamente menores que uno. El redondeo interior no cambia la condición porque $w^q$ es entero. El denominador calculado es exactamente $b^C R(w/b)$ por inclusión y exclusión. El techo por división entera sobre $b^{C+1}$ da una cota por exceso tras dividir por b. Se verifica el signo antes de la división. Los mensajes de salida usan un entero más que el piso, por lo que expresan cotas estrictas incluso si no hubiera resto.
+
+Ejecuté el programa también con optimización. Se obtuvieron, en milésimas, 889, 853, 980, 886, 966, 914 y 922. Los controles no dependen de aserciones que se borren con esa opción. Como contraste numérico separado con 2048 subdivisiones sin redondeo dirigido, las mayores razones fueron aproximadamente .88726, .85196, .97453, .88367, .96303, .90643 y .91756. Este último contraste no es la prueba. La comparación factorial en enteros pasa para los siete tamaños. Para $A\le.6$ el margen final es positivo pues incluso $.9999(.001-2\cdot10^{-6}/5)>.0011\cdot.6$. El cálculo no autoriza retirar la hipótesis sobre las bolas.

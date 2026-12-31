@@ -2,6 +2,13 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Eight dissociated elements, difference restrictions, residue classes and simplex packings
+
+* For [963](notes/963/ocho.md) we propose a computer-assisted proof that 65 distinct positive odd integers contain eight dissociated elements. This implies the floor bound through 511 distinct reals. The [profile contradiction](notes/963/lean.md) has a separate Lean proof. The argument uses [seven in 128](notes/963/siete.md), [the affine threshold 23](notes/963/veintitres.md) and additional finite enumerations. See also [bounded ratios](notes/963/escalones.md), [odd sets](notes/963/terminal.md) and [near bases](notes/963/cocientes.md). The gap starting at 512 up to the asymptotic range is open here.
+* For [635](notes/635/frontera.md) we count all neighbors in [prime-power progressions](notes/635/minimo.md). There are [two ways to replace lost neighbors](notes/635/ampliar.md) and a [bound below the square-root threshold](notes/635/raiz.md) using a common rational approximation. The theorem still restricts even integers near the top and the odd parts allowed. See also [alternating paths](notes/635/alternos.md) and [prime powers](notes/635/levantar.md).
+* For [25](notes/25/frontera.md) we study [several prime factors](notes/25/varios.md), [decay of uncovered tails](notes/25/laplaciano.md) and [critical exponents](notes/25/critica.md). Positive mass from bounded quotients forces [a common sequence of moduli](notes/25/acoplar.md) with [branching after every finite cut](notes/25/ramificar.md). The argument does not exclude all such trees.
+* For [719](notes/719/relevo2.md) we give an [obstruction to local exchanges](notes/719/local.md), [changes of optimal representatives](notes/719/huecos.md) and [constraints on simultaneous collisions](notes/719/orbita.md). The remaining low ranks are unresolved. All four contributions are partial.
+
 ## Density questions on primes and effective height bounds for block LCMs
 
 * The work on [454](notes/454/balance.md) gives a proposed answer to both parts of [McNew's Question 5.1](https://www.nathanmcnew.com/Convex.pdf#page=14). His midpoint convex primes and Selfridge's good primes both have relative density zero among primes, with [a common rate](notes/454/tasa.md). For almost all indices there are [many symmetric second differences of either sign](notes/454/bilateral.md) in arbitrarily slowly growing windows. Erdős asks for an unbounded limsup of the **minimum over all shifts**. The density result allows an infinite exceptional set. A [Cramér model theorem](notes/454/cramer.md) concerns the independent model only.

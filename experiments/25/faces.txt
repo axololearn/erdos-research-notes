@@ -1,0 +1,1 @@
+fibers 5904 pairs 1300
