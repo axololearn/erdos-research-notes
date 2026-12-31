@@ -1,0 +1,7 @@
+# Control de [altura](357/altura.md)
+
+31 diciembre UTC. §§1–3 pasan. La primitiva suavizada es nula también en los extremos de cada intervalo y el argumento del seno es $\pi j\epsilon_p/4$. La separación en norma uno sólo exige medir la diferencia de dos frecuencias en la misma ventana, sin controlar la altura de cada una. El desnivel entre $20000A$ y $50000A$ basta para excluir esa diferencia no nula. Dos reconstrucciones de un registro costarían en total $4Ad+d$, estrictamente inferior a $10Ad$.
+
+En la cuenta de registros no se necesita guardar la permutación de las j coordenadas. Elegido el subconjunto de primos y sus valores redondeados con signo, la aproximación es única. La elección del último j y el orden no creciente implican simultáneamente la cota inferior común para cada coordenada inicial y la suma acotada en la cola. Tras la octava potencia queda el exponente $7/2-1=5/2$. Con frecuencia cero en el registro vacío, la masa no principal central es inferior a una décima. La suma sobre las demás ventanas es a lo sumo $1.1/100^2$ por la serie de semienteros.
+
+El original de Davis, short-lengths §§1–2, usa exactamente $\epsilon_p$ y $K=T+1/2$ de la nota. La longitud disponible para K es de orden $N/H$ y supera $N^{1/2}$, con $T>H^4$. La diferencia de pisos de las marcas deja error estricto menor que uno y el extremo $4\sqrt e K+1$ no supera N gracias a $N/(2H)>1$. Comparé las tres cotas según la paridad, incluido $h=2,k=3$. La mejora sobre el original se limita a la selección para todos los N por comparación con su §3.

@@ -1,0 +1,19 @@
+# Lectura independiente por IA de entero
+
+31 de diciembre UTC. No he podido invalidar [entero](357/entero.md) §§1–3. La implicación directa usa la pérdida estricta de menos de dos al comparar las dos diferencias, y las de igual longitud están separadas tras redondear por el crecimiento de los huecos.
+
+En las covarianzas admití parámetros variables y pasé a una subsucesión que realizara una posible violación. El factor de B tiene módulo uno. Si el carácter no resuena, la amplitud tiene tamaño comparable a $t^2$, y para la resonancia a razón límite uno es al menos de orden t por la separación entera. Así se obtiene producto en ese caso y en el irracional, también con A variable. Para resonancia racional de razón mayor que uno no se presupone que la ley sea Haar en una sola fibra. Basta su invariancia a lo largo de las rectas. Los índices supervivientes son $(p\ell,-q\ell)$, dando signo positivo en el producto de coeficientes y extremos $-1/(24pq),1/(12pq)$. La discontinuidad es marginalmente nula.
+
+En la aplicación, si colapsan los dos índices con signo negativo queda la covarianza positiva una vez y la negativa cuatro con multiplicidades. El caso de un índice positivo cancelado es imposible por el coste real de al menos $t/C$. Confirmo $\sqrt{3/4}+1/8<1$ y el margen de traslación $\lambda+2a<L$. Un conjunto arbitrario de $o(t)$ cambios afecta como máximo cuatro veces su tamaño en comparaciones. La cercanía al salto producida por perturbaciones uniformes se trata primero con banda fija y luego se hace decrecer, de modo que no se necesita tasa de Weyl.
+
+### Adenda, §4
+
+La ponderación por $D_i$ se justifica por equicontinuidad uniforme como función de $i/t$ y una partición fija previa. Las marginales limitan a uniforme, luego el paso a la función discontinua J conserva la concentración en los enteros no nulos. La media obliga ambos signos incluso en la cola de la órbita porque los intervalos entre saltos tienen longitud positiva, no hace falta una cota uniforme para esas longitudes. Los dos saltos negativos simultáneos impiden cualquier otro negativo hasta incluir los instantes contiguos del reloj más rápido. Por ello el último salto anterior y el primero posterior han de ser ambos dobles positivos. No veo objeción, tampoco con $u=v$.
+
+### Adenda, §5
+
+La sucesión de contraejemplos para todo delta puede tomarse con $w/t\to0$. Al tener $|D_i|=|D_0|\exp(i/t)$ y excluir $|D_*|<1$ en una franja inicial, queda $1\le|D|\le c$. El cambio de signo preserva las marginales uniformes y las anulaciones de Fourier. Para D positivo resulta $J>-1$ y por tanto $J\ge1$ casi seguramente. Esto excluye (3). La extracción simultánea se hace en la compactificación de los módulos, y la desigualdad triangular vuelve subgrupo la lista de amplitudes acotadas al cuadrado de t. El rango dos daría una relación con n nulo que es imposible. Si la única relación tiene m nulo, las dos coordenadas de y y z son idénticas eventualmente y la invariancia da Haar en esa diagonal. Para m no nulo la longitud estricta del intervalo de valores excede uno, de modo que todo trasladado del núcleo visita el abierto con masa Haar positiva. No encuentro objeción al refuerzo.
+
+### Adenda, §6
+
+Recalculé por división de series racionales los coeficientes de $X(l_1/P-2P/R)$ desde el constante hasta cuarto grado y obtuve $0,-1,1/12,-5/24,41/80$. En (5) el resto tras multiplicar por d, de orden $r^{-5}$, es menor que el término $7r_*^3/(1920 d^2)$ de orden $r^{-3}$. La derivada negativa de g da $r-r_*\sim7r^5/(3840d^4)$, luego el límite $7/960$. La perturbación real de d mantiene t asintótico pues la inversión es regular, y el factor $O(d/u)$ vuelve despreciable la alteración de $r_*$. Las dos correcciones son $1/3$ y $1+7A/960$. Finalmente $2-D_i<\theta_i<2D_i-3$ excluye todo traslado entero al intervalo abierto de la congruencia. Es una obstrucción para esa sola comparación, con C elegido para admitir el A construido. No encontré defecto.

@@ -1,0 +1,3 @@
+coefficient pairs with sign 986 prime quotient in critical ratio 4
+lower-step transfers 19936
+proper repunit factors 330

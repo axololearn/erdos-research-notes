@@ -1,0 +1,11 @@
+# Lectura de [rectas §3](25/rectas.md)
+
+31 de diciembre UTC. La prueba se sostiene suponiendo §1. La constante en (3) admite una mejora a $AL$ que explico al final.
+
+Para (4) la suma de los $1/v$ es acotada al fijar J. Si $tv\le1/2$, el producto $(T/v)\|tv\|$ es al menos uno aun con el intervalo abierto en T, porque el primer entero l utilizado lo supera. La contribución después de la normalización es despreciable. En el otro caso la separación por $m^\delta$ cuesta como máximo $1+\delta\log m$ más una constante cuando la frecuencia supera el umbral de resonancia.
+
+Al aproximar t en (6), el denominador s es menor que m. Para $s>1$ se obtiene la distancia $1/s$ de la fase racional por la forma de los v, independiente del número de sus factores. Es mayor que el doble del umbral para m grande. Para $s=1$ el requisito $tv>1/2$ es crucial. Luego si $\xi=0$ la suma de (6) está vacía. En la cuenta en cada clase se usa longitud de recorrido a lo sumo $O(1+V|\xi|)$ y separación $s|\xi|$ antes de reducir módulo uno. El término con denominador $V|\xi|$ cuesta $O(s m^{-\delta})$. Tras sumar $O_J(\log m)$ intervalos los tres términos tienden a cero para $\delta$ fijo. El error de descartar $B>m^J$ se controla sin usar $\delta$, por lo que los límites son válidos en el orden indicado y uniformes incluso si la frecuencia depende de la banda de q.
+
+El rango de $T'$ tiene longitud $(hL+2)d$ y una sola clase módulo d. Al pasar a b hay a lo sumo h soluciones por valor y las constantes no dependen del tamaño de la traslación ni de la pendiente. El primer acierto descarta $U_j$ por (2) y la unicidad por terna basta para el número de elegidos por q.
+
+El ajuste al coeficiente uno que sugerí de forma independiente y ya estaba incorporado a §3.2 a las 02:07:37 es correcto. La banda no vacía permite exactamente la resta de las colas porque $X/d>T_0$, conservando la frontera superior. El término no constante cuesta un error uniforme sumable contra la ley de d, y el constante tiene factor $\Pr(Q_m\le X/d)$. La independencia da $\Pr(Q_X\le X)$ al reintegrar. El producto final con el factor armónico es uno, ya que cada entero hasta X es X-liso, con igualdad exacta incluso para X real y $H_X$ truncado en su parte entera.

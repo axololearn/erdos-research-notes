@@ -2,6 +2,13 @@
 
 Daniel Alegria Lino · 29 December 2026 · Research notes for external review
 
+## Odd neighborhoods, orderings, consecutive sums and progression estimates
+
+* For [635](notes/635/frontera.md), fix t and consider independent even vertices in [N/4,N] whose odd parts are at least N^(1/2−δ), with δ as in [the root estimate](notes/635/raiz.md). If each vertex x with prime odd part p and N−x < p has x/p ≤ N^0.19, we obtain a matching into its odd neighborhood for all sufficiently large N. The argument covers [two large primes](notes/635/dos.md), [higher prime powers](notes/635/potencias.md), [an intermediate band](notes/635/franja.md) and [a fourth power congruence](notes/635/quintas.md). The restrictions leave the full maximum undetermined.
+* For [195](notes/195/frontera3.md) see [projected orders](notes/195/transversales.md), [protected finite sets](notes/195/anclas.md), [locally finite incidences with controlled predecessors](notes/195/finito.md), [affine limits](notes/195/extraccion.md) and [the transition in interval length](notes/195/ventanas.md). Local finiteness alone also follows from work of Ledesma Márquez. No ordering here avoids all four-term progressions.
+* For [357](notes/357/retomar.md) we adapt Davis's short-length construction to [every sufficiently large scale](notes/357/altura.md). We also study [the rounded exponential family](notes/357/entero.md) and prove [a sharp square-root order bound](notes/357/parabola.md) for lifts of a single nondegenerate quadratic residue rule. This restriction is essential to the estimate.
+* For [1210](notes/1210/frontera.md) see [the cost of fixing residues](notes/1210/precio.md), [moments in progressions](notes/1210/momentos.md), [common centers](notes/1210/testigos.md) and [simultaneous residue comparisons](notes/1210/unir.md). The last criterion still has an unproved hypothesis. Supplements concern [affine predictions in 25](notes/25/rectas.md), [adaptive queries in 461](notes/461/observar.md) and [an obstruction to concatenation in 839](notes/839/separadas.md).
+
 ## Local transversals, consecutive sums, smooth parts and congruences
 
 * For [616](notes/616/balance2.md) suppose a fixed set of 3t−a points meets every edge in all but at most t+1 of those points. For each fixed nonnegative integer a and sufficiently large t, we obtain the sharp inequality 3r ≥ 16t under this additional condition. See [the partition estimate](notes/616/particion.md), [the full layer](notes/616/capa.md), [fixed offsets](notes/616/desfase.md) and [the extra omission including §§6–8](notes/616/una.md). The [approximate core](notes/616/isometrias.md) and [pivot criterion](notes/616/pivotes.md) do not establish the hypothesis for arbitrary families.

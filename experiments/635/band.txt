@@ -1,0 +1,2 @@
+one loss 2078 two losses 43 composite checks 1272
+collapsed residues 423 largest ratio 4

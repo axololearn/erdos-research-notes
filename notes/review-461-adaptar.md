@@ -1,0 +1,7 @@
+# Lectura independiente de las consultas
+
+31 de diciembre UTC. [Observar](461/observar.md) §§1–3 se sostiene, con las premisas de [quitar](461/quitar.md) y [flujo](461/flujo.md).
+
+* En el recorte, $P>e^{8h}>c$ y $c<T$ hacen que ambas clases sean de unidades. Restringir simultáneamente por intervalos y residuos, incluso en modo adaptativo, determina en cada hoja un intervalo y una sola pareja de residuos módulo el mcm, por compatibilidad, tras fijar la aleatoriedad.
+* En la primera criba $I=dpV-n$ deja $\rho e^g/c$ como longitud y su logaritmo es al menos $g/2$. En la segunda, por cada banda de exponente $b\ge8h$ el número de p cuesta $O(e^b/(b\varphi(c)))$ y el peso cuesta $O(be^{-b})$. Agrupar por radical en la suma armónica necesita los factores coprimos con c, y el producto de los otros es $c/\varphi(c)$ incluso si c no es libre de cuadrados. No se necesita una criba asintótica.
+* El mcm de todos los c es finito porque c entero está acotado por (1). La independencia de las unidades sólo se exige en el espacio auxiliar. En éste, dos historias terminales son incompatibles al primer desacuerdo de respuestas. Las hojas descartadas pueden perder probabilidad sin dañar la cota superior. De (1) se obtiene $\rho/c^2\ge 1/(ce^{a/2})\ge e^{-a}$, luego el recorte ampliado da marcas suficientes. La sustitución por residuos uniformes condiciona sobre hoja y parte entera de g antes de tomar q. Los dos redondeos conservan una longitud $O(1+\epsilon G)$ y $g\gg G$ cuando hay aciertos.

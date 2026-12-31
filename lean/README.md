@@ -112,6 +112,10 @@ See [963](../notes/963/lean.md), [635](../notes/635/raiz.md), [25](../notes/25/l
 
 See the scope notes for [616](../notes/616/lean2.md), [839](../notes/839/lean.md), [461](../notes/461/lean.md) and [25](../notes/25/lean.md). [P839Types](Erdos/P839Types.lean) covers the four residue conditions and running rounding. [P839Gaps](Erdos/P839Gaps.lean) covers an internal gap bound and phase separation in §7. The new modules verify selected finite and algebraic steps only. In particular the extra omission argument, the construction avoiding polylogarithmic lengths, the estimates by Jordan weights and the asymptotic statements on congruences are paper proofs.
 
+## Edition 64
+
+[P635Powers](Erdos/P635Powers.lean) and [P635Band](Erdos/P635Band.lean) cover sixteen arithmetic and accounting lemmas. The asymptotic matching theorem remains a paper proof. See the scope notes for [195](../notes/195/lean3.md), [1210](../notes/1210/lean2.md) and [25](../notes/25/lean.md). [P357Return](Erdos/P357Return.lean) covers selected steps in the quadratic construction bound. None of the full catalogue problems is formalized as solved.
+
 ## Reproduce the checks
 
 With Python 3.10 or later and Lean's elan toolchain manager installed, start in this directory. The manifest pins Mathlib to commit b19a33db3379b26e9dd8e640ee93c4f0548fca0a and the toolchain file selects Lean 4.37.0. A first run needs network access to fetch the toolchain, the dependencies and prebuilt Mathlib files. The cache command is optional if you build the dependencies from source.

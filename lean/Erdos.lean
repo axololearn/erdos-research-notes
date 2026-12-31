@@ -20,6 +20,8 @@ import Erdos.P1200Profile
 import Erdos.P1206Cells
 import Erdos.P1206Masks
 import Erdos.P1206Open
+import Erdos.P1210Partners
+import Erdos.P1210Price
 import Erdos.P1210Units
 import Erdos.P1210Variance
 import Erdos.P128Colors
@@ -84,6 +86,7 @@ import Erdos.P195Cyclic
 import Erdos.P195Descent
 import Erdos.P195Disjoint
 import Erdos.P195Double
+import Erdos.P195Fiber
 import Erdos.P195Forty
 import Erdos.P195Limit
 import Erdos.P195Listing
@@ -112,6 +115,7 @@ import Erdos.P195Triple
 import Erdos.P195Twins
 import Erdos.P195Weights
 import Erdos.P195Window
+import Erdos.P195Windows
 import Erdos.P19Counts
 import Erdos.P19Equal
 import Erdos.P19Hall
@@ -140,6 +144,7 @@ import Erdos.P25Cubes
 import Erdos.P25Epoch
 import Erdos.P25Faces
 import Erdos.P25Info
+import Erdos.P25Lines
 import Erdos.P25Path
 import Erdos.P25Profiles
 import Erdos.P25Rank
@@ -173,6 +178,7 @@ import Erdos.P357Cyclic
 import Erdos.P357Exp
 import Erdos.P357Lift
 import Erdos.P357Poly
+import Erdos.P357Return
 import Erdos.P44Carry
 import Erdos.P44Defect
 import Erdos.P44Fibers
@@ -247,10 +253,12 @@ import Erdos.P616Masks
 import Erdos.P616Pivot
 import Erdos.P616Spread
 import Erdos.P635Alternating
+import Erdos.P635Band
 import Erdos.P635Mass
 import Erdos.P635Minimum
 import Erdos.P635Mixed
 import Erdos.P635Parity
+import Erdos.P635Powers
 import Erdos.P635Pure
 import Erdos.P635Reserved
 import Erdos.P635Root

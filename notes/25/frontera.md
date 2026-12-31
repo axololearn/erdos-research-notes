@@ -129,3 +129,9 @@ Se volvieron a buscar *trajectories*, *couplings*, *conditioned endpoints*, *CRT
 ### 01:40–01:46 UTC · Pérdida en un divisor temprano
 
 Las búsquedas de *conditional survival*, *entropy*, *low rank*, *low prime factors*, *bounded quotients* y *density* señalan la [preparación por padres solapados](https://erdosproblems.ai/wiki/research/erdos_25/overlapping_parent_preparations). El coste que se busca en [pérdida](perdida.md) sólo presupone la caída condicional en algún divisor que cueste poco en el sentido de [escalas](escalas.md), sin modelar de dónde viene. La prueba paga dígitos adaptativos salvo la posición binaria, donde se usa una parada. El producto de Euler para la cantidad de factores primos impares es elemental. Los exponentes del último paso vienen de la desviación superior de este recuento.
+
+## 31 diciembre 01:52–02:08 UTC · Restos en progresiones
+
+Búsqueda por «bounded quotient», «high prime», «fiber», «compression», «recentring», «progression», «affine» y «harmonic». Se releyeron [Chojecki](https://www.ulam.ai/research/erdos25.pdf) y la [descripción de las obstrucciones](https://erdosproblems.ai/wiki/research/erdos_25/unresolved_estimates). El ensayo de [rectas](rectas.md) pide un resto por progresión elegida mediante la parte alta y un intervalo afín para su cociente. Permite todas las pendientes, incluso no acotadas. El sistema de clases es fijo.
+
+Para sumas exponenciales en enteros lisos ver [sumas ponderadas](https://tenenb.perso.math.cnrs.fr/PPP/E_f%28x%2Cy%3Bth%29.pdf) y [Drappeau y Shparlinski](https://drappeau.perso.math.cnrs.fr/documents/ExpSum-Smooth.pdf). Para (4) se obtiene directamente la versión armónica por sumación parcial, inclusión y exclusión y aproximación de Dirichlet. El recorte de la cola por $X/d$ en el último paso permite conservar el factor uno. No encontré la estimación para los primeros aciertos en las referencias, sin certificar prioridad.
